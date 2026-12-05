@@ -7,7 +7,11 @@
   "authors": [
     "Animal"
   ],
-  "contact": {},
+  "contact": {
+    "sources": "https://github.com/AAAAAnimals/26.3-MITE-Evolved",
+    "homepage": "https://github.com/AAAAAnimals/26.3-MITE-Evolved",
+    "issues": "https://github.com/AAAAAnimals/26.3-MITE-Evolved/issues"
+  },
   "license": "LicenseRef-Animal-Noncommercial",
   "icon": "assets/mite/icon.png",
   "environment": "*",

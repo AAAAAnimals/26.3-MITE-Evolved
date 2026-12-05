@@ -44,3 +44,11 @@ Animal 的贡献包括现代版本适配、新增实现、兼容修复及维护�
 发布成品的玩法类、游戏资源和 Mixin 注册沿用已经校验的 E 盘玩家净包；本次发布准备更新 Animal 署名、许可标识、项目描述和随包权利说明。检查记录见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
 
 离线检查不等同于实机玩法验证。本次发布准备未启动游戏。
+
+## 模组菜单链接
+
+本次链接修订副本已在 JAR 元数据中加入以下入口，可供 Mod Menu 识别：
+
+- 源码：https://github.com/AAAAAnimals/26.3-MITE-Evolved
+- 网站：https://github.com/AAAAAnimals/26.3-MITE-Evolved
+- 问题反馈：https://github.com/AAAAAnimals/26.3-MITE-Evolved/issues
