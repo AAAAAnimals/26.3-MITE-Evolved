@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:flower_dandelion" ],
+  "result": { "id": "minecraft:yellow_dye" }
+}

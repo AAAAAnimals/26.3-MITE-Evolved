@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 6,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mite:obsidian_shard",
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.5
+          }
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "mite:was_exploded"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "mite:obsidian_slab",
+            "state": {
+              "type": "double"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mite:obsidian_slab"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:inverted",
+        "term": {
+          "type": "mite:was_exploded"
+        }
+      },
+      "modifier": {
+        "type": "minecraft:set_count",
+        "condition": {
+          "type": "minecraft:match_block",
+          "blocks": "mite:obsidian_slab",
+          "state": {
+            "type": "double"
+          }
+        },
+        "count": 2
+      }
+    }
+  ]
+}

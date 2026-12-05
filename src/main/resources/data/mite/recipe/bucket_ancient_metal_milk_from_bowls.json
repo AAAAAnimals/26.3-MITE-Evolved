@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["mite:bucket_ancient_metal", "mite:bowl_milk", "mite:bowl_milk", "mite:bowl_milk", "mite:bowl_milk"],
+  "result": { "id": "mite:bucket_ancient_metal_milk" }
+}

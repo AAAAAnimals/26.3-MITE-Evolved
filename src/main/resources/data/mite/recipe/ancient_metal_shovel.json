@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ " # ", " | ", " | " ],
+  "key": {
+    "#": "mite:ancient_metal_ingot",
+    "|": "minecraft:stick"
+  },
+  "result": { "id": "mite:ancient_metal_shovel" }
+}

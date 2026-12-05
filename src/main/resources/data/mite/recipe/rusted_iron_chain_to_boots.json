@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "# #",
+                    "# #"
+                ],
+    "key":  {
+                "#":  "mite:rusted_iron_chain"
+            },
+    "result":  {
+                   "id":  "mite:rusted_iron_boots_chain",
+                   "count":  1
+               }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["mite:bucket_iron_stone"],
+  "result": { "id": "minecraft:bucket" }
+}

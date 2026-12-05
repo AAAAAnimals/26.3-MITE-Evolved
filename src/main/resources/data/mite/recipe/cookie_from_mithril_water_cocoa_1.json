@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "mite:bucket_mithril_water",
+    "mite:flour",
+    "minecraft:cocoa_beans",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "minecraft:cookie",
+    "count": 4
+  }
+}

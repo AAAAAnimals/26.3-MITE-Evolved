@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:dough", "mite:chocolate" ],
+  "result": { "id": "minecraft:cookie", "count": 4 }
+}

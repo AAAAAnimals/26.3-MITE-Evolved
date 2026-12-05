@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "minecraft:cooked_chicken", "minecraft:carrot", "mite:onion", "mite:bowl_water" ],
+  "result": { "id": "mite:bowl_chicken_soup" }
+}

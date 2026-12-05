@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.mite.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "R196SheepDyeMaterialMixin",
+    "R196ItemFramePaneSupportMixin",
+    "R196PaintingPaneSupportMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

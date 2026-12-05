@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "lime_wool",
+  "ingredients": [
+    "minecraft:lime_dye",
+    "minecraft:white_wool"
+  ],
+  "result": {"id": "minecraft:lime_wool", "count": 1}
+}

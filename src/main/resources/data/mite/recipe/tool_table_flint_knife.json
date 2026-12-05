@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "K",
+                    "#"
+                ],
+    "key":  {
+                "K":  "mite:flint_knife",
+                "#":  "minecraft:oak_log"
+            },
+    "result":  {
+                   "id":  "mite:tool_table_flint"
+               }
+}

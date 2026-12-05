@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "mite:block/ancient_metal_fence"
+                 },
+    "parent":  "minecraft:item/generated"
+}

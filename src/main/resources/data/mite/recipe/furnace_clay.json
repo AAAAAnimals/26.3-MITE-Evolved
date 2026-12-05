@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "##", "##" ],
+  "key": { "#": "minecraft:clay" },
+  "result": { "id": "mite:furnace_clay", "count": 1 }
+}

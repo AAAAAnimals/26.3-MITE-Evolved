@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["III", " i ", "iii"],
+  "key": {
+    "I": "mite:ancient_metal_block",
+    "i": "mite:ancient_metal_ingot"
+  },
+  "result": {"id": "mite:ancient_metal_anvil", "count": 1}
+}

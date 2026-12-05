@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "mite:adamantium_chain"
+  },
+  "pattern": [
+    "#"
+  ],
+  "result": {
+    "id": "mite:adamantium_nugget",
+    "count": 4
+  }
+}

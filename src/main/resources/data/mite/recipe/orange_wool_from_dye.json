@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "orange_wool",
+  "ingredients": [
+    "minecraft:orange_dye",
+    "minecraft:white_wool"
+  ],
+  "result": {"id": "minecraft:orange_wool", "count": 1}
+}

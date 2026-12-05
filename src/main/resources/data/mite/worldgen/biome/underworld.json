@@ -1,0 +1,276 @@
+{
+    "attributes":  {
+                       "minecraft:gameplay/natural_mob_spawns":  {
+                                                                     "modifier":  "overlay",
+                                                                     "argument":  {
+                                                                                      "spawn_costs":  {
+
+                                                                                                      },
+                                                                                      "spawns_by_category":  {
+                                                                                                                 "monster":  [
+                                                                                                                                 {
+                                                                                                                                     "type":  "minecraft:spider",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  2
+                                                                                                                                               },
+                                                                                                                                     "weight":  80
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "minecraft:creeper",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  2
+                                                                                                                                               },
+                                                                                                                                     "weight":  100
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "minecraft:slime",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  4
+                                                                                                                                               },
+                                                                                                                                     "weight":  100
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "minecraft:enderman",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  4
+                                                                                                                                               },
+                                                                                                                                     "weight":  10
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:wight",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  1
+                                                                                                                                               },
+                                                                                                                                     "weight":  10
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:invisible_stalker",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  1
+                                                                                                                                               },
+                                                                                                                                     "weight":  10
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:demon_spider",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  1
+                                                                                                                                               },
+                                                                                                                                     "weight":  10
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:hellhound",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  2
+                                                                                                                                               },
+                                                                                                                                     "weight":  10
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:wood_spider",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  1
+                                                                                                                                               },
+                                                                                                                                     "weight":  20
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:shadow",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  1
+                                                                                                                                               },
+                                                                                                                                     "weight":  10
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:earth_elemental",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  1
+                                                                                                                                               },
+                                                                                                                                     "weight":  10
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:jelly",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  4
+                                                                                                                                               },
+                                                                                                                                     "weight":  30
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:blob",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  4
+                                                                                                                                               },
+                                                                                                                                     "weight":  30
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:ooze",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  4
+                                                                                                                                               },
+                                                                                                                                     "weight":  20
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:pudding",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  4
+                                                                                                                                               },
+                                                                                                                                     "weight":  30
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:clay_golem",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  1
+                                                                                                                                               },
+                                                                                                                                     "weight":  50
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:phase_spider",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  4
+                                                                                                                                               },
+                                                                                                                                     "weight":  5
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "minecraft:cave_spider",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  2
+                                                                                                                                               },
+                                                                                                                                     "weight":  40
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:longdead",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  2
+                                                                                                                                               },
+                                                                                                                                     "weight":  40
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:ancient_skeleton_lord",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  1
+                                                                                                                                               },
+                                                                                                                                     "weight":  5
+                                                                                                                                 }
+                                                                                                                             ],
+                                                                                                                 "creature":  [
+                                                                                                                                  {
+                                                                                                                                      "type":  "minecraft:sheep",
+                                                                                                                                      "count":  {
+                                                                                                                                                    "type":  "minecraft:uniform",
+                                                                                                                                                    "min_inclusive":  1,
+                                                                                                                                                    "max_inclusive":  1
+                                                                                                                                                },
+                                                                                                                                      "weight":  10
+                                                                                                                                  },
+                                                                                                                                  {
+                                                                                                                                      "type":  "minecraft:pig",
+                                                                                                                                      "count":  {
+                                                                                                                                                    "type":  "minecraft:uniform",
+                                                                                                                                                    "min_inclusive":  1,
+                                                                                                                                                    "max_inclusive":  1
+                                                                                                                                                },
+                                                                                                                                      "weight":  10
+                                                                                                                                  },
+                                                                                                                                  {
+                                                                                                                                      "type":  "minecraft:chicken",
+                                                                                                                                      "count":  {
+                                                                                                                                                    "type":  "minecraft:uniform",
+                                                                                                                                                    "min_inclusive":  1,
+                                                                                                                                                    "max_inclusive":  1
+                                                                                                                                                },
+                                                                                                                                      "weight":  10
+                                                                                                                                  },
+                                                                                                                                  {
+                                                                                                                                      "type":  "minecraft:cow",
+                                                                                                                                      "count":  {
+                                                                                                                                                    "type":  "minecraft:uniform",
+                                                                                                                                                    "min_inclusive":  1,
+                                                                                                                                                    "max_inclusive":  1
+                                                                                                                                                },
+                                                                                                                                      "weight":  10
+                                                                                                                                  }
+                                                                                                                              ],
+                                                                                                                 "water_creature": [],
+                                                                                                                 "ambient":  [
+                                                                                                                                 {
+                                                                                                                                     "type":  "minecraft:bat",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  8,
+                                                                                                                                                   "max_inclusive":  8
+                                                                                                                                               },
+                                                                                                                                     "weight":  100
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:vampire_bat",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  8,
+                                                                                                                                                   "max_inclusive":  8
+                                                                                                                                               },
+                                                                                                                                     "weight":  20
+                                                                                                                                 },
+                                                                                                                                 {
+                                                                                                                                     "type":  "mite:nightwing",
+                                                                                                                                     "count":  {
+                                                                                                                                                   "type":  "minecraft:uniform",
+                                                                                                                                                   "min_inclusive":  1,
+                                                                                                                                                   "max_inclusive":  4
+                                                                                                                                               },
+                                                                                                                                     "weight":  4
+                                                                                                                                 }
+                                                                                                                             ]
+                                                                                                             }
+                                                                                  }
+                                                                 }
+                   },
+    "has_precipitation":  false,
+    "temperature":  1.0,
+    "downfall":  0.0,
+    "effects":  {
+                    "water_color":  "#3f76e4"
+                },
+    "carvers":  [
+
+                ],
+    "features":  [
+
+                 ]
+}

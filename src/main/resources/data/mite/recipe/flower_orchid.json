@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:flower_orchid" ],
+  "result": { "id": "minecraft:light_blue_dye" }
+}

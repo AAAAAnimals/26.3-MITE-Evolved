@@ -1,0 +1,17 @@
+{
+  "values": [
+    "mite:copper_helmet",
+    "mite:silver_helmet",
+    "mite:mithril_helmet",
+    "mite:adamantium_helmet",
+    "mite:ancient_metal_helmet",
+    "mite:rusted_iron_helmet",
+    "mite:copper_helmet_chain",
+    "mite:silver_helmet_chain",
+    "mite:gold_helmet_chain",
+    "mite:rusted_iron_helmet_chain",
+    "mite:mithril_helmet_chain",
+    "mite:adamantium_helmet_chain",
+    "mite:ancient_metal_helmet_chain"
+  ]
+}

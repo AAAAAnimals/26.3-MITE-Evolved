@@ -1,0 +1,16 @@
+{
+    "model":  {
+                  "tints":  [
+                                {
+                                    "value":  7237230,
+                                    "type":  "minecraft:constant"
+                                },
+                                {
+                                    "value":  9868950,
+                                    "type":  "minecraft:constant"
+                                }
+                            ],
+                  "model":  "mite:item/r196_spawn_egg",
+                  "type":  "minecraft:model"
+              }
+}

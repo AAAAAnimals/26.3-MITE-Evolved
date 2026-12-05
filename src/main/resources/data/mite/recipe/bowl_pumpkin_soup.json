@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ [ "minecraft:pumpkin", "minecraft:carved_pumpkin", "mite:r196_directional_pumpkin" ], "mite:bowl_water" ],
+  "result": { "id": "mite:bowl_pumpkin_soup" }
+}

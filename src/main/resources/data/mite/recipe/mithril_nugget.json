@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:mithril_ingot" ],
+  "result": { "id": "mite:mithril_nugget", "count": 9 }
+}

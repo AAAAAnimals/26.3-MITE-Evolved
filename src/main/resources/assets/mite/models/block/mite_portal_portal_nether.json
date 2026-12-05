@@ -1,0 +1,46 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "mite:block/r196_portal_nether",
+    "portal": "mite:block/r196_portal_nether"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        6
+      ],
+      "to": [
+        16,
+        16,
+        10
+      ],
+      "faces": {
+        "down": {
+          "texture": "#portal",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#portal",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#portal"
+        },
+        "south": {
+          "texture": "#portal"
+        },
+        "west": {
+          "texture": "#portal",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#portal",
+          "cullface": "east"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/fire_floor0",
+  "textures": {
+    "fire": "mite:block/invisible",
+    "particle": "mite:block/invisible"
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "|# ",
+                    "| #",
+                    "|  "
+                ],
+    "key":  {
+                "#":  "minecraft:gold_ingot",
+                "|":  "minecraft:stick"
+            },
+    "result":  {
+                   "id":  "mite:gold_scythe"
+               }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "LLL", "L L", "i i" ],
+  "key": { "L": "minecraft:leather", "i": "minecraft:iron_nugget" },
+  "result": { "id": "minecraft:saddle" }
+}

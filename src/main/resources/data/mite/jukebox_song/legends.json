@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.mite.legends" },
+  "length_in_seconds": 62.56,
+  "sound_event": "mite:music_disc.legends"
+}

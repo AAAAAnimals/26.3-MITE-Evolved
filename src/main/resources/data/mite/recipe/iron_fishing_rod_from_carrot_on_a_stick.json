@@ -1,0 +1,5 @@
+{
+  "type": "mite:tag_propagating_shapeless",
+  "ingredients": [ "mite:iron_carrot_on_a_stick" ],
+  "result": { "id": "mite:iron_fishing_rod" }
+}

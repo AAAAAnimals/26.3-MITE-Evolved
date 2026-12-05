@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right_open",
+  "textures": {
+    "bottom": "mite:block/door_mithril_lower",
+    "top": "mite:block/door_mithril_upper"
+  }
+}

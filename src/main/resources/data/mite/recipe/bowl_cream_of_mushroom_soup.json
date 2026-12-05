@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "minecraft:brown_mushroom", "minecraft:brown_mushroom", "mite:bowl_milk" ],
+  "result": { "id": "mite:bowl_cream_of_mushroom_soup" }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "mite:mite_underworld",
+  "generator": {
+    "type": "mite:mite_underworld",
+    "biome_source": {
+      "type": "mite:mite_underworld",
+      "seed": 0
+    },
+    "seed": 0
+  }
+}

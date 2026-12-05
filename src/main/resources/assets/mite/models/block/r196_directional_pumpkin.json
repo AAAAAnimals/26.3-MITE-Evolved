@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "mite:block/pumpkin_top",
+    "bottom": "mite:block/pumpkin_top",
+    "front": "mite:block/pumpkin_face_off",
+    "side": "mite:block/pumpkin_side"
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "mite:item/copper_sword"
+                 },
+    "parent":  "minecraft:item/handheld"
+}

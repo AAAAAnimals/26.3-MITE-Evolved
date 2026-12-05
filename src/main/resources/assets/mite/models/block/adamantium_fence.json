@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "mite:block/adamantium_fence"
+                 },
+    "parent":  "minecraft:item/generated"
+}

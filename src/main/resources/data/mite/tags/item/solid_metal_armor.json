@@ -1,0 +1,12 @@
+{
+  "values": [
+    "mite:copper_helmet", "mite:copper_chestplate", "mite:copper_leggings", "mite:copper_boots",
+    "mite:silver_helmet", "mite:silver_chestplate", "mite:silver_leggings", "mite:silver_boots",
+    "mite:mithril_helmet", "mite:mithril_chestplate", "mite:mithril_leggings", "mite:mithril_boots",
+    "mite:adamantium_helmet", "mite:adamantium_chestplate", "mite:adamantium_leggings", "mite:adamantium_boots",
+    "mite:ancient_metal_helmet", "mite:ancient_metal_chestplate", "mite:ancient_metal_leggings", "mite:ancient_metal_boots",
+    "mite:rusted_iron_helmet", "mite:rusted_iron_chestplate", "mite:rusted_iron_leggings", "mite:rusted_iron_boots",
+    "minecraft:iron_helmet", "minecraft:iron_chestplate", "minecraft:iron_leggings", "minecraft:iron_boots",
+    "minecraft:golden_helmet", "minecraft:golden_chestplate", "minecraft:golden_leggings", "minecraft:golden_boots"
+  ]
+}

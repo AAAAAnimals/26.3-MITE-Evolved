@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "white_wool",
+  "ingredients": [
+    "minecraft:bone_meal",
+    "minecraft:white_wool"
+  ],
+  "result": {"id": "minecraft:white_wool", "count": 1}
+}

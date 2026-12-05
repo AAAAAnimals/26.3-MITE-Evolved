@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "# #"
+                ],
+    "key":  {
+                "#":  "mite:gold_chain"
+            },
+    "result":  {
+                   "id":  "mite:gold_helmet_chain",
+                   "count":  1
+               }
+}

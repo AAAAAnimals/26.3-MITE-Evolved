@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:flower_rose" ],
+  "result": { "id": "minecraft:red_dye" }
+}

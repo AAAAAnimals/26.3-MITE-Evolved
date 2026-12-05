@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "# #",
+                    "# #"
+                ],
+    "key":  {
+                "#":  "mite:mithril_chain"
+            },
+    "result":  {
+                   "id":  "mite:mithril_boots_chain",
+                   "count":  1
+               }
+}

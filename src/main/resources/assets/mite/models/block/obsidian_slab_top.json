@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "mite:block/obsidian",
+    "side": "mite:block/obsidian",
+    "top": "mite:block/obsidian"
+  }
+}
+

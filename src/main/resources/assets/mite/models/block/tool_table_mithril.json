@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "#north",
+    "down": "mite:block/crafting_table/planks_oak",
+    "up": "mite:block/crafting_table/top",
+    "north": "mite:block/tool_table_mithril",
+    "south": "mite:block/tool_table_mithril",
+    "west": "mite:block/crafting_table/mithril/side",
+    "east": "mite:block/crafting_table/mithril/side"
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    "# #",
+                    " # "
+                ],
+    "key":  {
+                "#":  "mite:copper_nugget"
+            },
+    "result":  {
+                   "id":  "mite:copper_chain",
+                   "count":  1
+               }
+}

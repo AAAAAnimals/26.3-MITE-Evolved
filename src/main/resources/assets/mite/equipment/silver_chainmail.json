@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid": [ { "texture": "mite:silver_chainmail" } ],
+    "humanoid_leggings": [ { "texture": "mite:silver_chainmail" } ]
+  }
+}

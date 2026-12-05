@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:bucket_adamantium_water", "mite:flour", "mite:flour" ],
+  "result": { "id": "mite:dough", "count": 2 }
+}

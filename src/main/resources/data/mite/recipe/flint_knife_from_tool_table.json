@@ -1,0 +1,9 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        "mite:tool_table_flint"
+                    ],
+    "result":  {
+                   "id":  "mite:flint_knife"
+               }
+}

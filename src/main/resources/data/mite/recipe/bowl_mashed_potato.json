@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "minecraft:baked_potato", "mite:cheese", "mite:bowl_milk" ],
+  "result": { "id": "mite:bowl_mashed_potato" }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_anvil",
+  "textures": {
+    "body": "mite:block/copper_anvil",
+    "top": "mite:block/copper_anvil_top_damaged_1"
+  }
+}

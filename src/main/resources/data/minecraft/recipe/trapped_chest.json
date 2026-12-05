@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "#H" ],
+  "key": {
+    "#": "minecraft:chest",
+    "H": "minecraft:tripwire_hook"
+  },
+  "result": { "id": "minecraft:trapped_chest", "count": 1 }
+}

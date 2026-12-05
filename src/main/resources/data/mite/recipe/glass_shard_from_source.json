@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "minecraft:glass_pane" ],
+  "result": { "id": "mite:glass_shard", "count": 9 }
+}

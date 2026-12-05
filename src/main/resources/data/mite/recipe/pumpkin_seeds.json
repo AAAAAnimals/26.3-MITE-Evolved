@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ [ "minecraft:pumpkin", "mite:r196_directional_pumpkin" ] ],
+  "result": { "id": "minecraft:pumpkin_seeds", "count": 1 }
+}

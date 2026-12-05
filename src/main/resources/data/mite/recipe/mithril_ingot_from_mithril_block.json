@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "mite:mithril_block"
+  },
+  "pattern": [
+    "#"
+  ],
+  "result": {
+    "id": "mite:mithril_ingot",
+    "count": 9
+  }
+}

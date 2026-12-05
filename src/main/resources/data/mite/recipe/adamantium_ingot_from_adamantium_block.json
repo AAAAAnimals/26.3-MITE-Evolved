@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "mite:adamantium_block"
+  },
+  "pattern": [
+    "#"
+  ],
+  "result": {
+    "id": "mite:adamantium_ingot",
+    "count": 9
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "values": [
+    "mite:copper_pickaxe",
+    "mite:silver_pickaxe",
+    "mite:mithril_pickaxe",
+    "mite:adamantium_pickaxe",
+    "mite:ancient_metal_pickaxe",
+    "mite:rusted_iron_pickaxe",
+    "minecraft:iron_pickaxe",
+    "minecraft:golden_pickaxe",
+    "mite:copper_battleaxe",
+    "mite:silver_battleaxe",
+    "mite:gold_battleaxe",
+    "mite:iron_battleaxe",
+    "mite:mithril_battleaxe",
+    "mite:adamantium_battleaxe",
+    "mite:ancient_metal_battleaxe",
+    "mite:rusted_iron_battleaxe"
+  ]
+}

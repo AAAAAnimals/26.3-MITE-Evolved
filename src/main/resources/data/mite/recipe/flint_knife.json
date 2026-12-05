@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["Xs", "# "],
+  "key": {"X": "minecraft:flint", "#": "minecraft:stick", "s": ["minecraft:string", "mite:sinew"]},
+  "result": {"id": "mite:flint_knife"}
+}

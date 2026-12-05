@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "# #", "#|#", " | " ],
+  "key": { "#": "mite:copper_ingot", "|": "minecraft:stick" },
+  "result": { "id": "mite:copper_battleaxe" }
+}

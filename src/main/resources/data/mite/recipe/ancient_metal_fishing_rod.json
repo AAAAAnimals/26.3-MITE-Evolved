@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "  #", " #s", "#ms" ],
+  "key": { "#": "minecraft:stick", "s": "minecraft:string", "m": "mite:ancient_metal_nugget" },
+  "result": { "id": "mite:ancient_metal_fishing_rod" }
+}

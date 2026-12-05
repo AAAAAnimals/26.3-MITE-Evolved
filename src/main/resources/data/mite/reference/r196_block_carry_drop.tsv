@@ -1,0 +1,72 @@
+# R196-O272-CARRY-DROP.tsv -- mechanically derived from the R196 canonical classes (no hand typing).
+# For every can_be_carried=false id: does the R196 block class override dropBlockAsEntityItem( or d_( ?
+#   override=true  => the broken block still yields an ITEM (door/cake/skull/furnace...); modern unifies block and
+#                     item, so the port must NOT suppress this drop.
+#   override=false => R196 d_() returns null => the broken block yields NOTHING; the port suppresses its self-drop.
+# cols: r196_id	class	drop_override	port_ids
+7	BlockBedrock	false	minecraft:bedrock,mite:bedrock
+8	apd	false	minecraft:water_flow,mite:water_flow
+9	ape	false	minecraft:water,minecraft:water_still,mite:water,mite:water_still
+10	apd	false	minecraft:lava_flow,mite:lava_flow
+11	ape	false	minecraft:lava,minecraft:lava_still,mite:lava,mite:lava_still
+26	anb	true	minecraft:bed,minecraft:red_bed,mite:bed
+34	asu	true	minecraft:moving_piston,minecraft:piston_head
+36	asv	true	
+43	BlockDoubleSlab	true	
+51	aoi	true	minecraft:fire,mite:fire
+52	api	true	minecraft:mob_spawner,minecraft:spawner,mite:mob_spawner
+55	aqb	true	minecraft:redstone_dust,minecraft:redstone_wire,mite:redstone_dust
+59	anr	true	
+60	aof	true	minecraft:farmland,mite:farmland
+62	BlockFurnaceCobblestone	false	
+63	aqj	true	minecraft:oak_sign,minecraft:sign,mite:sign
+64	anz	true	minecraft:door_wood,minecraft:oak_door,mite:door_wood
+68	aqj	true	minecraft:oak_wall_sign
+71	anz	true	minecraft:door_iron,minecraft:iron_door,mite:door_iron
+74	aqc	true	
+75	apn	true	minecraft:not_gate,minecraft:redstone_torch_off,mite:not_gate,mite:redstone_torch_off
+83	aqe	true	minecraft:reeds,minecraft:sugar_cane,mite:reeds
+90	aps	true	minecraft:nether_portal,minecraft:portal,mite:mite_portal,mite:portal
+92	anh	true	minecraft:cake,mite:cake
+93	aqf	true	minecraft:repeater,minecraft:repeater_off,mite:repeater_off
+94	aqf	true	minecraft:repeater_on,mite:repeater_on
+99	aou	true	minecraft:brown_mushroom_block
+100	aou	true	minecraft:mushroom,minecraft:mushroom_block,minecraft:red_mushroom_block,mite:mushroom,mite:mushroom_block
+104	aqq	true	minecraft:attached_pumpkin_stem,minecraft:pumpkin_stem,mite:pumpkin_stem
+105	aqq	true	minecraft:attached_melon_stem,minecraft:melon_stem,mite:melon_stem
+115	apl	true	minecraft:nether_stalk,mite:nether_stalk,mite:nether_wart
+117	and	true	minecraft:brewing_stand,mite:brewing_stand
+118	anj	true	minecraft:cauldron,mite:cauldron
+119	aqw	true	minecraft:end_portal
+120	aqx	true	minecraft:end_portal_frame,minecraft:endframe,mite:end_portal_frame,mite:endframe
+124	aqd	true	minecraft:redstone_lamp_on,mite:redstone_lamp_on
+125	BlockDoubleSlab	true	
+127	anm	true	minecraft:cocoa,mite:cocoa
+132	arl	true	minecraft:trip_wire,minecraft:tripwire,mite:trip_wire
+137	ano	true	minecraft:command_block,mite:command_block
+140	aoj	true	minecraft:flower_pot,mite:flower_pot
+141	ani	false	minecraft:carrots,mite:carrots
+142	apt	true	minecraft:potatoes,mite:potatoes
+144	aqk	true	minecraft:creeper_head,minecraft:dragon_head,minecraft:player_head,minecraft:skeleton_skull,minecraft:skull,minecraft:wither_skeleton_skull,minecraft:zombie_head,mite:skull
+149	anp	true	minecraft:comparator,minecraft:comparator_off,mite:comparator_off
+150	anp	true	minecraft:comparator_on,mite:comparator_on
+208	anz	true	minecraft:copper_door,minecraft:door_copper,mite:copper_door,mite:door_copper
+209	anz	true	minecraft:door_silver,mite:door_silver,mite:silver_door
+210	anz	true	minecraft:door_gold,mite:door_gold,mite:gold_door
+211	anz	true	minecraft:door_mithril,mite:door_mithril,mite:mithril_door
+212	anz	true	minecraft:door_adamantium,mite:adamantium_door,mite:door_adamantium
+219	BlockFurnaceClay	false	minecraft:furnace_clay_burning,mite:furnace_clay_burning
+221	BlockFurnaceSandstone	false	minecraft:furnace_sandstone_burning,mite:furnace_sandstone_burning
+223	BlockFurnaceObsidian	false	minecraft:furnace_obsidian_burning,mite:furnace_obsidian_burning
+225	BlockFurnaceNetherrack	false	minecraft:furnace_netherrack_burning,mite:furnace_netherrack_burning
+226	BlockDoubleSlab	true	minecraft:obsidian_double_slab,mite:obsidian_double_slab
+234	BlockOnion	false	minecraft:onions,mite:onions
+235	BlockCropsDead	true	minecraft:crops,minecraft:crops_dead,minecraft:wheat,mite:crops,mite:crops_dead,mite:wheat
+236	BlockCarrotDead	false	minecraft:carrot_dead,mite:carrot_dead
+237	BlockPotatoDead	false	minecraft:potato_dead,mite:potato_dead
+238	BlockOnionDead	false	minecraft:onions_dead,mite:onions_dead
+246	BlockSpark	false	minecraft:invisible,minecraft:spark,mite:invisible,mite:spark
+248	BlockFlowerPotMulti	true	minecraft:flower_pot_multi,mite:flower_pot_multi,mite:potted_daisy
+251	BlockFurnaceHardenedClay	false	minecraft:furnace_hardened_clay_burning,mite:furnace_hardened_clay_burning
+253	anz	true	minecraft:door_ancient_metal,mite:ancient_metal_door,mite:door_ancient_metal
+95	BlockMantleOrCore	false	minecraft:mantle_or_core,mite:core,mite:mantle,mite:mantle_or_core

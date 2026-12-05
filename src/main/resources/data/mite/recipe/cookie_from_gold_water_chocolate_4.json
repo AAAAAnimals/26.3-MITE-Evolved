@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "mite:bucket_gold_water",
+    "mite:flour",
+    "mite:flour",
+    "mite:flour",
+    "mite:flour",
+    "mite:chocolate",
+    "mite:chocolate",
+    "mite:chocolate",
+    "mite:chocolate"
+  ],
+  "result": {
+    "id": "minecraft:cookie",
+    "count": 16
+  }
+}

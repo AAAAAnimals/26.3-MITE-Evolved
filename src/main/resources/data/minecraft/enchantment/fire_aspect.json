@@ -1,0 +1,16 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.minecraft.fire_aspect"
+  },
+  "effects": {},
+  "max_cost": { "base": 30, "per_level_above_first": 20 },
+  "max_level": 2,
+  "min_cost": { "base": 11, "per_level_above_first": 20 },
+  "primary_items": "#mite:enchantable/sword_family",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#mite:enchantable/sword_family",
+  "weight": 5
+}

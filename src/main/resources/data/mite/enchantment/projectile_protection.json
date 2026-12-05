@@ -1,0 +1,13 @@
+{
+  "anvil_cost": 4,
+  "description": { "translate": "enchantment.mite.projectile_protection" },
+  "effects": {},
+  "exclusive_set": "#mite:protection_exclusive",
+  "max_cost": { "base": 10, "per_level_above_first": 10 },
+  "max_level": 4,
+  "min_cost": { "base": 1, "per_level_above_first": 10 },
+  "primary_items": "#mite:explosion_projectile_armor",
+  "slots": [ "chest", "legs" ],
+  "supported_items": "#mite:explosion_projectile_armor",
+  "weight": 25
+}

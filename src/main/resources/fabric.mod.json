@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "mite",
+  "version": "${version}",
+  "name": "26.3-MITE-Evolved",
+  "description": "An unofficial personal-interest port of MITE R196 gameplay to Minecraft 26.3, maintained by Animal. Original and third-party rights remain with their respective owners; see THIRD_PARTY_NOTICES.md.",
+  "authors": [
+    "Animal"
+  ],
+  "contact": {},
+  "license": "LicenseRef-Animal-Noncommercial",
+  "icon": "assets/mite/icon.png",
+  "environment": "*",
+  "accessWidener": "mite.accesswidener",
+  "entrypoints": {
+    "main": [
+      "com.mite.MiteMod"
+    ],
+    "client": [
+      "com.mite.client.MiteModClient"
+    ]
+  },
+  "mixins": [
+    "mite.mixins.json",
+    "mite.firework.mixins.json",
+    "mite.followup.mixins.json",
+    "mite.interaction.mixins.json",
+    "mite.entity-support.mixins.json",
+    "mite.hanging-air.mixins.json",
+    "mite.note-instrument.mixins.json",
+    "mite.parallel-repair.mixins.json",
+    {
+      "config": "mite.client.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "mite.createworld.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "mite.strongbox.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

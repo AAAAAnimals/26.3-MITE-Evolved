@@ -1,0 +1,10 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:special",
+                  "base":  "mite:item/ancient_metal_chest",
+                  "model":  {
+                                "type":  "minecraft:chest",
+                                "texture":  "mite:ancient_metal_single"
+                            }
+              }
+}

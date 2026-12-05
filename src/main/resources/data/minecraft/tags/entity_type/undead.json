@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mite:nightwing",
+    "mite:shadow",
+    "mite:wight",
+    "mite:longdead",
+    "mite:longdead_guardian",
+    "mite:revenant",
+    "mite:skeleton_lord",
+    "mite:ancient_skeleton_lord"
+  ]
+}

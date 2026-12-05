@@ -1,0 +1,44 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "mite:mite_overworld",
+      "generator": {
+        "type": "mite:mite_overworld",
+        "biome_source": {
+          "type": "mite:mite_overworld",
+          "seed": 0,
+          "world_type": "LARGE_BIOMES"
+        },
+        "seed": 0,
+        "world_type": "LARGE_BIOMES",
+        "release": 196,
+        "release_origin": "created_r196",
+        "cobweb_seed": 0
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "mite:mite_nether",
+      "generator": {
+        "type": "mite:mite_nether",
+        "biome_source": {"type": "minecraft:fixed", "biome": "mite:hell"},
+        "seed": 0
+      }
+    },
+    "minecraft:the_end": {
+      "type": "mite:mite_end",
+      "generator": {
+        "type": "mite:mite_end",
+        "biome_source": {"type": "minecraft:fixed", "biome": "minecraft:the_end"},
+        "seed": 0
+      }
+    },
+    "mite:underworld": {
+      "type": "mite:mite_underworld",
+      "generator": {
+        "type": "mite:mite_underworld",
+        "biome_source": {"type": "mite:mite_underworld", "seed": 0},
+        "seed": 0
+      }
+    }
+  }
+}

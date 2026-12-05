@@ -1,0 +1,10 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:special",
+                  "base":  "mite:item/gold_chest",
+                  "model":  {
+                                "type":  "minecraft:chest",
+                                "texture":  "mite:gold_single"
+                            }
+              }
+}

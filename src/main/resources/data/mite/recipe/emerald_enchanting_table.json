@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" B ", "E#E", "###"],
+  "key": {
+    "B": "minecraft:book",
+    "E": "minecraft:emerald",
+    "#": "minecraft:obsidian"
+  },
+  "result": {"id": "mite:emerald_enchanting_table", "count": 1}
+}

@@ -1,0 +1,14 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:spider",
+    "minecraft:cave_spider",
+    "minecraft:silverfish",
+    "mite:wood_spider",
+    "mite:demon_spider",
+    "mite:phase_spider",
+    "mite:hoary_silverfish",
+    "mite:copperspine",
+    "mite:netherspawn"
+  ]
+}

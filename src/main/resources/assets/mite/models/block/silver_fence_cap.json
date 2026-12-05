@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_bars_cap",
+  "textures": {
+    "bars": "mite:block/silver_fence",
+    "edge": "mite:block/silver_fence"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:flower_allium" ],
+  "result": { "id": "minecraft:magenta_dye" }
+}

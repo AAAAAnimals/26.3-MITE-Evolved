@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "IL", "s#" ],
+  "key": {
+    "I": "mite:ancient_metal_ingot",
+    "L": "minecraft:leather",
+    "s": "minecraft:stick",
+    "#": "#minecraft:planks"
+  },
+  "result": { "id": "mite:tool_table_ancient_metal" }
+}

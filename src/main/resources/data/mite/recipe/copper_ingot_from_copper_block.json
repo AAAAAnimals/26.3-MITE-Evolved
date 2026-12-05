@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "mite:copper_block"
+  },
+  "pattern": [
+    "#"
+  ],
+  "result": {
+    "id": "mite:copper_ingot",
+    "count": 9
+  }
+}

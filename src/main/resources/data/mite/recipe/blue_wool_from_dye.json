@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "blue_wool",
+  "ingredients": [
+    "minecraft:lapis_lazuli",
+    "minecraft:white_wool"
+  ],
+  "result": {"id": "minecraft:blue_wool", "count": 1}
+}

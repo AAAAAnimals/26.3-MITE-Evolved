@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "# #", "###", "# #" ],
+  "key": { "#": "mite:ancient_metal_ingot" },
+  "result": { "id": "mite:ancient_metal_horse_armor" }
+}

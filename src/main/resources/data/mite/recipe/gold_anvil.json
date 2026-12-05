@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["III", " i ", "iii"],
+  "key": {
+    "I": "minecraft:gold_block",
+    "i": "minecraft:gold_ingot"
+  },
+  "result": {"id": "mite:gold_anvil", "count": 1}
+}

@@ -1,0 +1,17 @@
+{
+  "ambient_light": 0.0,
+  "attributes": {},
+  "coordinate_scale": 1.0,
+  "has_ceiling": false,
+  "has_ender_dragon_fight": false,
+  "has_fixed_time": true,
+  "has_skylight": false,
+  "height": 256,
+  "logical_height": 256,
+  "min_y": 0,
+  "infiniburn": "#minecraft:infiniburn_end",
+  "monster_spawn_block_light_limit": 0,
+  "monster_spawn_light_level": 7,
+  "skybox": "end",
+  "timelines": "#minecraft:in_end"
+}

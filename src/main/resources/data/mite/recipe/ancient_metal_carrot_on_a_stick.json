@@ -1,0 +1,5 @@
+{
+  "type": "mite:tag_propagating_shapeless",
+  "ingredients": [ "mite:ancient_metal_fishing_rod", "minecraft:carrot" ],
+  "result": { "id": "mite:ancient_metal_carrot_on_a_stick" }
+}

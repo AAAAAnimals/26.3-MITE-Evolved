@@ -1,0 +1,46 @@
+# R196 附魔为准：删除原版重复/非 R196 附魔（2026-10-12 用户裁决 A2）
+#
+# 依据 reference/MITE-R196-verified-src/aau.java:6-43 的 R196 附魔集合
+# （id 0-7 / 16-21 / 32-35 / 48-51 / 80-95）。
+#
+# 重复对（原版 → MITE 版，MITE 版保留）：
+#   minecraft:protection            → mite:protection            (aau:9  id 0  abg)
+#   minecraft:fire_protection       → mite:fire_protection       (aau:10 id 1)
+#   minecraft:feather_falling       → mite:fall_protection       (aau:11 id 2)
+#   minecraft:blast_protection      → mite:explosion_protection  (aau:12 id 3)
+#   minecraft:projectile_protection → mite:projectile_protection (aau:13 id 4)
+#   minecraft:efficiency            → mite:digging               (aau:26 id 32 aat)
+#   minecraft:infinity              → mite:arrow_recovery        (aau:29 id 51 EnchantmentArrowRecovery)
+#   minecraft:luck_of_the_sea       → mite:fishing_fortune       (aau:31 id 81 EnchantmentFishingFortune)
+#   minecraft:piercing              → mite:piercing              (aau:44 id 92 EnchantmentPiercing)
+#   minecraft:lure                  → R196 无 lure（aau 无 id 61/62）→ 一并删除 mite:lure
+#
+# 非 R196（原版新增，R196 无）：
+minecraft:protection
+minecraft:fire_protection
+minecraft:feather_falling
+minecraft:blast_protection
+minecraft:projectile_protection
+minecraft:efficiency
+minecraft:infinity
+minecraft:luck_of_the_sea
+minecraft:lure
+minecraft:piercing
+minecraft:mending
+minecraft:frost_walker
+minecraft:depth_strider
+minecraft:soul_speed
+minecraft:swift_sneak
+minecraft:loyalty
+minecraft:riptide
+minecraft:channeling
+minecraft:impaling
+minecraft:multishot
+minecraft:quick_charge
+minecraft:density
+minecraft:breach
+minecraft:wind_burst
+minecraft:sweeping_edge
+minecraft:vanishing_curse
+minecraft:binding_curse
+minecraft:lunge

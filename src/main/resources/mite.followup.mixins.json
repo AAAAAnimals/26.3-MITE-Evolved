@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.mite.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "R196FireworkDyeStarBridgeMixin",
+    "R196FireworkDyeFadeBridgeMixin",
+    "R196MilkBucketFireFallbackMixin",
+    "R196EnderEyeStrongholdQueryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "variants": {
+    "axis=x,destination=0": {
+      "model": "mite:block/mite_portal_runegate"
+    },
+    "axis=z,destination=0": {
+      "model": "mite:block/mite_portal_runegate",
+      "y": 90
+    },
+    "axis=x,destination=1": {
+      "model": "mite:block/mite_portal_portal"
+    },
+    "axis=z,destination=1": {
+      "model": "mite:block/mite_portal_portal",
+      "y": 90
+    },
+    "axis=x,destination=2": {
+      "model": "mite:block/mite_portal_portal_nether"
+    },
+    "axis=z,destination=2": {
+      "model": "mite:block/mite_portal_portal_nether",
+      "y": 90
+    },
+    "axis=x,destination=3": {
+      "model": "mite:block/mite_portal_runegate"
+    },
+    "axis=z,destination=3": {
+      "model": "mite:block/mite_portal_runegate",
+      "y": 90
+    },
+    "axis=x,destination=4": {
+      "model": "mite:block/mite_portal_runegate"
+    },
+    "axis=z,destination=4": {
+      "model": "mite:block/mite_portal_runegate",
+      "y": 90
+    },
+    "axis=x,destination=5": {
+      "model": "mite:block/mite_portal_portal"
+    },
+    "axis=z,destination=5": {
+      "model": "mite:block/mite_portal_portal",
+      "y": 90
+    },
+    "axis=x,destination=6": {
+      "model": "mite:block/mite_portal_portal_nether"
+    },
+    "axis=z,destination=6": {
+      "model": "mite:block/mite_portal_portal_nether",
+      "y": 90
+    },
+    "axis=x,destination=7": {
+      "model": "mite:block/mite_portal_runegate"
+    },
+    "axis=z,destination=7": {
+      "model": "mite:block/mite_portal_runegate",
+      "y": 90
+    },
+    "axis=x,destination=8": {
+      "model": "mite:block/mite_portal_runegate"
+    },
+    "axis=z,destination=8": {
+      "model": "mite:block/mite_portal_runegate",
+      "y": 90
+    },
+    "axis=x,destination=9": {
+      "model": "mite:block/mite_portal_portal"
+    },
+    "axis=z,destination=9": {
+      "model": "mite:block/mite_portal_portal",
+      "y": 90
+    },
+    "axis=x,destination=10": {
+      "model": "mite:block/mite_portal_portal_nether"
+    },
+    "axis=z,destination=10": {
+      "model": "mite:block/mite_portal_portal_nether",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:block/template_bed",
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 9, 16],
+      "faces": {
+        "up": {"uv": [16, 0, 0, 16], "rotation": 90, "texture": "#up"},
+        "north": {"uv": [0, 7, 16, 16], "texture": "#north", "cullface": "north"},
+        "west": {"uv": [16, 7, 0, 16], "texture": "#west", "cullface": "west"},
+        "east": {"uv": [0, 7, 16, 16], "texture": "#east", "cullface": "east"}
+      }
+    },
+    {
+      "from": [0, 3, 0],
+      "to": [16, 9, 16],
+      "faces": {
+        "down": {"uv": [0, 16, 16, 0], "texture": "#down"}
+      }
+    }
+  ]
+}

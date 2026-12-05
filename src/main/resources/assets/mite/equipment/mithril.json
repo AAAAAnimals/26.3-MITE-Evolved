@@ -1,0 +1,7 @@
+{
+  "layers": {
+    "humanoid": [ { "texture": "mite:mithril" } ],
+    "humanoid_leggings": [ { "texture": "mite:mithril" } ],
+    "horse_body": [ { "texture": "mite:mithril" } ]
+  }
+}

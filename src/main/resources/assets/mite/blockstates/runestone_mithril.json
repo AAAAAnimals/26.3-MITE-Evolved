@@ -1,0 +1,52 @@
+{
+    "variants":  {
+                     "rune=5":  {
+                                    "model":  "mite:block/runestone_mithril_5"
+                                },
+                     "rune=10":  {
+                                     "model":  "mite:block/runestone_mithril_10"
+                                 },
+                     "rune=12":  {
+                                     "model":  "mite:block/runestone_mithril_12"
+                                 },
+                     "rune=15":  {
+                                     "model":  "mite:block/runestone_mithril_15"
+                                 },
+                     "rune=4":  {
+                                    "model":  "mite:block/runestone_mithril_4"
+                                },
+                     "rune=6":  {
+                                    "model":  "mite:block/runestone_mithril_6"
+                                },
+                     "rune=11":  {
+                                     "model":  "mite:block/runestone_mithril_11"
+                                 },
+                     "rune=7":  {
+                                    "model":  "mite:block/runestone_mithril_7"
+                                },
+                     "rune=9":  {
+                                    "model":  "mite:block/runestone_mithril_9"
+                                },
+                     "rune=1":  {
+                                    "model":  "mite:block/runestone_mithril_1"
+                                },
+                     "rune=3":  {
+                                    "model":  "mite:block/runestone_mithril_3"
+                                },
+                     "rune=14":  {
+                                     "model":  "mite:block/runestone_mithril_14"
+                                 },
+                     "rune=8":  {
+                                    "model":  "mite:block/runestone_mithril_8"
+                                },
+                     "rune=13":  {
+                                     "model":  "mite:block/runestone_mithril_13"
+                                 },
+                     "rune=2":  {
+                                    "model":  "mite:block/runestone_mithril_2"
+                                },
+                     "rune=0":  {
+                                    "model":  "mite:block/runestone_mithril_0"
+                                }
+                 }
+}

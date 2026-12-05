@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:bucket_ancient_metal_milk", "mite:bucket_ancient_metal_milk", "mite:bucket_ancient_metal_milk", "mite:bucket_ancient_metal_milk", "mite:bucket_ancient_metal_milk" ],
+  "result": { "id": "mite:cheese", "count": 5 }
+}

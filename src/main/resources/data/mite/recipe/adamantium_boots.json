@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "# #", "# #" ],
+  "key": { "#": "mite:adamantium_ingot" },
+  "result": { "id": "mite:adamantium_boots" }
+}

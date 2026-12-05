@@ -1,0 +1,11 @@
+{
+  "parent": "mite:block/bed_head_rotated",
+  "textures": {
+    "particle": "mite:block/bed/bed_head_top",
+    "north": "mite:block/bed/bed_head_end",
+    "east": "mite:block/bed/bed_head_side",
+    "west": "mite:block/bed/bed_head_side",
+    "up": "mite:block/bed/bed_head_top",
+    "down": "minecraft:block/oak_planks"
+  }
+}

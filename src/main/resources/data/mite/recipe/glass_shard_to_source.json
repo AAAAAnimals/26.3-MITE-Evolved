@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "###", "###", "###" ],
+  "key": { "#": "mite:glass_shard" },
+  "result": { "id": "minecraft:glass_pane", "count": 1 }
+}

@@ -1,0 +1,14 @@
+{
+    "replace":  false,
+    "values":  [
+                   "mite:copper_ore",
+                   "mite:silver_ore",
+                   "mite:mithril_ore",
+                   "mite:adamantium_ore",
+                   "mite:copper_block",
+                   "mite:silver_block",
+                   "mite:mithril_block",
+                   "mite:adamantium_block",
+                   "mite:ancient_metal_block"
+               ]
+}

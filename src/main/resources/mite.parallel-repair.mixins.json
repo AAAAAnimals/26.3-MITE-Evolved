@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "package": "com.mite.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "R196DaylightInteractionMixin",
+    "R196ItemFrameRotationMixin",
+    "R196ItemFrameRotationAccessMixin",
+    "R196ItemFrameHitRecoveryMixin",
+    "R196LeashKnotReleaseMixin",
+    "R196LeashedMobReleaseMixin",
+    "R196FishingGroundGateMixin",
+    "R196PigServerAiEntryMixin",
+    "R196EnderEyePortalReplaceMixin",
+    "R196PlayerCrouchDimensionsMixin",
+    "R196EggHatchSpaceMixin",
+    "R196ReceivedPlayerMotionMixin",
+    "R196PlayerMotionReceiptMixin"
+  ],
+  "client": [
+    "client.R196ItemFrameRotationRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

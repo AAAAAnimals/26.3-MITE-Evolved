@@ -1,0 +1,191 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "0"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_1",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "1"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_2",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "2"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_3",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "3"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_4",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "4"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_5",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "5"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_6",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "6"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_7",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "7"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_8",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "8"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_9",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "9"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_10",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "10"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_11",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "11"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_12",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "12"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_13",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "13"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_14",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "14"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_mithril_15",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_mithril",
+                "state": {
+                  "rune": "15"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

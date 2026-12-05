@@ -1,0 +1,15 @@
+{
+    "replace":  true,
+    "values":  [
+                   "#mite:enchantable/fortune",
+                   "#mite:enchantable/butchering",
+                   "minecraft:shears",
+                   "mite:copper_shears",
+                   "mite:silver_shears",
+                   "mite:gold_shears",
+                   "mite:rusted_iron_shears",
+                   "mite:mithril_shears",
+                   "mite:adamantium_shears",
+                   "mite:ancient_metal_shears"
+               ]
+}

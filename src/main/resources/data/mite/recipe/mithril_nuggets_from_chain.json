@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "mite:mithril_chain"
+  },
+  "pattern": [
+    "#"
+  ],
+  "result": {
+    "id": "mite:mithril_nugget",
+    "count": 4
+  }
+}

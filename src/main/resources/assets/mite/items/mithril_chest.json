@@ -1,0 +1,10 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:special",
+                  "base":  "mite:item/mithril_chest",
+                  "model":  {
+                                "type":  "minecraft:chest",
+                                "texture":  "mite:mithril_single"
+                            }
+              }
+}

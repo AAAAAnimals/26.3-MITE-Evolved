@@ -1,0 +1,59 @@
+# O-229: vanilla advancements that reference content removed by this port.
+# Their parent chain reaches a removed id, so the advancement codec fails and
+# the server logs "Couldn't load advancements: [...]". They are excluded while
+# the registry resources are enumerated (zero parse errors), identical semantics
+# to REMOVED_BIOMES: removal = not registered.
+# The comment above each id names the first removed id found while walking
+# parent -> ... -> root (see BLD-229-report.md).
+# minecraft:arrow
+minecraft:adventure/shoot_arrow
+# minecraft:allay
+minecraft:husbandry/allay_deliver_cake_to_note_block
+# minecraft:conduit
+minecraft:nether/all_effects
+# minecraft:wind_charge
+minecraft:nether/all_potions
+# nether/root -> minecraft:red_nether_bricks
+minecraft:nether/brew_potion
+# nether/get_wither_skull -> minecraft:wither_skeleton
+minecraft:nether/create_beacon
+# nether/get_wither_skull -> minecraft:wither_skeleton
+minecraft:nether/create_full_beacon
+# nether/root -> minecraft:red_nether_bricks
+minecraft:nether/fast_travel
+# nether/root -> minecraft:red_nether_bricks
+minecraft:nether/find_fortress
+# minecraft:wither_skeleton
+minecraft:nether/get_wither_skull
+# nether/find_bastion -> minecraft:polished_blackstone
+minecraft:nether/loot_bastion
+# nether/root -> minecraft:red_nether_bricks
+minecraft:nether/obtain_blaze_rod
+# nether/root -> minecraft:red_nether_bricks
+minecraft:nether/return_to_sender
+# nether/get_wither_skull -> minecraft:wither_skeleton
+minecraft:nether/summon_wither
+# nether/root -> minecraft:red_nether_bricks
+minecraft:nether/uneasy_alliance
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/cure_zombie_villager
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/enchant_item
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/enter_the_end
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/enter_the_nether
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/follow_ender_eye
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/form_obsidian
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/iron_tools
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/lava_bucket
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/mine_diamond
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/obtain_armor
+# story/upgrade_tools -> minecraft:stone_pickaxe
+minecraft:story/smelt_iron

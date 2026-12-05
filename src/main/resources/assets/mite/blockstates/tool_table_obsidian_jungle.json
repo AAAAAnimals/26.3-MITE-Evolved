@@ -1,0 +1,7 @@
+{
+    "variants":  {
+                     "":  {
+                              "model":  "mite:block/tool_table_obsidian_jungle"
+                          }
+                 }
+}

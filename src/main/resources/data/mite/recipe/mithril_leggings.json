@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "###", "# #", "# #" ],
+  "key": { "#": "mite:mithril_ingot" },
+  "result": { "id": "mite:mithril_leggings" }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:bucket_gold_milk", "mite:bucket_gold_milk" ],
+  "result": { "id": "mite:cheese", "count": 2 }
+}

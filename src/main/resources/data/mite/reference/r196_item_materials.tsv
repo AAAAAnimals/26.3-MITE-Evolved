@@ -1,0 +1,670 @@
+# kind	id	field	ref_name	materials
+item	0	h	shovelIron	iron,wood
+item	1	i	pickaxeIron	iron,wood
+item	2	j	axeIron	iron,wood
+item	3	k	flintAndSteel	flint,iron
+item	4	l	apple	fruit
+item	5	m	bow	wood
+item	7	o	coal	coal
+item	8	p	diamond	diamond
+item	9	q	ingotIron	iron
+item	10	r	ingotGold	gold
+item	11	s	swordIron	iron,wood
+item	13	u	shovelWood	wood
+item	24	F	stick	wood
+item	25	G	bowl	wood
+item	26	bowlMushroomStew	mushroomStew	wood,mushroom_stew
+item	27	I	swordGold	gold,wood
+item	28	J	shovelGold	gold,wood
+item	29	K	pickaxeGold	gold,wood
+item	30	L	axeGold	gold,wood
+item	31	M	string	silk
+item	32	N	feather	feather
+item	33	O	sulphur	gunpowder
+item	36	R	hoeIron	iron,wood
+item	38	T	hoeGold	gold,wood
+item	39	U	seeds	seed
+item	40	V	wheat	plants
+item	41	W	bread	bread
+item	42	X	helmetCloth	leather
+item	43	Y	chestplateCloth	leather
+item	44	Z	leggingsCloth	leather
+item	45	aa	bootsCloth	leather
+item	46	helmetChainIron	helmetChainIron	iron
+item	47	plateChainIron	chestplateChainIron	iron
+item	48	legsChainIron	leggingsChainIron	iron
+item	49	bootsChainIron	bootsChainIron	iron
+item	50	af	helmetIron	iron
+item	51	ag	chestplateIron	iron
+item	52	ah	leggingsIron	iron
+item	53	ai	bootsIron	iron
+item	58	an	helmetGold	gold
+item	59	ao	chestplateGold	gold
+item	60	ap	leggingsGold	gold
+item	61	aq	bootsGold	gold
+item	62	ar	flint	flint
+item	63	as	porkchopRaw	meat
+item	64	at	porkchopCooked	meat
+item	65	au	painting	cloth,wood
+item	66	av	appleGold	fruit,gold
+item	67	aw	sign	wood
+item	68	ax	doorWood	wood
+item	69	bucketIronEmpty	bucket	iron
+item	70	bucketIronWater	bucketWater	iron,water
+item	71	bucketIronLava	bucketLava	iron,lava
+item	72	aB	minecart	iron
+item	73	aC	saddle	leather
+item	74	aD	doorIron	iron
+item	75	aE	redstone	circuits
+item	76	aF	snowball	snow
+item	77	aG	boat	wood
+item	78	aH	leather	leather
+item	79	bucketIronMilk	milk	iron,milk
+item	80	aJ	brick	clay
+item	81	aK	clay	clay
+item	82	aL	reeds	plants
+item	83	aM	paper	paper
+item	84	aN	book	paper,leather
+item	85	aO		slime
+item	86	aP	minecartChest	iron,wood
+item	87	aQ	minecartFurnace	iron,stone
+item	88	aR	egg	meat
+item	89	aS	compass	iron,redstone
+item	90	fishingRodIron	fishingRod	wood,iron
+item	91	aU	clock	gold,redstone
+item	92	aV	yellowDust	glowstone
+item	93	aW	fishRaw	meat
+item	94	aX	fishCooked	meat
+item	95	aY	dyePowder	dye
+item	96	aZ	bone	bone
+item	97	ba	sugar	sugar
+item	98	bb	cake	cake
+item	99	bc	bed	wood,cloth
+item	100	bd	diode	circuits
+item	101	be	cookie	desert
+item	102	bf	map	paper
+item	103	bg	shears	iron
+item	104	bh	melon	fruit
+item	105	bi	seeds_pumpkin	seed
+item	106	bj	seeds_melon	seed
+item	107	bk	beefRaw	meat
+item	108	bl	beefCooked	meat
+item	109	bm	chickenRaw	meat
+item	110	bn	chickenCooked	meat
+item	111	bo	rottenFlesh	meat
+item	112	bp	enderPearl	ender_pearl
+item	113	bq	blazeRod	blaze
+item	114	br	ghastTear	water
+item	115	bs	goldNugget	gold
+item	116	bt	netherStalkSeeds	seed
+item	117	bu	potion	glass
+item	118	bv	glassBottle	glass
+item	119	bw	spiderEye	meat
+item	120	bx	fermentedSpiderEye	meat
+item	121	by	blazePowder	blaze
+item	122	bz	magmaCream	stone
+item	123	bA	brewingStand	iron
+item	124	bB	cauldron	iron
+item	125	bC	eyeOfEnder	ender_pearl,blaze
+item	126	bD	speckledMelon	fruit,gold
+item	127	bE	monsterPlacer	iron
+item	128	bF	expBottle	glass
+item	129	bG	fireball	gunpowder,blaze,coal
+item	130	bH	writingBook	paper,leather
+item	131	bI	writtenBook	paper,leather
+item	132	bJ	emerald	emerald
+item	133	bK	frame	wood,leather
+item	134	bL	flowerPot	circuits
+item	135	bM	carrots	seed
+item	136	bN	potato	seed
+item	137	bO	potatoBaked	vegetable
+item	138	bP	potatoPoisonous	vegetable
+item	139	bQ	emptyMap	paper
+item	140	bR	carrotGolden	vegetable
+item	141	bS	skull	bone
+item	142	carrotOnAStickIron	carrotOnAStick	wood,iron
+item	143	bU	netherStar	stone
+item	144	bV	pumpkinPie	bone
+item	145	bW	fireworks	gunpowder,blaze,coal
+item	146	bX	fireworksCharge	gunpowder,blaze,coal
+item	147	bY	enchantedBook	paper,leather
+item	148	bZ	comparator	redstone,coal,quartz,stone
+item	149	ca	netherbrick	stone
+item	150	cb	netherquartz	quartz
+item	151	cc	minecartTnt	iron,tnt
+item	152	cd	minecartHopper	iron
+item	161	ce	horsearmormetal	iron
+item	162	cf	horsearmorgold	gold
+item	164	ch	leash	silk,slime
+item	165	ci	nameTag	leather
+item	700	copperNugget	copperNugget	copper
+item	701	silverNugget	silverNugget	silver
+item	702	ironNugget	ironNugget	iron
+item	703	mithrilNugget	mithrilNugget	mithril
+item	704	adamantiumNugget	adamantiumNugget	adamantium
+item	705	ancientMetalNugget	ancientMetalNugget	ancient_metal
+item	706	ingotCopper	ingotCopper	copper
+item	707	ingotSilver	ingotSilver	silver
+item	708	ingotMithril	ingotMithril	mithril
+item	709	ingotAdamantium	ingotAdamantium	adamantium
+item	710	ingotAncientMetal	ingotAncientMetal	ancient_metal
+item	711	pickaxeCopper	pickaxeCopper	copper,wood
+item	712	pickaxeSilver	pickaxeSilver	silver,wood
+item	713	pickaxeMithril	pickaxeMithril	mithril,wood
+item	714	pickaxeAdamantium	pickaxeAdamantium	adamantium,wood
+item	715	pickaxeRustedIron	pickaxeRustedIron	rusted_iron,wood
+item	983	pickaxeAncientMetal	pickaxeAncientMetal	ancient_metal,wood
+item	716	shovelFlint	shovelFlint	flint,wood
+item	717	shovelCopper	shovelCopper	copper,wood
+item	718	shovelSilver	shovelSilver	silver,wood
+item	719	shovelMithril	shovelMithril	mithril,wood
+item	720	shovelAdamantium	shovelAdamantium	adamantium,wood
+item	721	shovelRustedIron	shovelRustedIron	rusted_iron,wood
+item	984	shovelAncientMetal	shovelAncientMetal	ancient_metal,wood
+item	722	hatchetFlint	hatchetFlint	flint,wood
+item	723	axeFlint	axeFlint	flint,wood
+item	724	axeCopper	axeCopper	copper,wood
+item	725	axeSilver	axeSilver	silver,wood
+item	726	axeMithril	axeMithril	mithril,wood
+item	727	axeAdamantium	axeAdamantium	adamantium,wood
+item	728	axeRustedIron	axeRustedIron	rusted_iron,wood
+item	985	axeAncientMetal	axeAncientMetal	ancient_metal,wood
+item	729	hoeCopper	hoeCopper	copper,wood
+item	730	hoeSilver	hoeSilver	silver,wood
+item	731	hoeMithril	hoeMithril	mithril,wood
+item	732	hoeAdamantium	hoeAdamantium	adamantium,wood
+item	733	hoeRustedIron	hoeRustedIron	rusted_iron,wood
+item	986	hoeAncientMetal	hoeAncientMetal	ancient_metal,wood
+item	734	warHammerCopper	warHammerCopper	copper,wood
+item	735	warHammerSilver	warHammerSilver	silver,wood
+item	736	warHammerGold	warHammerGold	gold,wood
+item	737	warHammerIron	warHammerIron	iron,wood
+item	738	warHammerMithril	warHammerMithril	mithril,wood
+item	739	warHammerAdamantium	warHammerAdamantium	adamantium,wood
+item	740	warHammerRustedIron	warHammerRustedIron	rusted_iron,wood
+item	987	warHammerAncientMetal	warHammerAncientMetal	ancient_metal,wood
+item	741	mattockCopper	mattockCopper	copper,wood
+item	742	mattockSilver	mattockSilver	silver,wood
+item	743	mattockGold	mattockGold	gold,wood
+item	744	mattockIron	mattockIron	iron,wood
+item	745	mattockMithril	mattockMithril	mithril,wood
+item	746	mattockAdamantium	mattockAdamantium	adamantium,wood
+item	747	mattockRustedIron	mattockRustedIron	rusted_iron,wood
+item	988	mattockAncientMetal	mattockAncientMetal	ancient_metal,wood
+item	748	battleAxeCopper	battleAxeCopper	copper,wood
+item	749	battleAxeSilver	battleAxeSilver	silver,wood
+item	750	battleAxeGold	battleAxeGold	gold,wood
+item	751	battleAxeIron	battleAxeIron	iron,wood
+item	752	battleAxeMithril	battleAxeMithril	mithril,wood
+item	753	battleAxeAdamantium	battleAxeAdamantium	adamantium,wood
+item	754	battleAxeRustedIron	battleAxeRustedIron	rusted_iron,wood
+item	989	battleAxeAncientMetal	battleAxeAncientMetal	ancient_metal,wood
+item	755	scytheCopper	scytheCopper	copper,wood
+item	756	scytheSilver	scytheSilver	silver,wood
+item	757	scytheGold	scytheGold	gold,wood
+item	758	scytheIron	scytheIron	iron,wood
+item	759	scytheMithril	scytheMithril	mithril,wood
+item	760	scytheAdamantium	scytheAdamantium	adamantium,wood
+item	761	scytheRustedIron	scytheRustedIron	rusted_iron,wood
+item	990	scytheAncientMetal	scytheAncientMetal	ancient_metal,wood
+item	762	shearsCopper	shearsCopper	copper
+item	763	shearsSilver	shearsSilver	silver
+item	764	shearsGold	shearsGold	gold
+item	765	shearsMithril	shearsMithril	mithril
+item	766	shearsAdamantium	shearsAdamantium	adamantium
+item	991	shearsAncientMetal	shearsAncientMetal	ancient_metal
+item	767	knifeFlint	knifeFlint	flint,wood
+item	768	cudgelWood	cudgelWood	wood
+item	769	clubWood	clubWood	wood
+item	772	swordCopper	swordCopper	copper,wood
+item	773	swordSilver	swordSilver	silver,wood
+item	774	swordMithril	swordMithril	mithril,wood
+item	775	swordAdamantium	swordAdamantium	adamantium,wood
+item	776	swordRustedIron	swordRustedIron	rusted_iron,wood
+item	992	swordAncientMetal	swordAncientMetal	ancient_metal,wood
+item	777	daggerCopper	daggerCopper	copper,wood
+item	778	daggerSilver	daggerSilver	silver,wood
+item	779	daggerGold	daggerGold	gold,wood
+item	780	daggerIron	daggerIron	iron,wood
+item	781	daggerMithril	daggerMithril	mithril,wood
+item	782	daggerAdamantium	daggerAdamantium	adamantium,wood
+item	783	daggerRustedIron	daggerRustedIron	rusted_iron,wood
+item	993	daggerAncientMetal	daggerAncientMetal	ancient_metal,wood
+item	784	arrowFlint	arrowFlint	wood,flint
+item	785	arrowCopper	arrowCopper	wood,copper
+item	786	arrowSilver	arrowSilver	wood,silver
+item	787	arrowGold	arrowGold	wood,gold
+item	788	arrowIron	arrowIron	wood,iron
+item	789	arrowMithril	arrowMithril	wood,mithril
+item	790	arrowAdamantium	arrowAdamantium	wood,adamantium
+item	791	arrowRustedIron	arrowRustedIron	wood,rusted_iron
+item	994	arrowAncientMetal	arrowAncientMetal	wood,ancient_metal
+item	792	bowMithril	bowMithril	wood,mithril
+item	995	bowAncientMetal	bowAncientMetal	wood,ancient_metal
+item	793	arrowObsidian	arrowObsidian	wood,obsidian
+item	794	knifeCopper	knifeCopper	copper,wood
+item	795	knifeSilver	knifeSilver	silver,wood
+item	796	knifeGold	knifeGold	gold,wood
+item	797	knifeIron	knifeIron	iron,wood
+item	798	knifeMithril	knifeMithril	mithril,wood
+item	799	knifeAdamantium	knifeAdamantium	adamantium,wood
+item	800	knifeRustedIron	knifeRustedIron	rusted_iron,wood
+item	801	knifeAncientMetal	knifeAncientMetal	ancient_metal,wood
+item	811	helmetCopper	helmetCopper	copper
+item	812	helmetSilver	helmetSilver	silver
+item	813	helmetMithril	helmetMithril	mithril
+item	814	helmetAdamantium	helmetAdamantium	adamantium
+item	996	helmetAncientMetal	helmetAncientMetal	ancient_metal
+item	815	helmetChainCopper	helmetChainCopper	copper
+item	816	helmetChainSilver	helmetChainSilver	silver
+item	817	helmetChainGold	helmetChainGold	gold
+item	818	helmetChainMithril	helmetChainMithril	mithril
+item	819	helmetChainAdamantium	helmetChainAdamantium	adamantium
+item	820	helmetRustedIron	helmetRustedIron	rusted_iron
+item	821	helmetChainRustedIron	helmetChainRustedIron	rusted_iron
+item	997	helmetChainAncientMetal	helmetChainAncientMetal	ancient_metal
+item	822	plateCopper	chestplateCopper	copper
+item	823	plateSilver	chestplateSilver	silver
+item	824	plateMithril	chestplateMithril	mithril
+item	825	plateAdamantium	chestplateAdamantium	adamantium
+item	998	plateAncientMetal	chestplateAncientMetal	ancient_metal
+item	826	plateChainCopper	chestplateChainCopper	copper
+item	827	plateChainSilver	chestplateChainSilver	silver
+item	828	plateChainGold	chestplateChainGold	gold
+item	829	plateChainMithril	chestplateChainMithril	mithril
+item	830	plateChainAdamantium	chestplateChainAdamantium	adamantium
+item	831	plateRustedIron	chestplateRustedIron	rusted_iron
+item	832	plateChainRustedIron	chestplateChainRustedIron	rusted_iron
+item	999	plateChainAncientMetal	chestplateChainAncientMetal	ancient_metal
+item	833	legsCopper	leggingsCopper	copper
+item	834	legsSilver	leggingsSilver	silver
+item	835	legsMithril	leggingsMithril	mithril
+item	836	legsAdamantium	leggingsAdamantium	adamantium
+item	1000	legsAncientMetal	leggingsAncientMetal	ancient_metal
+item	837	legsChainCopper	leggingsChainCopper	copper
+item	838	legsChainSilver	leggingsChainSilver	silver
+item	839	legsChainGold	leggingsChainGold	gold
+item	840	legsChainMithril	leggingsChainMithril	mithril
+item	841	legsChainAdamantium	leggingsChainAdamantium	adamantium
+item	842	legsRustedIron	leggingsRustedIron	rusted_iron
+item	843	legsChainRustedIron	leggingsChainRustedIron	rusted_iron
+item	1001	legsChainAncientMetal	leggingsChainAncientMetal	ancient_metal
+item	844	bootsCopper	bootsCopper	copper
+item	845	bootsSilver	bootsSilver	silver
+item	846	bootsMithril	bootsMithril	mithril
+item	847	bootsAdamantium	bootsAdamantium	adamantium
+item	1002	bootsAncientMetal	bootsAncientMetal	ancient_metal
+item	848	bootsChainCopper	bootsChainCopper	copper
+item	849	bootsChainSilver	bootsChainSilver	silver
+item	850	bootsChainGold	bootsChainGold	gold
+item	851	bootsChainMithril	bootsChainMithril	mithril
+item	852	bootsChainAdamantium	bootsChainAdamantium	adamantium
+item	853	bootsRustedIron	bootsRustedIron	rusted_iron
+item	854	bootsChainRustedIron	bootsChainRustedIron	rusted_iron
+item	1003	bootsChainAncientMetal	bootsChainAncientMetal	ancient_metal
+item	855	doorCopper	doorCopper	copper
+item	856	doorSilver	doorSilver	silver
+item	857	doorGold	doorGold	gold
+item	858	doorMithril	doorMithril	mithril
+item	859	doorAdamantium	doorAdamantium	adamantium
+item	1004	doorAncientMetal	doorAncientMetal	ancient_metal
+item	861	shardEmerald	shardEmerald	emerald
+item	862	shardDiamond	shardDiamond	diamond
+item	863	shardNetherQuartz	shardNetherQuartz	quartz
+item	864	shardGlass	shardGlass	glass
+item	865	chipFlint	chipFlint	flint
+item	866	shardObsidian	shardObsidian	obsidian
+item	867	chainCopper	chainCopper	copper
+item	868	chainSilver	chainSilver	silver
+item	869	chainGold	chainGold	gold
+item	870	chainIron	chainIron	iron
+item	871	chainMithril	chainMithril	mithril
+item	872	chainAdamantium	chainAdamantium	adamantium
+item	873	chainRustedIron	chainRustedIron	rusted_iron
+item	1005	chainAncientMetal	chainAncientMetal	ancient_metal
+item	874	horseArmorCopper	horsearmorcopper	copper
+item	875	horseArmorSilver	horsearmorsilver	silver
+item	876	horseArmorMithril	horsearmormithril	mithril
+item	877	horseArmorAdamantium	horsearmoradamantium	adamantium
+item	878	horseArmorAncientMetal	horsearmorancientmetal	ancient_metal
+item	886	bucketCopperEmpty	bucketCopper	copper
+item	887	bucketSilverEmpty	bucketSilver	silver
+item	888	bucketGoldEmpty	bucketGold	gold
+item	889	bucketMithrilEmpty	bucketMithril	mithril
+item	890	bucketAdamantiumEmpty	bucketAdamantium	adamantium
+item	891	bucketAncientMetalEmpty	bucketAncientMetal	ancient_metal
+item	892	bucketCopperWater	bucketCopperWater	copper,water
+item	893	bucketSilverWater	bucketSilverWater	silver,water
+item	894	bucketGoldWater	bucketGoldWater	gold,water
+item	895	bucketMithrilWater	bucketMithrilWater	mithril,water
+item	896	bucketAdamantiumWater	bucketAdamantiumWater	adamantium,water
+item	897	bucketAncientMetalWater	bucketAncientMetalWater	ancient_metal,water
+item	898	bucketCopperLava	bucketCopperLava	copper,lava
+item	899	bucketSilverLava	bucketSilverLava	silver,lava
+item	900	bucketGoldLava	bucketGoldLava	gold,lava
+item	901	bucketMithrilLava	bucketMithrilLava	mithril,lava
+item	902	bucketAdamantiumLava	bucketAdamantiumLava	adamantium,lava
+item	903	bucketAncientMetalLava	bucketAncientMetalLava	ancient_metal,lava
+item	904	bucketCopperMilk	bucketCopperMilk	copper,milk
+item	905	bucketSilverMilk	bucketSilverMilk	silver,milk
+item	906	bucketGoldMilk	bucketGoldMilk	gold,milk
+item	907	bucketMithrilMilk	bucketMithrilMilk	mithril,milk
+item	908	bucketAdamantiumMilk	bucketAdamantiumMilk	adamantium,milk
+item	909	bucketAncientMetalMilk	bucketAncientMetalMilk	ancient_metal,milk
+item	910	bowlMilk	bowlMilk	wood,milk
+item	911	bowlWater	bowlWater	wood,water
+item	916	lambchopRaw	lambchopRaw	meat
+item	917	lambchopCooked	lambchopCooked	meat
+item	918	sinew	sinew	leather
+item	919	hatchetCopper	hatchetCopper	copper,wood
+item	920	hatchetSilver	hatchetSilver	silver,wood
+item	921	hatchetGold	hatchetGold	gold,wood
+item	922	hatchetIron	hatchetIron	iron,wood
+item	923	hatchetMithril	hatchetMithril	mithril,wood
+item	924	hatchetAdamantium	hatchetAdamantium	adamantium,wood
+item	925	hatchetRustedIron	hatchetRustedIron	rusted_iron,wood
+item	1006	hatchetAncientMetal	hatchetAncientMetal	ancient_metal,wood
+item	926	shearsRustedIron	shearsRustedIron	rusted_iron
+item	927	cheese	cheese	cheese
+item	928	flour	flour	flour
+item	929	dough	dough	dough
+item	930	chocolate	chocolate	desert
+item	931	onion	onion	seed
+item	932	bowlBeefStew	beefStew	wood,beef_stew
+item	933	bowlChickenSoup	chickenSoup	wood,chicken_soup
+item	934	bowlVegetableSoup	vegetableSoup	wood,vegetable_soup
+item	935	manure	manure	manure
+item	936	fishingRodCopper	fishingRod	wood,copper
+item	937	fishingRodSilver	fishingRod	wood,silver
+item	938	fishingRodGold	fishingRod	wood,gold
+item	939	fishingRodMithril	fishingRod	wood,mithril
+item	940	fishingRodAdamantium	fishingRod	wood,adamantium
+item	1007	fishingRodAncientMetal	fishingRod	wood,ancient_metal
+item	941	carrotOnAStickCopper	carrotOnAStick	wood,copper
+item	942	carrotOnAStickSilver	carrotOnAStick	wood,silver
+item	943	carrotOnAStickGold	carrotOnAStick	wood,gold
+item	944	carrotOnAStickMithril	carrotOnAStick	wood,mithril
+item	945	carrotOnAStickAdamantium	carrotOnAStick	wood,adamantium
+item	1008	carrotOnAStickAncientMetal	carrotOnAStick	wood,ancient_metal
+item	946	shovelObsidian	shovelObsidian	obsidian,wood
+item	947	knifeObsidian	knifeObsidian	obsidian,wood
+item	948	hatchetObsidian	hatchetObsidian	obsidian,wood
+item	949	axeObsidian	axeObsidian	obsidian,wood
+item	950	bowlIceCream	iceCream	wood,ice_cream
+item	951	fishingRodFlint	fishingRod	wood,flint
+item	952	carrotOnAStickFlint	carrotOnAStick	wood,flint
+item	953	bowlSalad	salad	wood,salad
+item	954	fragsCreeper	frags_creeper	frags
+item	955	fragsInfernalCreeper	frags_infernal_creeper	frags
+item	956	fishingRodObsidian	fishingRod	wood,obsidian
+item	957	carrotOnAStickObsidian	carrotOnAStick	wood,obsidian
+item	958	bottleOfDisenchanting	bottleOfDisenchanting	glass
+item	959	bowlCreamOfMushroomSoup	creamOfMushroomSoup	wood,cream_of_mushroom_soup
+item	960	bowlCreamOfVegetableSoup	creamOfVegetableSoup	wood,cream_of_vegetable_soup
+item	961	bowlPumpkinSoup	pumpkinSoup	wood,pumpkin_soup
+item	962	orange	orange	fruit
+item	963	banana	banana	fruit
+item	964	coinCopper	coinCopper	copper
+item	965	coinSilver	coinSilver	silver
+item	966	coinGold	coinGold	gold
+item	967	bowlMashedPotato	mashedPotato	wood,mashed_potato
+item	968	bowlSorbet	sorbet	wood,sorbet
+item	969	blueberries	blueberries	fruit
+item	970	bowlPorridge	porridge	wood,porridge
+item	971	bowlCereal	cereal	wood,cereal
+item	972	referencedBook	referencedBook	paper,leather
+item	973	fishLargeRaw	fishRaw	meat
+item	974	fishLargeCooked	fishCooked	meat
+item	975	bucketCopperStone	bucketCopperStone	copper,stone
+item	976	bucketSilverStone	bucketSilverStone	silver,stone
+item	977	bucketGoldStone	bucketGoldStone	gold,stone
+item	978	bucketIronStone	bucketIronStone	iron,stone
+item	979	bucketMithrilStone	bucketMithrilStone	mithril,stone
+item	980	bucketAdamantiumStone	bucketAdamantiumStone	adamantium,stone
+item	981	bucketAncientMetalStone	bucketAncientMetalStone	ancient_metal,stone
+item	1020	fragsNetherspawn	frags_netherspawn	frags
+item	1021	coinAncientMetal	coinAncientMetal	ancient_metal
+item	1022	coinMithril	coinMithril	mithril
+item	1023	coinAdamantium	coinAdamantium	adamantium
+item	1024	wormRaw	wormRaw	meat
+item	1025	wormCooked	wormCooked	meat
+item	1026	thrownWeb	web	web
+item	2000	cj	record	vinyl
+item	2001	ck	record	vinyl
+item	2002	cl	record	vinyl
+item	2003	cm	record	vinyl
+item	2004	cn	record	vinyl
+item	2005	co	record	vinyl
+item	2006	cp	record	vinyl
+item	2007	cq	record	vinyl
+item	2008	cr	record	vinyl
+item	2009	cs	record	vinyl
+item	2010	ct	record	vinyl
+item	2011	cu	record	vinyl
+item	2020	recordUnderworld	record	vinyl
+item	2021	recordDescent	record	vinyl
+item	2022	recordWanderer	record	vinyl
+item	2023	recordLegends	record	vinyl
+block	1	y		stone
+block	2	z		grass
+block	3	A		dirt
+block	4	B		stone
+block	5	C		wood
+block	6	D		plants
+block	7	E		stone
+block	8	F		water
+block	9	G		water
+block	10	H		lava
+block	11	I		lava
+block	12	J		sand
+block	13	K		sand
+block	14	L		stone,gold
+block	15	M		stone,iron
+block	16	N		stone,coal
+block	17	O		wood
+block	18	P		tree_leaves
+block	19	Q		sponge
+block	20	R		glass
+block	21	S		stone,lapis_lazuli
+block	22	T		stone
+block	23	U		stone,wood,redstone
+block	24	V		stone
+block	25	W		wood,redstone
+block	26	X		wood,cloth
+block	27	Y		gold,wood,redstone
+block	28	Z		iron,stone,redstone
+block	29	aa		wood,stone,iron,redstone,slime
+block	30	ab		web
+block	31	ac		vine
+block	32	ad		vine
+block	33	ae		wood,stone,iron,redstone
+block	34	af		piston
+block	35	ag		cloth
+block	36	ah		piston
+block	37	ai		plants
+block	38	aj		plants
+block	39	ak		plants
+block	40	al		plants
+block	41	am		gold
+block	42	an		iron
+block	44	ap		stone
+block	43	ao		stone
+block	45	aq		stone
+block	46	ar		tnt
+block	47	as		wood,paper,leather
+block	48	at		stone
+block	49	au		obsidian
+block	50	av		wood,coal
+block	51	aw		fire
+block	52	ax		iron
+block	53	ay		wood
+block	54	az		wood
+block	55	aA		circuits
+block	56	aB		stone,diamond
+block	57	aC		diamond
+block	58	aD		wood
+block	59	aE		plants
+block	60	aF		dirt
+block	61	aG		stone
+block	62	aH		stone
+block	63	aI		wood
+block	64	aJ		wood
+block	65	aK		wood
+block	66	aL		iron,wood
+block	67	aM		stone
+block	68	aN		wood
+block	69	aO		stone,wood
+block	70	aP		stone
+block	71	aQ		iron
+block	72	aR		wood
+block	73	aS		stone
+block	74	aT		stone
+block	75	aU		wood,redstone
+block	76	aV		wood,redstone
+block	77	aW		stone
+block	78	aX		snow
+block	79	aY		ice
+block	80	aZ		crafted_snow
+block	81	ba		cactus
+block	82	bb		clay
+block	83	bc		plants
+block	84	bd		wood,diamond
+block	85	be		wood
+block	86	bf		pumpkin
+block	87	bg		netherrack
+block	88	bh		sand
+block	89	bi		glass
+block	90	bj		portal
+block	91	bk		pumpkin,wood,coal
+block	92	bl		cake
+block	93	bm		circuits
+block	94	bn		circuits
+block	96	bp		wood
+block	97	bq		clay
+block	98	br		stone
+block	99	bs		wood
+block	100	bt		wood
+block	101	bu		iron
+block	102	bv		glass
+block	103	bw		pumpkin
+block	104	bx		plants
+block	105	by		plants
+block	106	bz		vine
+block	107	bA		wood
+block	108	bB		stone
+block	109	bC		stone
+block	110	bD		grass
+block	111	bE		plants
+block	112	bF		netherrack
+block	113	bG		netherrack
+block	114	bH		netherrack
+block	115	bI		plants
+block	116	bJ		obsidian,diamond,paper,leather
+block	117	bK		iron
+block	118	bL		iron
+block	119	bM		portal
+block	120	bN		stone
+block	121	bO		stone
+block	122	bP		dragon_egg
+block	123	bQ		redstone,glowstone
+block	124	bR		redstone,glowstone
+block	126	bT		wood
+block	125	bS		wood
+block	127	bU		plants
+block	128	bV		stone
+block	129	bW		stone,emerald
+block	130	bX		stone
+block	131	bY		circuits
+block	132	bZ		circuits
+block	133	ca		emerald
+block	134	cb		wood
+block	135	cc		wood
+block	136	cd		wood
+block	137	ce		iron
+block	138	cf		glass
+block	139	cg		stone
+block	140	ch		clay
+block	141	ci		plants
+block	142	cj		plants
+block	143	ck		wood
+block	144	cl		circuits
+block	145	cm		iron
+block	146	cn		wood
+block	147	co		gold
+block	148	cp		iron
+block	149	cq		circuits
+block	150	cr		circuits
+block	151	cs		wood
+block	152	ct		redstone
+block	153	cu		stone,quartz
+block	154	cv		iron
+block	155	cw		quartz
+block	156	cx		quartz
+block	157	cy		gold,wood,redstone
+block	158	cz		stone,wood,redstone
+block	170	cB		plants
+block	171	cC		carpet
+block	173	cE		coal
+block	159	cA		hardened_clay
+block	172	cD		hardened_clay
+block	199	fenceAncientMetal		ancient_metal
+block	200	oreCopper		stone,copper
+block	201	oreSilver		stone,silver
+block	202	oreMithril		stone,mithril
+block	203	oreAdamantium		stone,adamantium
+block	204	blockCopper		copper
+block	205	blockSilver		silver
+block	206	blockMithril		mithril
+block	207	blockAdamantium		adamantium
+block	208	doorCopper		copper
+block	209	doorSilver		silver
+block	210	doorGold		gold
+block	211	doorMithril		mithril
+block	212	doorAdamantium		adamantium
+block	213	fenceCopper		copper
+block	214	fenceSilver		silver
+block	215	fenceGold		gold
+block	216	fenceMithril		mithril
+block	217	fenceAdamantium		adamantium
+block	218	furnaceClayIdle		clay
+block	219	furnaceClayBurning		clay
+block	220	furnaceSandstoneIdle		sand
+block	221	furnaceSandstoneBurning		sand
+block	222	furnaceObsidianIdle		obsidian
+block	223	furnaceObsidianBurning		obsidian
+block	224	furnaceNetherrackIdle		netherrack
+block	225	furnaceNetherrackBurning		netherrack
+block	227	obsidianSingleSlab		obsidian
+block	226	obsidianDoubleSlab		obsidian
+block	228	stairsObsidian		obsidian
+block	229	anvilCopper		copper
+block	230	anvilSilver		silver
+block	231	anvilGold		gold
+block	232	anvilMithril		mithril
+block	233	anvilAdamantium		adamantium
+block	234	onions		plants
+block	235	cropsDead		plants
+block	236	carrotDead		plants
+block	237	potatoDead		plants
+block	238	onionsDead		plants
+block	239	chestCopper		copper
+block	240	chestSilver		silver
+block	241	chestGold		gold
+block	242	chestIron		iron
+block	243	chestMithril		mithril
+block	244	chestAdamantium		adamantium
+block	245	enchantmentTableEmerald		obsidian,emerald,paper,leather
+block	246	spark		fire
+block	247	runestoneMithril		obsidian,mithril
+block	248	flowerPotMulti		clay
+block	249	bush		plants
+block	250	furnaceHardenedClayIdle		hardened_clay
+block	251	furnaceHardenedClayBurning		hardened_clay
+block	252	blockAncientMetal		ancient_metal
+block	253	doorAncientMetal		ancient_metal
+block	254	anvilAncientMetal		ancient_metal
+block	255	chestAncientMetal		ancient_metal
+block	198	runestoneAdamantium		obsidian,adamantium
+block	95	mantleOrCore		stone
+item	322	-	enchantedGoldenApple	fruit,gold
+item	341	-	-	slime

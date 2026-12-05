@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "front":  "mite:block/furnace_obsidian_front_off",
+                     "side":  "mite:block/furnace_obsidian_side",
+                     "top":  "mite:block/furnace_obsidian_top"
+                 },
+    "parent":  "minecraft:block/orientable"
+}

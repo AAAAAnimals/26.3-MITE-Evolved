@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "end":  "mite:block/obsidian",
+                     "side":  "mite:block/runestones/adamantium/10"
+                 },
+    "parent":  "minecraft:block/cube_column"
+}

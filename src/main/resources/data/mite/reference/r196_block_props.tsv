@@ -1,0 +1,222 @@
+# id	class	material	material_name	always_legal	always_immutable	never_hides_faces	connects_with_fence	can_be_carried
+1	aqu	akc.stone	stone	true	false	false		true
+2	aon	akc.b	grass	false	false	false		true
+3	anx	akc.dirt	dirt	true	false	false		true
+4	aqz	akc.stone	stone	true	false	false		true
+5	art	akc.d	wood	true	false	false		true
+6	aqi	akc.k	plants	false	false	true	false	true
+7	BlockBedrock	akc.stone	stone	true	true	false		false
+8	apd	akc.h	water	true	false	true	false	false
+9	ape	akc.h	water	true	false	true	false	false
+10	apd	akc.i	lava	true	false	true	false	false
+11	ape	akc.i	lava	true	false	true	false	false
+12	aos	akc.p	sand	true	false	false	false	true
+13	aoo	akc.p	sand	true	false	false		true
+14	BlockGoldOre	akc.stone	stone	true	false	false		true
+15	apr	akc.stone	stone	true	false	false		true
+16	apr	akc.stone	stone	true	false	false		true
+17	arj	akc.d	wood	true	false	false		true
+18	aoz	akc.tree_leaves	tree_leaves	true	false	false		true
+19	aqo	akc.m	sponge	true	false	false	false	true
+20	aol	akc.s	glass	true	false	true	false	true
+21	apr	akc.stone	stone	true	false	false		true
+22	aqz	akc.stone	stone	true	false	false		true
+23	any	akc.stone	stone	true	false	false		true
+24	aqh	akc.stone	stone	true	false	false		true
+25	app	akc.d	wood	true	false	false		true
+26	anb	akc.n	cloth	false	false	true	false	false
+27	apv	akc.q	circuits	false	false	true	false	true
+28	anu	akc.q	circuits	false	false	true	false	true
+29	ast	akc.G	piston	true	false	false		true
+30	arp	akc.F	web	true	false	true	false	true
+31	aqv	akc.l	vine	false	false	true	false	true
+32	ant	akc.l	vine	false	false	true	false	true
+33	ast	akc.G	piston	true	false	false		true
+34	asu	akc.G	piston	false	false	false		false
+35	ann	akc.n	cloth	true	false	false	false	true
+36	asv	akc.G	piston	false	false	false		false
+37	ane	akc.k	plants	false	false	true	false	true
+38	BlockFlowerMulti	akc.k	plants	false	false	true	false	true
+39	apj	akc.k	plants	false	false	true	false	true
+40	apj	akc.k	plants	false	false	true	false	true
+41	aph	akc.gold	gold	true	false	false		true
+42	aph	akc.f	iron	true	false	false		true
+44	BlockSlabGroup1	akc.stone	stone	true	false	false		true
+43	BlockDoubleSlab	akc.stone	stone	true	false	false		false
+45	aqz	akc.stone	stone	true	false	false		true
+46	are	akc.u	tnt	true	false	false	false	true
+47	anc	akc.d	wood	true	false	false		true
+48	aqz	akc.stone	stone	true	false	false		true
+49	apq	akc.obsidian	obsidian	true	false	false		true
+50	arg	akc.q	circuits	false	false	true	false	true
+51	aoi	akc.o	fire	false	false	true	false	false
+52	api	akc.f	iron	true	false	true	false	false
+53	aqp	akc.d	wood	true	false	false		true
+54	ank	akc.d	wood	true	false	true	false	true
+55	aqb	akc.q	circuits	false	false	true	false	false
+56	apr	akc.stone	stone	true	false	false		true
+57	aph	akc.diamond	diamond	true	false	false		true
+58	arv	akc.d	wood	true	false	false		true
+59	anr	akc.k	plants	false	false	true	false	false
+60	aof	akc.dirt	dirt	false	false	false		false
+61	BlockFurnaceCobblestone	akc.stone	stone	true	false	false		true
+62	BlockFurnaceCobblestone	akc.stone	stone	true	false	false		false
+63	aqj	akc.d	wood	false	false	true	false	false
+64	anz	akc.d	wood	false	false	true	false	false
+65	aoy	akc.q	circuits	false	false	true	false	true
+66	aqa	akc.q	circuits	false	false	true	false	true
+67	aqp	akc.stone	stone	true	false	false		true
+68	aqj	akc.d	wood	false	false	true	false	false
+69	apb	akc.q	circuits	false	false	true	false	true
+70	apw	akc.stone	stone	false	false	true	false	true
+71	anz	akc.f	iron	false	false	true	false	false
+72	apw	akc.d	wood	false	false	true	false	true
+73	aqc	akc.stone	stone	true	false	false		true
+74	aqc	akc.stone	stone	true	false	false		false
+75	apn	akc.q	circuits	false	false	true	false	false
+76	apn	akc.q	circuits	false	false	true	false	true
+77	aqr	akc.q	circuits	false	false	true	false	true
+78	arf	akc.x	snow	false	false	false		true
+79	aov	akc.w	ice	true	false	true	false	true
+80	aqm	akc.y	crafted_snow	true	false	false		true
+81	ang	akc.z	cactus	false	false	false		true
+82	anl	akc.A	clay	true	false	false		true
+83	aqe	akc.k	plants	false	false	true	false	false
+84	aow	akc.d	wood	true	false	false		true
+85	aoh	akc.d	wood	true	false	true	true	true
+86	apy	akc.B	pumpkin	true	false	false	false	true
+87	apm	akc.netherrack	netherrack	true	false	false		true
+88	aqn	akc.p	sand	true	false	false		true
+89	aom	akc.s	glass	true	false	false	false	true
+90	aps	akc.D	portal	true	false	true	false	false
+91	apy	akc.B	pumpkin	true	false	false	false	true
+92	anh	akc.E	cake	false	false	true	false	false
+93	aqf	akc.q	circuits	false	false	false		false
+94	aqf	akc.q	circuits	false	false	false		false
+96	ari	akc.d	wood	false	false	true	false	true
+97	aqs	akc.A	clay	true	false	false		true
+98	aql	akc.stone	stone	true	false	false		true
+99	aou	akc.d	wood	true	false	false		false
+100	aou	akc.d	wood	true	false	false		false
+101	aqy	akc.f	iron	true	false	true	false	true
+102	aqy	akc.s	glass	true	false	true	false	true
+103	apg	akc.B	pumpkin	true	false	false		true
+104	aqq	akc.k	plants	false	false	true	false	false
+105	aqq	akc.k	plants	false	false	true	false	false
+106	arm	akc.l	vine	false	false	true	false	true
+107	aog	akc.d	wood	true	false	true	true	true
+108	aqp	akc.f	iron	true	false	false		true
+109	aqp	akc.stone	stone	true	false	false		true
+110	apk	akc.b	grass	false	false	false		true
+111	aro	akc.k	plants	false	false	true	false	true
+112	aqz	akc.netherrack	netherrack	true	false	false		true
+113	aoh	akc.netherrack	netherrack	true	false	true	true	true
+114	aqp	akc.netherrack	netherrack	true	false	false		true
+115	apl	akc.k	plants	false	false	true	false	false
+116	aoc	akc.stone	stone	true	false	false		true
+117	and	akc.f	iron	true	false	true	false	false
+118	anj	akc.f	iron	true	false	false		false
+119	aqw	akc.D	portal	true	false	true	false	false
+120	aqx	akc.stone	stone	true	true	false		false
+121	aqz	akc.stone	stone	true	false	false		true
+122	aob	akc.C	dragon_egg	true	false	true	false	true
+123	aqd	akc.t	redstone_light	true	false	false	false	true
+124	aqd	akc.t	redstone_light	true	false	false	false	false
+126	BlockSlabGroup2	akc.d	wood	true	false	false		true
+125	BlockDoubleSlab	akc.d	wood	true	false	false		false
+127	anm	akc.k	plants	false	false	true	false	false
+128	aqp	akc.stone	stone	true	false	false		true
+129	apr	akc.stone	stone	true	false	false		true
+130	aod	akc.stone	stone	true	false	true	false	true
+131	ark	akc.q	circuits	false	false	true	false	true
+132	arl	akc.q	circuits	false	false	true	false	false
+133	aph	akc.emerald	emerald	true	false	false		true
+134	aqp	akc.d	wood	true	false	false		true
+135	aqp	akc.d	wood	true	false	false		true
+136	aqp	akc.d	wood	true	false	false		true
+137	ano	akc.f	iron	true	false	false		false
+138	ana	akc.s	glass	true	false	true	false	true
+139	arn	akc.stone	stone	true	false	true	false	true
+140	aoj	akc.q	circuits	false	false	true	false	false
+141	ani	akc.k	plants	false	false	true	false	false
+142	apt	akc.k	plants	false	false	true	false	false
+143	arr	akc.q	circuits	false	false	true	false	true
+144	aqk	akc.q	circuits	false	false	true	false	false
+145	amv	akc.g	anvil	true	false	true	false	true
+146	ank	akc.d	wood	true	false	true	false	true
+147	arq	akc.gold	gold	false	false	true	false	true
+148	arq	akc.f	iron	false	false	true	false	true
+149	anp	akc.q	circuits	false	false	false		false
+150	anp	akc.q	circuits	false	false	false		false
+151	ans	akc.d	wood	true	false	false		true
+152	apu	akc.redstone	redstone	true	false	false		true
+153	apr	akc.stone	stone	true	false	false		true
+154	aot	akc.f	iron	true	false	false		true
+155	apz	akc.quartz	quartz	true	false	false		true
+156	aqp	akc.quartz	quartz	true	false	false		true
+157	apv	akc.q	circuits	false	false	true	false	true
+158	aoa	akc.stone	stone	true	false	false		true
+170	aor	akc.k	plants	true	false	false		true
+171	aru	akc.r	carpet	false	false	false		true
+173	aqz	akc.coal	coal	true	false	false		true
+159	ann	akc.hardened_clay	hardened_clay	true	false	false		true
+172	aqz	akc.hardened_clay	hardened_clay	true	false	false		true
+199	aqy	akc.ancient_metal	ancient_metal	true	false	true	false	true
+200	apr	akc.stone	stone	true	false	false		true
+201	apr	akc.stone	stone	true	false	false		true
+202	apr	akc.stone	stone	true	false	false		true
+203	apr	akc.stone	stone	true	false	false		true
+204	aph	akc.copper	copper	true	false	false		true
+205	aph	akc.silver	silver	true	false	false		true
+206	aph	akc.mithril	mithril	true	false	false		true
+207	aph	akc.adamantium	adamantium	true	false	false		true
+208	anz	akc.copper	copper	false	false	true	false	false
+209	anz	akc.silver	silver	false	false	true	false	false
+210	anz	akc.gold	gold	false	false	true	false	false
+211	anz	akc.mithril	mithril	false	false	true	false	false
+212	anz	akc.adamantium	adamantium	false	false	true	false	false
+213	aqy	akc.copper	copper	true	false	true	false	true
+214	aqy	akc.silver	silver	true	false	true	false	true
+215	aqy	akc.gold	gold	true	false	true	false	true
+216	aqy	akc.mithril	mithril	true	false	true	false	true
+217	aqy	akc.adamantium	adamantium	true	false	true	false	true
+218	BlockFurnaceClay	akc.A	clay	true	false	false		true
+219	BlockFurnaceClay	akc.A	clay	true	false	false		false
+220	BlockFurnaceSandstone	akc.p	sand	true	false	false		true
+221	BlockFurnaceSandstone	akc.p	sand	true	false	false		false
+222	BlockFurnaceObsidian	akc.obsidian	obsidian	true	false	false		true
+223	BlockFurnaceObsidian	akc.obsidian	obsidian	true	false	false		false
+224	BlockFurnaceNetherrack	akc.netherrack	netherrack	true	false	false		true
+225	BlockFurnaceNetherrack	akc.netherrack	netherrack	true	false	false		false
+227	BlockSlabGroup3	akc.obsidian	obsidian	true	false	false		true
+226	BlockDoubleSlab	akc.obsidian	obsidian	true	false	false		false
+228	aqp	akc.obsidian	obsidian	true	false	false		true
+229	amv	akc.g	anvil	true	false	true	false	true
+230	amv	akc.g	anvil	true	false	true	false	true
+231	amv	akc.g	anvil	true	false	true	false	true
+232	amv	akc.g	anvil	true	false	true	false	true
+233	amv	akc.g	anvil	true	false	true	false	true
+234	BlockOnion	akc.k	plants	false	false	true	false	false
+235	BlockCropsDead	akc.k	plants	false	false	true	false	false
+236	BlockCarrotDead	akc.k	plants	false	false	true	false	false
+237	BlockPotatoDead	akc.k	plants	false	false	true	false	false
+238	BlockOnionDead	akc.k	plants	false	false	true	false	false
+239	BlockStrongbox	akc.copper	copper	true	false	true	false	true
+240	BlockStrongbox	akc.silver	silver	true	false	true	false	true
+241	BlockStrongbox	akc.gold	gold	true	false	true	false	true
+242	BlockStrongbox	akc.f	iron	true	false	true	false	true
+243	BlockStrongbox	akc.mithril	mithril	true	false	true	false	true
+244	BlockStrongbox	akc.adamantium	adamantium	true	false	true	false	true
+245	aoc	akc.stone	stone	true	false	false		true
+246	BlockSpark	akc.o	fire	false	false	true	false	false
+247	BlockRunestone	akc.obsidian	obsidian	true	false	false		true
+248	BlockFlowerPotMulti	akc.q	circuits	false	false	true	false	false
+249	BlockBush	akc.k	plants	false	false	true	false	true
+250	BlockFurnaceHardenedClay	akc.hardened_clay	hardened_clay	true	false	false		true
+251	BlockFurnaceHardenedClay	akc.hardened_clay	hardened_clay	true	false	false		false
+252	aph	akc.ancient_metal	ancient_metal	true	false	false		true
+253	anz	akc.ancient_metal	ancient_metal	false	false	true	false	false
+254	amv	akc.g	anvil	true	false	true	false	true
+255	BlockStrongbox	akc.ancient_metal	ancient_metal	true	false	true	false	true
+198	BlockRunestone	akc.obsidian	obsidian	true	false	false		true
+95	BlockMantleOrCore	akc.stone	stone	true	true	false		false

@@ -1,0 +1,12 @@
+{
+    "parent":  "minecraft:block/cube",
+    "textures":  {
+                     "particle":  "#north",
+                     "down":  "mite:block/crafting_table/log_jungle_top",
+                     "up":  "mite:block/tool_table_obsidian",
+                     "north":  "mite:block/crafting_table/log_jungle",
+                     "south":  "mite:block/crafting_table/log_jungle",
+                     "west":  "mite:block/crafting_table/log_jungle",
+                     "east":  "mite:block/crafting_table/log_jungle"
+                 }
+}

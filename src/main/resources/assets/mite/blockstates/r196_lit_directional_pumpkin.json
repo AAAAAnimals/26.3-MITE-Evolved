@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "mite:block/r196_lit_directional_pumpkin" },
+    "facing=east": { "model": "mite:block/r196_lit_directional_pumpkin", "y": 90 },
+    "facing=south": { "model": "mite:block/r196_lit_directional_pumpkin", "y": 180 },
+    "facing=west": { "model": "mite:block/r196_lit_directional_pumpkin", "y": 270 }
+  }
+}

@@ -1,0 +1,59 @@
+# port_to_r196_ids.duplicates.tsv -- R2 (A2 window, 2026-10-16)
+# Registration of every case where MORE THAN ONE registered port ITEM maps to the same R196 id.
+# Consumed by tools/validation/R196IdPortItemUniquenessCheck.java: that guard FAILs on any duplicate R196 id
+# whose port items are not fully listed here (and on a stale row that is no longer a duplicate).
+# This is a *different* conflict class from port_to_r196_ids.conflicts.tsv (which records, per single port id,
+# several candidate R196 ids). It is registered here because the generator (tools/build-port-r196-id-map.ps1)
+# only emits the per-port-id class into that file.
+#
+# class:
+#   SUBTYPE_FAMILY       R196 = one item with metadata subtypes; the port expresses the subtypes as N items
+#                        (same pattern as runestone_<metal>_<0..15>). 1 R196 id -> N port items is intended.
+#   VANILLA_ID_REUSE_GD8 R196 reuses a vanilla id and the port ALSO ships a mite:* item for it
+#                        (R196 id -> 2 items). RESOLVED 2026-10-16 (GM roll13 04:0x, option (a)): the vanilla
+#                        same-name items are now physically removed (remove_items.txt +5), so these ids carry a
+#                        SINGLE port item again and their rows were dropped from this file (see note at the end).
+#   MAPPING_AMBIGUITY    the TSV rule mapped the vanilla item to an R196 id that actually belongs to a
+#                        different (mite:*) family member -- a mapping artifact, not two real port items.
+#
+# r196_id	port_id	class	note
+7	minecraft:coal	SUBTYPE_FAMILY	R196 id7 = coal; metadata 1 = charcoal (canonical yc/Items coal subtypes)
+7	minecraft:charcoal	SUBTYPE_FAMILY	R196 id7 metadata 1
+95	minecraft:bone_meal	SUBTYPE_FAMILY	R196 id95 = dye_powder, 16 metadata -> bone_meal = white
+95	minecraft:cocoa_beans	SUBTYPE_FAMILY	R196 id95 metadata (brown)
+95	minecraft:cyan_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:gray_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:green_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:ink_sac	SUBTYPE_FAMILY	R196 id95 metadata (black)
+95	minecraft:lapis_lazuli	SUBTYPE_FAMILY	R196 id95 metadata (blue)
+95	minecraft:light_blue_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:light_gray_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:lime_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:magenta_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:orange_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:pink_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:purple_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:red_dye	SUBTYPE_FAMILY	R196 id95 metadata
+95	minecraft:yellow_dye	SUBTYPE_FAMILY	R196 id95 metadata
+102	minecraft:map	SUBTYPE_FAMILY	R196 id102 = map (empty); filled map is the same family
+102	minecraft:filled_map	SUBTYPE_FAMILY	R196 id102 metadata (filled)
+341	mite:gelatinous_sphere_black	SUBTYPE_FAMILY	R196 id341 = gelatinous sphere, colour subtypes
+341	mite:gelatinous_sphere_crimson	SUBTYPE_FAMILY	R196 id341 colour subtype
+341	mite:gelatinous_sphere_gray	SUBTYPE_FAMILY	R196 id341 colour subtype
+341	mite:gelatinous_sphere_ochre	SUBTYPE_FAMILY	R196 id341 colour subtype
+#
+# GD-8 resolution (2026-10-16, GM roll13 04:0x option (a) "register mite:* + remove the vanilla same-name item"):
+# ids 13 / 25 / 26 / 90 / 142 now carry exactly ONE registered port item each, so they are intentionally NOT
+# duplicates anymore and must not be listed here (listing them would be a STALE registration -> guard FAIL):
+#   13  -> mite:wood_shovel            (vanilla minecraft:wooden_shovel removed)
+#   25  -> mite:bowl                   (vanilla minecraft:bowl removed)
+#   26  -> mite:bowl_mushroom_stew     (vanilla minecraft:mushroom_stew removed)
+#   90  -> mite:iron_fishing_rod       (the "minecraft:fishing_rod_iron" row was never a real vanilla item)
+#   142 -> mite:iron_carrot_on_a_stick (registered by A; vanilla minecraft:carrot_on_a_stick removed)
+# id 1007's MAPPING_AMBIGUITY rows are dropped for the same reason: `minecraft:fishing_rod` is now removed, so
+# only mite:ancient_metal_fishing_rod remains (the mapping artifact itself is recorded in the GD-8 plan doc).
+
+129	minecraft:fire_charge	SUBTYPE_FAMILY	R196 yc.java:134 xs(129) fireball; metadata 0 = fire charge
+129	mite:fireball	SUBTYPE_FAMILY	R196 yc.java:134 xs(129) metadata 1 = thrown fireball
+141	minecraft:skeleton_skull	SUBTYPE_FAMILY	R196 yc.java:157 zb(141) skull; zb.java:4 subtypes skeleton/wither/zombie/char/creeper
+141	minecraft:wither_skeleton_skull	SUBTYPE_FAMILY	R196 zb(141) metadata 1 = wither skull

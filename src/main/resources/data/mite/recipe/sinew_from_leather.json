@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "minecraft:leather" ],
+  "result": { "id": "mite:sinew", "count": 4 }
+}

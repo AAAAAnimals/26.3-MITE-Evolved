@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "mite:item/gold_hatchet"
+                 },
+    "parent":  "minecraft:item/handheld"
+}

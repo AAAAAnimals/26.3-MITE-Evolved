@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        [
+                            "mite:tool_table_obsidian",
+                            "mite:tool_table_obsidian_spruce",
+                            "mite:tool_table_obsidian_birch",
+                            "mite:tool_table_obsidian_jungle"
+                        ]
+                    ],
+    "result":  {
+                   "id":  "mite:obsidian_knife"
+               }
+}

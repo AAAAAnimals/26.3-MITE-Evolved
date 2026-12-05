@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid": [ { "texture": "mite:rusted_iron" } ],
+    "humanoid_leggings": [ { "texture": "mite:rusted_iron" } ]
+  }
+}

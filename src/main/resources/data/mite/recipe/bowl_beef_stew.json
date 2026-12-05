@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "minecraft:cooked_beef", "minecraft:brown_mushroom", "minecraft:potato", "mite:bowl_water" ],
+  "result": { "id": "mite:bowl_beef_stew" }
+}

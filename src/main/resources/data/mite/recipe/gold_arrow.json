@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["?", "/", "F"],
+  "key": {
+    "?": "minecraft:gold_nugget",
+    "/": "minecraft:stick",
+    "F": "minecraft:feather"
+  },
+  "result": {"id": "mite:gold_arrow", "count": 1}
+}

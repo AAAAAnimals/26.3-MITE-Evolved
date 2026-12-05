@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:flour", "minecraft:sugar", "minecraft:egg", "mite:bowl_milk" ],
+  "result": { "id": "minecraft:cake", "count": 1 }
+}

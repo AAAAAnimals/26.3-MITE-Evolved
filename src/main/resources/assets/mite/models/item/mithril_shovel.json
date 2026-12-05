@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "mite:item/mithril_shovel"
+                 },
+    "parent":  "minecraft:item/handheld"
+}

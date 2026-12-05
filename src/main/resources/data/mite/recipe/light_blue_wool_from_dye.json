@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "light_blue_wool",
+  "ingredients": [
+    "minecraft:light_blue_dye",
+    "minecraft:white_wool"
+  ],
+  "result": {"id": "minecraft:light_blue_wool", "count": 1}
+}

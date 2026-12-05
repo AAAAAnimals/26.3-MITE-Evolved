@@ -1,0 +1,18 @@
+[
+  {
+    "block_state_provider": {
+      "type": "minecraft:rule_based",
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "then": {
+            "id": "minecraft:dirt"
+          }
+        }
+      ]
+    }
+  }
+]

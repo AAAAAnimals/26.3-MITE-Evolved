@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "mite:item/silver_axe"
+                 },
+    "parent":  "minecraft:item/handheld"
+}

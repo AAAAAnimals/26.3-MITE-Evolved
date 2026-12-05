@@ -1,0 +1,2067 @@
+# port_id	kind	r196_id	ref_name	material	rule
+minecraft:activator_rail	block	157	activatorRail		R2
+minecraft:adamantium_block	block	207	blockAdamantium	akc.adamantium	R1
+minecraft:adamantium_nugget	item	704	adamantiumNugget	akc.adamantium	R2
+minecraft:adamantium_ore	block	203	oreAdamantium	akc.adamantium	R1
+minecraft:ancient_metal_block	block	252	blockAncientMetal	akc.ancient_metal	R1
+minecraft:ancient_metal_nugget	item	705	ancientMetalNugget	akc.ancient_metal	R2
+minecraft:anvil	block	145			R0
+minecraft:anvil_adamantium	block	233	anvilAdamantium	akc.adamantium	R2
+minecraft:anvil_ancient_metal	block	254	anvilAncientMetal	akc.ancient_metal	R2
+minecraft:anvil_copper	block	229	anvilCopper	akc.copper	R2
+minecraft:anvil_gold	block	231	anvilGold	akc.gold	R2
+minecraft:anvil_iron	block	145	anvilIron	akc.f	R2
+minecraft:anvil_mithril	block	232	anvilMithril	akc.mithril	R2
+minecraft:anvil_silver	block	230	anvilSilver	akc.silver	R2
+minecraft:apple	item	4	apple	akc.fruit	R1
+minecraft:apple_gold	item	66	appleGold		R2
+minecraft:apple_golden	item	66	appleGold		R1
+minecraft:arrow_adamantium	item	790	arrowAdamantium	akc.adamantium	R2
+minecraft:arrow_ancient_metal	item	994	arrowAncientMetal	akc.ancient_metal	R2
+minecraft:arrow_copper	item	785	arrowCopper	akc.copper	R2
+minecraft:arrow_flint	item	784	arrowFlint	akc.flint	R2
+minecraft:arrow_gold	item	787	arrowGold	akc.gold	R2
+minecraft:arrow_iron	item	788	arrowIron	akc.f	R2
+minecraft:arrow_mithril	item	789	arrowMithril	akc.mithril	R2
+minecraft:arrow_obsidian	item	793	arrowObsidian	akc.obsidian	R2
+minecraft:arrow_rusted_iron	item	791	arrowRustedIron	akc.rusted_iron	R2
+minecraft:arrow_silver	item	786	arrowSilver	akc.silver	R2
+minecraft:attached_melon_stem	block	105			R0
+minecraft:attached_pumpkin_stem	block	104			R0
+minecraft:axe_adamantium	item	727	axeAdamantium	akc.adamantium	R2
+minecraft:axe_ancient_metal	item	985	axeAncientMetal	akc.ancient_metal	R2
+minecraft:axe_copper	item	724	axeCopper	akc.copper	R2
+minecraft:axe_flint	item	723	axeFlint	akc.flint	R2
+minecraft:axe_gold	item	30	axeGold	akc.gold	R2
+minecraft:axe_iron	item	2	axeIron	akc.f	R2
+minecraft:axe_mithril	item	726	axeMithril	akc.mithril	R2
+minecraft:axe_obsidian	item	949	axeObsidian	akc.obsidian	R2
+minecraft:axe_rusted_iron	item	728	axeRustedIron	akc.rusted_iron	R2
+minecraft:axe_silver	item	725	axeSilver	akc.silver	R2
+minecraft:baked_potato	item	137			R0
+minecraft:banana	item	963	banana	akc.fruit	R2
+minecraft:battle_axe_adamantium	item	753	battleAxeAdamantium	akc.adamantium	R2
+minecraft:battle_axe_ancient_metal	item	989	battleAxeAncientMetal	akc.ancient_metal	R2
+minecraft:battle_axe_copper	item	748	battleAxeCopper	akc.copper	R2
+minecraft:battle_axe_gold	item	750	battleAxeGold	akc.gold	R2
+minecraft:battle_axe_iron	item	751	battleAxeIron	akc.f	R2
+minecraft:battle_axe_mithril	item	752	battleAxeMithril	akc.mithril	R2
+minecraft:battle_axe_rusted_iron	item	754	battleAxeRustedIron	akc.rusted_iron	R2
+minecraft:battle_axe_silver	item	749	battleAxeSilver	akc.silver	R2
+minecraft:beacon	block	138	beacon		R1
+minecraft:bed	block	26	bed		R1
+minecraft:bedrock	block	7			R0
+minecraft:beef	item	107			R0
+minecraft:beef_cooked	item	108	beefCooked		R2
+minecraft:beef_raw	item	107	beefRaw		R2
+minecraft:bell	item	91			R0
+minecraft:birch_leaves	block	18			R0
+minecraft:birch_log	block	17			R0
+minecraft:birch_planks	block	5			R0
+minecraft:birch_sapling	block	6			R0
+minecraft:birch_slab	block	126			R0
+minecraft:birch_stairs	block	135			R0
+minecraft:black_carpet	block	171			R0
+minecraft:black_dye	item	95			R0
+minecraft:black_terracotta	block	159			R0
+minecraft:black_wool	block	35			R0
+minecraft:blaze_powder	item	121	blazePowder	akc.blaze	R2
+minecraft:blaze_rod	item	113	blazeRod	akc.blaze	R2
+minecraft:block_adamantium	block	207	blockAdamantium	akc.adamantium	R2
+minecraft:block_ancient_metal	block	252	blockAncientMetal	akc.ancient_metal	R2
+minecraft:block_coal	block	173	blockCoal	akc.coal	R2
+minecraft:block_copper	block	204	blockCopper	akc.copper	R2
+minecraft:block_diamond	block	57	blockDiamond	akc.diamond	R2
+minecraft:block_emerald	block	133	blockEmerald	akc.emerald	R2
+minecraft:block_gold	block	41	blockGold	akc.gold	R2
+minecraft:block_iron	block	42	blockIron	akc.f	R2
+minecraft:block_lapis	block	22	blockLapis	akc.stone	R2
+minecraft:block_mithril	block	206	blockMithril	akc.mithril	R2
+minecraft:block_redstone	block	152	blockRedstone		R2
+minecraft:block_silver	block	205	blockSilver	akc.silver	R2
+minecraft:blue_carpet	block	171			R0
+minecraft:blue_dye	item	95			R0
+minecraft:blue_terracotta	block	159			R0
+minecraft:blue_wool	block	35			R0
+minecraft:blueberries	item	969	blueberries	akc.fruit	R2
+minecraft:boat	item	77	boat		R2
+minecraft:bone	item	96	bone	akc.bone	R2
+minecraft:bone_meal	item	95			R0
+minecraft:book	item	84	book		R2
+minecraft:bookshelf	block	47	bookshelf		R1
+minecraft:boots_adamantium	item	847	bootsAdamantium	akc.adamantium	R2
+minecraft:boots_ancient_metal	item	1002	bootsAncientMetal	akc.ancient_metal	R2
+minecraft:boots_chain_adamantium	item	852	bootsChainAdamantium	akc.adamantium	R2
+minecraft:boots_chain_ancient_metal	item	1003	bootsChainAncientMetal	akc.ancient_metal	R2
+minecraft:boots_chain_copper	item	848	bootsChainCopper	akc.copper	R2
+minecraft:boots_chain_gold	item	850	bootsChainGold	akc.gold	R2
+minecraft:boots_chain_iron	item	49	bootsChainIron	akc.f	R2
+minecraft:boots_chain_mithril	item	851	bootsChainMithril	akc.mithril	R2
+minecraft:boots_chain_rusted_iron	item	854	bootsChainRustedIron	akc.rusted_iron	R2
+minecraft:boots_chain_silver	item	849	bootsChainSilver	akc.silver	R2
+minecraft:boots_cloth	item	45	bootsCloth	akc.leather	R2
+minecraft:boots_copper	item	844	bootsCopper	akc.copper	R2
+minecraft:boots_gold	item	61	bootsGold	akc.gold	R2
+minecraft:boots_iron	item	53	bootsIron	akc.f	R2
+minecraft:boots_mithril	item	846	bootsMithril	akc.mithril	R2
+minecraft:boots_rusted_iron	item	853	bootsRustedIron	akc.rusted_iron	R2
+minecraft:boots_silver	item	845	bootsSilver	akc.silver	R2
+minecraft:bottle_of_disenchanting	item	958	bottleOfDisenchanting		R2
+minecraft:bow	item	5	bow	akc.d	R2
+minecraft:bow_ancient_metal	item	995	bowAncientMetal	akc.ancient_metal	R2
+minecraft:bow_mithril	item	792	bowMithril	akc.mithril	R2
+minecraft:bowl	item	25			R0
+minecraft:bowl_beef_stew	item	932		akc.beef_stew	R4
+minecraft:bowl_cereal	item	971		akc.cereal	R4
+minecraft:bowl_chicken_soup	item	933		akc.chicken_soup	R4
+minecraft:bowl_cream_of_mushroom_soup	item	959		akc.cream_of_mushroom_soup	R4
+minecraft:bowl_cream_of_vegetable_soup	item	960		akc.cream_of_vegetable_soup	R4
+minecraft:bowl_ice_cream	item	950		akc.ice_cream	R4
+minecraft:bowl_mashed_potato	item	967		akc.mashed_potato	R4
+minecraft:bowl_milk	item	910		akc.milk	R4
+minecraft:bowl_mushroom_stew	item	26		akc.mushroom_stew	R4
+minecraft:bowl_porridge	item	970		akc.porridge	R4
+minecraft:bowl_pumpkin_soup	item	961		akc.pumpkin_soup	R4
+minecraft:bowl_salad	item	953	salad	akc.salad	R4
+minecraft:bowl_sorbet	item	968		akc.sorbet	R4
+minecraft:bowl_vegetable_soup	item	934		akc.vegetable_soup	R4
+minecraft:bowl_water	item	911	bowlWater	akc.h	R2
+minecraft:bread	item	41	bread	akc.bread	R1
+minecraft:brewing_stand	block	117	brewingStand		R1
+minecraft:brick	block	45	brick	akc.stone	R1
+minecraft:brick_slab	block	44			R0
+minecraft:brick_stairs	block	108			R0
+minecraft:bricks	block	45			R0
+minecraft:brown_carpet	block	171			R0
+minecraft:brown_dye	item	95			R0
+minecraft:brown_mushroom	block	39			R0
+minecraft:brown_mushroom_block	block	99			R0
+minecraft:brown_terracotta	block	159			R0
+minecraft:brown_wool	block	35			R0
+minecraft:bucket	item	69	bucket	akc.f	R2
+minecraft:bucket_adamantium	item	890	bucketAdamantium	akc.adamantium	R2
+minecraft:bucket_adamantium_empty	item	890	bucketAdamantium	akc.adamantium	R4
+minecraft:bucket_adamantium_lava	item	902	bucketAdamantiumLava	akc.adamantium	R2
+minecraft:bucket_adamantium_milk	item	908	bucketAdamantiumMilk	akc.adamantium	R2
+minecraft:bucket_adamantium_stone	item	980	bucketAdamantiumStone	akc.adamantium	R2
+minecraft:bucket_adamantium_water	item	896	bucketAdamantiumWater	akc.adamantium	R2
+minecraft:bucket_ancient_metal	item	891	bucketAncientMetal	akc.ancient_metal	R2
+minecraft:bucket_ancient_metal_empty	item	891	bucketAncientMetal	akc.ancient_metal	R4
+minecraft:bucket_ancient_metal_lava	item	903	bucketAncientMetalLava	akc.ancient_metal	R2
+minecraft:bucket_ancient_metal_milk	item	909	bucketAncientMetalMilk	akc.ancient_metal	R2
+minecraft:bucket_ancient_metal_stone	item	981	bucketAncientMetalStone	akc.ancient_metal	R2
+minecraft:bucket_ancient_metal_water	item	897	bucketAncientMetalWater	akc.ancient_metal	R2
+minecraft:bucket_copper	item	886	bucketCopper	akc.copper	R2
+minecraft:bucket_copper_empty	item	886	bucketCopper	akc.copper	R4
+minecraft:bucket_copper_lava	item	898	bucketCopperLava	akc.copper	R2
+minecraft:bucket_copper_milk	item	904	bucketCopperMilk	akc.copper	R2
+minecraft:bucket_copper_stone	item	975	bucketCopperStone	akc.copper	R2
+minecraft:bucket_copper_water	item	892	bucketCopperWater	akc.copper	R2
+minecraft:bucket_gold	item	888	bucketGold	akc.gold	R2
+minecraft:bucket_gold_empty	item	888	bucketGold	akc.gold	R4
+minecraft:bucket_gold_lava	item	900	bucketGoldLava	akc.gold	R2
+minecraft:bucket_gold_milk	item	906	bucketGoldMilk	akc.gold	R2
+minecraft:bucket_gold_stone	item	977	bucketGoldStone	akc.gold	R2
+minecraft:bucket_gold_water	item	894	bucketGoldWater	akc.gold	R2
+minecraft:bucket_iron_empty	item	69	bucket	akc.f	R4
+minecraft:bucket_iron_lava	item	71	bucketLava	akc.f	R4
+minecraft:bucket_iron_milk	item	79	milk	akc.f	R4
+minecraft:bucket_iron_stone	item	978	bucketIronStone	akc.f	R2
+minecraft:bucket_iron_water	item	70	bucketWater	akc.f	R4
+minecraft:bucket_lava	item	71	bucketLava	akc.f	R2
+minecraft:bucket_mithril	item	889	bucketMithril	akc.mithril	R2
+minecraft:bucket_mithril_empty	item	889	bucketMithril	akc.mithril	R4
+minecraft:bucket_mithril_lava	item	901	bucketMithrilLava	akc.mithril	R2
+minecraft:bucket_mithril_milk	item	907	bucketMithrilMilk	akc.mithril	R2
+minecraft:bucket_mithril_stone	item	979	bucketMithrilStone	akc.mithril	R2
+minecraft:bucket_mithril_water	item	895	bucketMithrilWater	akc.mithril	R2
+minecraft:bucket_silver	item	887	bucketSilver	akc.silver	R2
+minecraft:bucket_silver_empty	item	887	bucketSilver	akc.silver	R4
+minecraft:bucket_silver_lava	item	899	bucketSilverLava	akc.silver	R2
+minecraft:bucket_silver_milk	item	905	bucketSilverMilk	akc.silver	R2
+minecraft:bucket_silver_stone	item	976	bucketSilverStone	akc.silver	R2
+minecraft:bucket_silver_water	item	893	bucketSilverWater	akc.silver	R2
+minecraft:bucket_water	item	70	bucketWater	akc.f	R2
+minecraft:bush	block	249	bush		R2
+minecraft:bushes	block	249	bush		R1
+minecraft:button	block	143	button		R2
+minecraft:cactus	block	81	cactus		R1
+minecraft:cake	block	92	cake		R1
+minecraft:carrot	item	135	carrots		R1
+minecraft:carrot_dead	block	236	carrots		R4
+minecraft:carrot_on_a_stick	item	142			R0
+minecraft:carrot_on_astick	item	1008	carrotOnAStick	akc.ancient_metal	R2
+minecraft:carrot_on_astick_adamantium	item	945	carrotOnAStick	akc.adamantium	R4
+minecraft:carrot_on_astick_ancient_metal	item	1008	carrotOnAStick	akc.ancient_metal	R4
+minecraft:carrot_on_astick_copper	item	941	carrotOnAStick	akc.copper	R4
+minecraft:carrot_on_astick_flint	item	952	carrotOnAStick	akc.flint	R4
+minecraft:carrot_on_astick_gold	item	943	carrotOnAStick	akc.gold	R4
+minecraft:carrot_on_astick_iron	item	142	carrotOnAStick	akc.f	R4
+minecraft:carrot_on_astick_mithril	item	944	carrotOnAStick	akc.mithril	R4
+minecraft:carrot_on_astick_obsidian	item	957	carrotOnAStick	akc.obsidian	R4
+minecraft:carrot_on_astick_silver	item	942	carrotOnAStick	akc.silver	R4
+minecraft:carrots	block	141	carrots		R1
+minecraft:carved_pumpkin	block	86			R0
+minecraft:cauldron	block	118	cauldron		R1
+minecraft:chain_adamantium	item	872	chainAdamantium	akc.adamantium	R2
+minecraft:chain_ancient_metal	item	1005	chainAncientMetal	akc.ancient_metal	R2
+minecraft:chain_copper	item	867	chainCopper	akc.copper	R2
+minecraft:chain_gold	item	869	chainGold	akc.gold	R2
+minecraft:chain_iron	item	870	chainIron	akc.f	R2
+minecraft:chain_mithril	item	871	chainMithril	akc.mithril	R2
+minecraft:chain_rusted_iron	item	873	chainRustedIron	akc.rusted_iron	R2
+minecraft:chain_silver	item	868	chainSilver	akc.silver	R2
+minecraft:chainmail_boots	item	49	bootsChainIron	akc.f	R1
+minecraft:chainmail_chestplate	item	47	chestplateChainIron	akc.f	R1
+minecraft:chainmail_helmet	item	46	helmetChainIron	akc.f	R1
+minecraft:chainmail_leggings	item	48	leggingsChainIron	akc.f	R1
+minecraft:charcoal	item	7			R0
+minecraft:cheese	item	927	cheese	akc.cheese	R2
+minecraft:chest	block	54	chest		R2
+minecraft:chest_adamantium	block	244	chestAdamantium	akc.adamantium	R2
+minecraft:chest_ancient_metal	block	255	chestAncientMetal	akc.ancient_metal	R2
+minecraft:chest_copper	block	239	chestCopper	akc.copper	R2
+minecraft:chest_gold	block	241	chestGold	akc.gold	R2
+minecraft:chest_iron	block	242	chestIron	akc.f	R2
+minecraft:chest_minecart	item	86			R0
+minecraft:chest_mithril	block	243	chestMithril	akc.mithril	R2
+minecraft:chest_silver	block	240	chestSilver	akc.silver	R2
+minecraft:chest_trap	block	146	chestTrap		R2
+minecraft:chestplate_adamantium	item	825	chestplateAdamantium	akc.adamantium	R2
+minecraft:chestplate_ancient_metal	item	998	chestplateAncientMetal	akc.ancient_metal	R2
+minecraft:chestplate_chain_adamantium	item	830	chestplateChainAdamantium	akc.adamantium	R2
+minecraft:chestplate_chain_ancient_metal	item	999	chestplateChainAncientMetal	akc.ancient_metal	R2
+minecraft:chestplate_chain_copper	item	826	chestplateChainCopper	akc.copper	R2
+minecraft:chestplate_chain_gold	item	828	chestplateChainGold	akc.gold	R2
+minecraft:chestplate_chain_iron	item	47	chestplateChainIron	akc.f	R2
+minecraft:chestplate_chain_mithril	item	829	chestplateChainMithril	akc.mithril	R2
+minecraft:chestplate_chain_rusted_iron	item	832	chestplateChainRustedIron	akc.rusted_iron	R2
+minecraft:chestplate_chain_silver	item	827	chestplateChainSilver	akc.silver	R2
+minecraft:chestplate_cloth	item	43	chestplateCloth	akc.leather	R2
+minecraft:chestplate_copper	item	822	chestplateCopper	akc.copper	R2
+minecraft:chestplate_gold	item	59	chestplateGold	akc.gold	R2
+minecraft:chestplate_iron	item	51	chestplateIron	akc.f	R2
+minecraft:chestplate_mithril	item	824	chestplateMithril	akc.mithril	R2
+minecraft:chestplate_rusted_iron	item	831	chestplateRustedIron	akc.rusted_iron	R2
+minecraft:chestplate_silver	item	823	chestplateSilver	akc.silver	R2
+minecraft:chicken	item	109			R0
+minecraft:chicken_cooked	item	110	chickenCooked		R1
+minecraft:chip_flint	item	865	chipFlint	akc.flint	R2
+minecraft:chipped_anvil	block	145			R0
+minecraft:chiseled_quartz_block	block	155			R0
+minecraft:chiseled_sandstone	block	24			R0
+minecraft:chiseled_stone_bricks	block	98			R0
+minecraft:chocolate	item	930	chocolate	akc.desert	R2
+minecraft:clay	block	82	clay		R1
+minecraft:clay_ball	item	81			R0
+minecraft:clock	item	91	clock	akc.gold	R2
+minecraft:club_wood	item	769	clubWood	akc.d	R2
+minecraft:coal	item	7	coal		R2
+minecraft:coal_block	block	173	blockCoal	akc.coal	R1
+minecraft:coal_ore	block	16	oreCoal	akc.coal	R1
+minecraft:cobble_wall	block	139	cobbleWall		R2
+minecraft:cobblestone	block	4	stonebrick	akc.stone	R1
+minecraft:cobblestone_mossy	block	48	stoneMoss	akc.stone	R1
+minecraft:cobblestone_slab	block	44			R0
+minecraft:cobblestone_stairs	block	67			R0
+minecraft:cobblestone_wall	block	139			R0
+minecraft:cobweb	block	30			R0
+minecraft:cocoa	block	127	cocoa		R1
+minecraft:cocoa_beans	item	95			R0
+minecraft:cod	item	93			R0
+minecraft:coin_adamantium	item	1023	coinAdamantium	akc.adamantium	R2
+minecraft:coin_ancient_metal	item	1021	coinAncientMetal	akc.ancient_metal	R2
+minecraft:coin_copper	item	964	coinCopper	akc.copper	R2
+minecraft:coin_gold	item	966	coinGold	akc.gold	R2
+minecraft:coin_mithril	item	1022	coinMithril	akc.mithril	R2
+minecraft:coin_silver	item	965	coinSilver	akc.silver	R2
+minecraft:command_block	block	137	commandBlock		R1
+minecraft:comparator	block	149			R0
+minecraft:comparator_off	block	149	comparator		R1
+minecraft:comparator_on	block	150	comparator		R1
+minecraft:compass	item	89	compass	akc.f	R2
+minecraft:cooked_beef	item	108			R0
+minecraft:cooked_chicken	item	110			R0
+minecraft:cooked_cod	item	94			R0
+minecraft:cooked_mutton	item	917			R0
+minecraft:cooked_porkchop	item	64			R0
+minecraft:cookie	item	101	cookie	akc.desert	R1
+minecraft:copper_axe	item	724			R0
+minecraft:copper_bars	block	213			R0
+minecraft:copper_block	block	204	blockCopper	akc.copper	R1
+minecraft:copper_boots	item	844	bootsCopper	akc.copper	R3
+minecraft:copper_chestplate	item	822	chestplateCopper	akc.copper	R3
+minecraft:copper_door	block	208			R0
+minecraft:copper_helmet	item	811	helmetCopper	akc.copper	R3
+minecraft:copper_hoe	item	729			R0
+minecraft:copper_horse_armor	item	874			R0
+minecraft:copper_ingot	item	706			R0
+minecraft:copper_leggings	item	833	leggingsCopper	akc.copper	R3
+minecraft:copper_nugget	item	700	copperNugget	akc.copper	R2
+minecraft:copper_ore	block	200	oreCopper	akc.copper	R1
+minecraft:copper_pickaxe	item	711			R0
+minecraft:copper_shovel	item	717			R0
+minecraft:copper_sword	item	772			R0
+minecraft:cracked_stone_bricks	block	98			R0
+minecraft:crafting_table	block	58			R0
+minecraft:creeper_head	block	144			R0
+minecraft:crops	block	235	crops		R2
+minecraft:crops_dead	block	235	crops		R4
+minecraft:cudgel_wood	item	768	cudgelWood	akc.d	R2
+minecraft:cyan_carpet	block	171			R0
+minecraft:cyan_dye	item	95			R0
+minecraft:cyan_terracotta	block	159			R0
+minecraft:cyan_wool	block	35			R0
+minecraft:dagger_adamantium	item	782	daggerAdamantium	akc.adamantium	R2
+minecraft:dagger_ancient_metal	item	993	daggerAncientMetal	akc.ancient_metal	R2
+minecraft:dagger_copper	item	777	daggerCopper	akc.copper	R2
+minecraft:dagger_gold	item	779	daggerGold	akc.gold	R2
+minecraft:dagger_iron	item	780	daggerIron	akc.f	R2
+minecraft:dagger_mithril	item	781	daggerMithril	akc.mithril	R2
+minecraft:dagger_rusted_iron	item	783	daggerRustedIron	akc.rusted_iron	R2
+minecraft:dagger_silver	item	778	daggerSilver	akc.silver	R2
+minecraft:damaged_anvil	block	145			R0
+minecraft:dandelion	block	37			R0
+minecraft:daylight_detector	block	151	daylightDetector		R1
+minecraft:dead_bush	block	32			R0
+minecraft:deadbush	block	32	deadbush		R1
+minecraft:detector_rail	block	28	detectorRail		R2
+minecraft:diamond	item	8	diamond	akc.diamond	R2
+minecraft:diamond_block	block	57	blockDiamond	akc.diamond	R1
+minecraft:diamond_ore	block	56	oreDiamond	akc.diamond	R1
+minecraft:diode	item	100	diode		R2
+minecraft:dirt	block	3	dirt		R1
+minecraft:dispenser	block	23	dispenser		R1
+minecraft:door_adamantium	block	212	doorAdamantium	akc.adamantium	R1
+minecraft:door_ancient_metal	block	253	doorAncientMetal	akc.ancient_metal	R1
+minecraft:door_copper	block	208	doorCopper	akc.copper	R1
+minecraft:door_gold	block	210	doorGold	akc.gold	R1
+minecraft:door_iron	block	71	doorIron	akc.f	R1
+minecraft:door_mithril	block	211	doorMithril	akc.mithril	R1
+minecraft:door_silver	block	209	doorSilver	akc.silver	R1
+minecraft:door_wood	block	64	doorWood	akc.d	R1
+minecraft:dough	item	929	dough	akc.dough	R2
+minecraft:dragon_egg	block	122	dragonEgg		R1
+minecraft:dragon_head	block	144			R0
+minecraft:dropper	block	158	dropper		R1
+minecraft:dye_powder	item	95	dyePowder		R2
+minecraft:egg	item	88	egg		R1
+minecraft:emerald	item	132	emerald	akc.emerald	R2
+minecraft:emerald_block	block	133	blockEmerald	akc.emerald	R1
+minecraft:emerald_enchanting_table	block	245	enchantmentTable	akc.emerald	R1
+minecraft:emerald_ore	block	129	oreEmerald	akc.emerald	R1
+minecraft:empty_map	item	139	emptyMap		R2
+minecraft:enchanted_book	item	147	enchantedBook		R2
+minecraft:enchanted_golden_apple	item	322			R0
+minecraft:enchanting_table	block	116	enchantmentTable	akc.diamond	R1
+minecraft:enchantment_table	block	116	enchantmentTable	akc.diamond	R2
+minecraft:enchantment_table_emerald	block	245	enchantmentTable	akc.emerald	R4
+minecraft:end_portal	block	119			R0
+minecraft:end_portal_frame	block	120			R0
+minecraft:end_stone	block	121	whiteStone	akc.stone	R1
+minecraft:ender_chest	block	130	enderChest		R2
+minecraft:ender_eye	item	125			R0
+minecraft:ender_pearl	item	112	enderPearl		R2
+minecraft:endframe	block	120	endPortalFrame		R1
+minecraft:exp_bottle	item	128	expBottle		R2
+minecraft:experience_bottle	item	128			R0
+minecraft:eye_of_ender	item	125	eyeOfEnder		R2
+minecraft:farmland	block	60	farmland		R1
+minecraft:feather	item	32	feather	akc.feather	R2
+minecraft:fence	block	85	fence		R2
+minecraft:fence_adamantium	block	217			R4
+minecraft:fence_ancient_metal	block	199			R4
+minecraft:fence_copper	block	213	fenceCopper		R2
+minecraft:fence_gate	block	107	fenceGate		R2
+minecraft:fence_gold	block	215	fenceGold		R2
+minecraft:fence_iron	block	101	fenceIron		R2
+minecraft:fence_mithril	block	216			R4
+minecraft:fence_silver	block	214	fenceSilver		R2
+minecraft:fermented_spider_eye	item	120			R0
+minecraft:fern	block	31			R0
+minecraft:filled_map	item	102			R0
+minecraft:fire	block	51	fire		R1
+minecraft:fire_charge	item	129			R0
+minecraft:fireball	item	129	fireball		R2
+minecraft:firework_rocket	item	145			R0
+minecraft:firework_star	item	146			R0
+minecraft:fireworks	item	145	fireworks		R2
+minecraft:fireworks_charge	item	146	fireworksCharge		R2
+minecraft:fish_cooked	item	94	fishCooked		R1
+minecraft:fish_large_cooked	item	974	fishCooked		R4
+minecraft:fish_large_raw	item	973	fishRaw		R4
+minecraft:fish_raw	item	93	fishRaw		R1
+minecraft:fishing_rod	item	1007	fishingRod	akc.ancient_metal	R2
+minecraft:fishing_rod_adamantium	item	940	fishingRod	akc.adamantium	R4
+minecraft:fishing_rod_ancient_metal	item	1007	fishingRod	akc.ancient_metal	R4
+minecraft:fishing_rod_copper	item	936	fishingRod	akc.copper	R4
+minecraft:fishing_rod_flint	item	951	fishingRod	akc.flint	R4
+minecraft:fishing_rod_gold	item	938	fishingRod	akc.gold	R4
+minecraft:fishing_rod_iron	item	90	fishingRod	akc.f	R4
+minecraft:fishing_rod_mithril	item	939	fishingRod	akc.mithril	R4
+minecraft:fishing_rod_obsidian	item	956	fishingRod	akc.obsidian	R4
+minecraft:fishing_rod_silver	item	937	fishingRod	akc.silver	R4
+minecraft:flint	item	62	flint	akc.flint	R2
+minecraft:flint_and_steel	item	3	flintAndSteel		R2
+minecraft:flour	item	928	flour	akc.flour	R2
+minecraft:flower	block	38	flower		R2
+minecraft:flower_pot	block	140			R0
+minecraft:flower_pot_multi	block	248	flowerPot		R4
+minecraft:flowers/	block	38	flower		R1
+minecraft:flowers/dandelion	block	37	dandelion		R1
+minecraft:frags_creeper	item	954	frags_creeper	akc.frags	R2
+minecraft:frags_infernal_creeper	item	955	frags_infernal_creeper	akc.frags	R2
+minecraft:frags_netherspawn	item	1020	frags_netherspawn	akc.frags	R2
+minecraft:frame	item	133	frame		R2
+minecraft:furnace	block	61	furnace		R2
+minecraft:furnace_clay	block	218	furnaceClay		R2
+minecraft:furnace_clay_burning	block	219	furnaceClay		R4
+minecraft:furnace_clay_idle	block	218	furnaceClay		R4
+minecraft:furnace_hardened_clay	block	250	furnaceHardenedClay		R2
+minecraft:furnace_hardened_clay_burning	block	251	furnaceHardenedClay		R4
+minecraft:furnace_hardened_clay_idle	block	250	furnaceHardenedClay		R4
+minecraft:furnace_minecart	item	87			R0
+minecraft:furnace_netherrack	block	224	furnaceNetherrack		R2
+minecraft:furnace_netherrack_burning	block	225	furnaceNetherrack		R4
+minecraft:furnace_netherrack_idle	block	224	furnaceNetherrack		R4
+minecraft:furnace_obsidian	block	222	furnaceObsidian		R2
+minecraft:furnace_obsidian_burning	block	223	furnaceObsidian		R4
+minecraft:furnace_obsidian_idle	block	222	furnaceObsidian		R4
+minecraft:furnace_sandstone	block	220	furnaceSandstone		R2
+minecraft:furnace_sandstone_burning	block	221	furnaceSandstone		R4
+minecraft:furnace_sandstone_idle	block	220	furnaceSandstone		R4
+minecraft:ghast_tear	item	114	ghastTear	akc.h	R2
+minecraft:glass	block	20	glass	akc.s	R1
+minecraft:glass_bottle	item	118	glassBottle		R2
+minecraft:glass_pane	block	102			R0
+minecraft:glowstone	block	89	lightgem	akc.s	R1
+minecraft:glowstone_dust	item	92			R0
+minecraft:gold_block	block	41	blockGold	akc.gold	R1
+minecraft:gold_horse_armor	item	162	horsearmorgold	akc.gold	R1
+minecraft:gold_ingot	item	10			R0
+minecraft:gold_nugget	item	115	goldNugget	akc.gold	R2
+minecraft:gold_ore	block	14	oreGold	akc.gold	R1
+minecraft:golden_apple	item	66			R0
+minecraft:golden_axe	item	30			R0
+minecraft:golden_boots	item	61			R0
+minecraft:golden_chestplate	item	59			R0
+minecraft:golden_helmet	item	58			R0
+minecraft:golden_hoe	item	38			R0
+minecraft:golden_horse_armor	item	162			R0
+minecraft:golden_leggings	item	60			R0
+minecraft:golden_pickaxe	item	29			R0
+minecraft:golden_rail	block	27	goldenRail		R2
+minecraft:golden_shovel	item	28			R0
+minecraft:golden_sword	item	27			R0
+minecraft:grass	block	2	grass		R1
+minecraft:grass_block	block	2			R0
+minecraft:gravel	block	13	gravel		R1
+minecraft:gray_carpet	block	171			R0
+minecraft:gray_dye	item	95			R0
+minecraft:gray_terracotta	block	159			R0
+minecraft:gray_wool	block	35			R0
+minecraft:green_carpet	block	171			R0
+minecraft:green_dye	item	95			R0
+minecraft:green_terracotta	block	159			R0
+minecraft:green_wool	block	35			R0
+minecraft:gunpowder	item	33			R0
+minecraft:hatchet_adamantium	item	924	hatchetAdamantium	akc.adamantium	R2
+minecraft:hatchet_ancient_metal	item	1006	hatchetAncientMetal	akc.ancient_metal	R2
+minecraft:hatchet_copper	item	919	hatchetCopper	akc.copper	R2
+minecraft:hatchet_flint	item	722	hatchetFlint	akc.flint	R2
+minecraft:hatchet_gold	item	921	hatchetGold	akc.gold	R2
+minecraft:hatchet_iron	item	922	hatchetIron	akc.f	R2
+minecraft:hatchet_mithril	item	923	hatchetMithril	akc.mithril	R2
+minecraft:hatchet_obsidian	item	948	hatchetObsidian	akc.obsidian	R2
+minecraft:hatchet_rusted_iron	item	925	hatchetRustedIron	akc.rusted_iron	R2
+minecraft:hatchet_silver	item	920	hatchetSilver	akc.silver	R2
+minecraft:hay_block	block	170			R0
+minecraft:heavy_weighted_pressure_plate	block	148			R0
+minecraft:hellrock	block	87	hellrock		R2
+minecraft:hellsand	block	88	hellsand		R2
+minecraft:helmet_adamantium	item	814	helmetAdamantium	akc.adamantium	R2
+minecraft:helmet_ancient_metal	item	996	helmetAncientMetal	akc.ancient_metal	R2
+minecraft:helmet_chain_adamantium	item	819	helmetChainAdamantium	akc.adamantium	R2
+minecraft:helmet_chain_ancient_metal	item	997	helmetChainAncientMetal	akc.ancient_metal	R2
+minecraft:helmet_chain_copper	item	815	helmetChainCopper	akc.copper	R2
+minecraft:helmet_chain_gold	item	817	helmetChainGold	akc.gold	R2
+minecraft:helmet_chain_iron	item	46	helmetChainIron	akc.f	R2
+minecraft:helmet_chain_mithril	item	818	helmetChainMithril	akc.mithril	R2
+minecraft:helmet_chain_rusted_iron	item	821	helmetChainRustedIron	akc.rusted_iron	R2
+minecraft:helmet_chain_silver	item	816	helmetChainSilver	akc.silver	R2
+minecraft:helmet_cloth	item	42	helmetCloth	akc.leather	R2
+minecraft:helmet_copper	item	811	helmetCopper	akc.copper	R2
+minecraft:helmet_gold	item	58	helmetGold	akc.gold	R2
+minecraft:helmet_iron	item	50	helmetIron	akc.f	R2
+minecraft:helmet_mithril	item	813	helmetMithril	akc.mithril	R2
+minecraft:helmet_rusted_iron	item	820	helmetRustedIron	akc.rusted_iron	R2
+minecraft:helmet_silver	item	812	helmetSilver	akc.silver	R2
+minecraft:hoe_adamantium	item	732	hoeAdamantium	akc.adamantium	R2
+minecraft:hoe_ancient_metal	item	986	hoeAncientMetal	akc.ancient_metal	R2
+minecraft:hoe_copper	item	729	hoeCopper	akc.copper	R2
+minecraft:hoe_gold	item	38	hoeGold	akc.gold	R2
+minecraft:hoe_iron	item	36	hoeIron	akc.f	R2
+minecraft:hoe_mithril	item	731	hoeMithril	akc.mithril	R2
+minecraft:hoe_rusted_iron	item	733	hoeRustedIron	akc.rusted_iron	R2
+minecraft:hoe_silver	item	730	hoeSilver	akc.silver	R2
+minecraft:hopper	block	154	hopper		R1
+minecraft:hopper_minecart	item	152			R0
+minecraft:horse_armor_adamantium	item	877	horsearmoradamantium	akc.adamantium	R4
+minecraft:horse_armor_ancient_metal	item	878	horsearmorancientmetal	akc.ancient_metal	R4
+minecraft:horse_armor_copper	item	874	horsearmorcopper	akc.copper	R4
+minecraft:horse_armor_mithril	item	876	horsearmormithril	akc.mithril	R4
+minecraft:horse_armor_silver	item	875	horsearmorsilver	akc.silver	R4
+minecraft:horsearmoradamantium	item	877	horsearmoradamantium	akc.adamantium	R2
+minecraft:horsearmorancientmetal	item	878	horsearmorancientmetal	akc.ancient_metal	R2
+minecraft:horsearmorcopper	item	874	horsearmorcopper	akc.copper	R2
+minecraft:horsearmorgold	item	162	horsearmorgold	akc.gold	R2
+minecraft:horsearmormetal	item	161	horsearmormetal	akc.f	R2
+minecraft:horsearmormithril	item	876	horsearmormithril	akc.mithril	R2
+minecraft:horsearmorsilver	item	875	horsearmorsilver	akc.silver	R2
+minecraft:ice	block	79	ice		R1
+minecraft:infested_chiseled_stone_bricks	block	97			R0
+minecraft:infested_cobblestone	block	97			R0
+minecraft:infested_cracked_stone_bricks	block	97			R0
+minecraft:infested_mossy_stone_bricks	block	97			R0
+minecraft:infested_stone	block	97			R0
+minecraft:infested_stone_bricks	block	97			R0
+minecraft:ingot_adamantium	item	709	ingotAdamantium	akc.adamantium	R2
+minecraft:ingot_ancient_metal	item	710	ingotAncientMetal	akc.ancient_metal	R2
+minecraft:ingot_copper	item	706	ingotCopper	akc.copper	R2
+minecraft:ingot_gold	item	10	ingotGold	akc.gold	R2
+minecraft:ingot_iron	item	9	ingotIron	akc.f	R2
+minecraft:ingot_mithril	item	708	ingotMithril	akc.mithril	R2
+minecraft:ingot_silver	item	707	ingotSilver	akc.silver	R2
+minecraft:ink_sac	item	95			R0
+minecraft:invisible	block	246	spark		R1
+minecraft:iron_axe	item	2	axeIron	akc.f	R1
+minecraft:iron_bars	block	101			R0
+minecraft:iron_block	block	42	blockIron	akc.f	R1
+minecraft:iron_boots	item	53	bootsIron	akc.f	R1
+minecraft:iron_chestplate	item	51	chestplateIron	akc.f	R1
+minecraft:iron_door	block	71			R0
+minecraft:iron_helmet	item	50	helmetIron	akc.f	R1
+minecraft:iron_hoe	item	36	hoeIron	akc.f	R1
+minecraft:iron_horse_armor	item	161	horsearmormetal	akc.f	R1
+minecraft:iron_ingot	item	9	ingotIron	akc.f	R1
+minecraft:iron_leggings	item	52	leggingsIron	akc.f	R1
+minecraft:iron_nugget	item	702	ironNugget	akc.f	R2
+minecraft:iron_ore	block	15	oreIron	akc.f	R1
+minecraft:iron_pickaxe	item	1	pickaxeIron	akc.f	R1
+minecraft:iron_shovel	item	0	shovelIron	akc.f	R1
+minecraft:iron_sword	item	11	swordIron	akc.f	R1
+minecraft:item_frame	item	133			R0
+minecraft:jack_o_lantern	block	91			R0
+minecraft:jukebox	block	84	jukebox		R1
+minecraft:jungle_leaves	block	18			R0
+minecraft:jungle_log	block	17			R0
+minecraft:jungle_planks	block	5			R0
+minecraft:jungle_sapling	block	6			R0
+minecraft:jungle_slab	block	126			R0
+minecraft:jungle_stairs	block	136			R0
+minecraft:knife_adamantium	item	799	knifeAdamantium	akc.adamantium	R2
+minecraft:knife_ancient_metal	item	801	knifeAncientMetal	akc.ancient_metal	R2
+minecraft:knife_copper	item	794	knifeCopper	akc.copper	R2
+minecraft:knife_flint	item	767	knifeFlint	akc.flint	R2
+minecraft:knife_gold	item	796	knifeGold	akc.gold	R2
+minecraft:knife_iron	item	797	knifeIron	akc.f	R2
+minecraft:knife_mithril	item	798	knifeMithril	akc.mithril	R2
+minecraft:knife_obsidian	item	947	knifeObsidian	akc.obsidian	R2
+minecraft:knife_rusted_iron	item	800	knifeRustedIron	akc.rusted_iron	R2
+minecraft:knife_silver	item	795	knifeSilver	akc.silver	R2
+minecraft:ladder	block	65	ladder		R1
+minecraft:lambchop_cooked	item	917	lambchopCooked		R2
+minecraft:lambchop_raw	item	916	lambchopRaw		R2
+minecraft:lapis_block	block	22	blockLapis	akc.stone	R1
+minecraft:lapis_lazuli	item	95			R0
+minecraft:lapis_ore	block	21	oreLapis	akc.lapis_lazuli	R1
+minecraft:large_fern	block	31			R0
+minecraft:lava	block	11	lava	akc.i	R2
+minecraft:lava_bucket	item	71			R0
+minecraft:lava_flow	block	10	lava	akc.i	R1
+minecraft:lava_still	block	11	lava	akc.i	R1
+minecraft:lead	item	164			R0
+minecraft:leash	item	164	leash		R2
+minecraft:leather	item	78	leather	akc.leather	R2
+minecraft:leather_boots	item	45	bootsCloth	akc.leather	R1
+minecraft:leather_chestplate	item	43	chestplateCloth	akc.leather	R1
+minecraft:leather_helmet	item	42	helmetCloth	akc.leather	R1
+minecraft:leather_leggings	item	44	leggingsCloth	akc.leather	R1
+minecraft:leaves	block	18	leaves		R1
+minecraft:leggings_adamantium	item	836	leggingsAdamantium	akc.adamantium	R2
+minecraft:leggings_ancient_metal	item	1000	leggingsAncientMetal	akc.ancient_metal	R2
+minecraft:leggings_chain_adamantium	item	841	leggingsChainAdamantium	akc.adamantium	R2
+minecraft:leggings_chain_ancient_metal	item	1001	leggingsChainAncientMetal	akc.ancient_metal	R2
+minecraft:leggings_chain_copper	item	837	leggingsChainCopper	akc.copper	R2
+minecraft:leggings_chain_gold	item	839	leggingsChainGold	akc.gold	R2
+minecraft:leggings_chain_iron	item	48	leggingsChainIron	akc.f	R2
+minecraft:leggings_chain_mithril	item	840	leggingsChainMithril	akc.mithril	R2
+minecraft:leggings_chain_rusted_iron	item	843	leggingsChainRustedIron	akc.rusted_iron	R2
+minecraft:leggings_chain_silver	item	838	leggingsChainSilver	akc.silver	R2
+minecraft:leggings_cloth	item	44	leggingsCloth	akc.leather	R2
+minecraft:leggings_copper	item	833	leggingsCopper	akc.copper	R2
+minecraft:leggings_gold	item	60	leggingsGold	akc.gold	R2
+minecraft:leggings_iron	item	52	leggingsIron	akc.f	R2
+minecraft:leggings_mithril	item	835	leggingsMithril	akc.mithril	R2
+minecraft:leggings_rusted_iron	item	842	leggingsRustedIron	akc.rusted_iron	R2
+minecraft:leggings_silver	item	834	leggingsSilver	akc.silver	R2
+minecraft:legs_adamantium	item	836	leggingsAdamantium	akc.adamantium	R4
+minecraft:legs_ancient_metal	item	1000	leggingsAncientMetal	akc.ancient_metal	R4
+minecraft:legs_chain_adamantium	item	841	leggingsChainAdamantium	akc.adamantium	R4
+minecraft:legs_chain_ancient_metal	item	1001	leggingsChainAncientMetal	akc.ancient_metal	R4
+minecraft:legs_chain_copper	item	837	leggingsChainCopper	akc.copper	R4
+minecraft:legs_chain_gold	item	839	leggingsChainGold	akc.gold	R4
+minecraft:legs_chain_iron	item	48	leggingsChainIron	akc.f	R4
+minecraft:legs_chain_mithril	item	840	leggingsChainMithril	akc.mithril	R4
+minecraft:legs_chain_rusted_iron	item	843	leggingsChainRustedIron	akc.rusted_iron	R4
+minecraft:legs_chain_silver	item	838	leggingsChainSilver	akc.silver	R4
+minecraft:legs_copper	item	833	leggingsCopper	akc.copper	R4
+minecraft:legs_mithril	item	835	leggingsMithril	akc.mithril	R4
+minecraft:legs_rusted_iron	item	842	leggingsRustedIron	akc.rusted_iron	R4
+minecraft:legs_silver	item	834	leggingsSilver	akc.silver	R4
+minecraft:lever	block	69	lever		R1
+minecraft:light_blue_carpet	block	171			R0
+minecraft:light_blue_dye	item	95			R0
+minecraft:light_blue_terracotta	block	159			R0
+minecraft:light_blue_wool	block	35			R0
+minecraft:light_gray_carpet	block	171			R0
+minecraft:light_gray_dye	item	95			R0
+minecraft:light_gray_terracotta	block	159			R0
+minecraft:light_gray_wool	block	35			R0
+minecraft:light_weighted_pressure_plate	block	147			R0
+minecraft:lightgem	block	89	lightgem	akc.s	R2
+minecraft:lily_pad	block	111			R0
+minecraft:lime_carpet	block	171			R0
+minecraft:lime_dye	item	95			R0
+minecraft:lime_terracotta	block	159			R0
+minecraft:lime_wool	block	35			R0
+minecraft:litpumpkin	block	91	litpumpkin		R2
+minecraft:log	block	17	log		R1
+minecraft:magenta_carpet	block	171			R0
+minecraft:magenta_dye	item	95			R0
+minecraft:magenta_terracotta	block	159			R0
+minecraft:magenta_wool	block	35			R0
+minecraft:magma_cream	item	122	magmaCream	akc.stone	R2
+minecraft:mantle_or_core	block	95		akc.stone	R4
+minecraft:manure	item	935	manure		R2
+minecraft:map	item	102	map		R2
+minecraft:mattock_adamantium	item	746	mattockAdamantium	akc.adamantium	R2
+minecraft:mattock_ancient_metal	item	988	mattockAncientMetal	akc.ancient_metal	R2
+minecraft:mattock_copper	item	741	mattockCopper	akc.copper	R2
+minecraft:mattock_gold	item	743	mattockGold	akc.gold	R2
+minecraft:mattock_iron	item	744	mattockIron	akc.f	R2
+minecraft:mattock_mithril	item	745	mattockMithril	akc.mithril	R2
+minecraft:mattock_rusted_iron	item	747	mattockRustedIron	akc.rusted_iron	R2
+minecraft:mattock_silver	item	742	mattockSilver	akc.silver	R2
+minecraft:melon	block	103			R0
+minecraft:melon_seeds	item	106			R0
+minecraft:melon_slice	item	104			R0
+minecraft:melon_stem	block	105	pumpkinStem		R1
+minecraft:milk	item	79	milk	akc.f	R2
+minecraft:milk_bucket	item	79			R0
+minecraft:minecart	item	72	minecart		R2
+minecraft:minecart_chest	item	86	minecartChest		R2
+minecraft:minecart_furnace	item	87	minecartFurnace		R2
+minecraft:minecart_hopper	item	152	minecartHopper		R2
+minecraft:minecart_tnt	item	151	minecartTnt		R2
+minecraft:mithril_block	block	206	blockMithril	akc.mithril	R1
+minecraft:mithril_nugget	item	703	mithrilNugget	akc.mithril	R2
+minecraft:mithril_ore	block	202	oreMithril	akc.mithril	R1
+minecraft:mob_spawner	block	52	mobSpawner		R1
+minecraft:monster_placer	item	127	monsterPlacer		R2
+minecraft:monster_stone_egg	block	97	monsterStoneEgg		R2
+minecraft:mossy_cobblestone	block	48			R0
+minecraft:mossy_cobblestone_wall	block	139			R0
+minecraft:mossy_stone_bricks	block	98			R0
+minecraft:moving_piston	block	34			R0
+minecraft:mushroom	block	100	mushroom	akc.d	R2
+minecraft:mushroom_block	block	100	mushroom	akc.d	R1
+minecraft:mushroom_brown	block	39	mushroom		R1
+minecraft:mushroom_red	block	40	mushroom		R1
+minecraft:mushroom_stew	item	26			R0
+minecraft:music_block	block	25	musicBlock		R2
+minecraft:mutton	item	916			R0
+minecraft:mycel	block	110	mycel		R2
+minecraft:mycelium	block	110	mycel		R1
+minecraft:name_tag	item	165	nameTag		R2
+minecraft:nether_brick	block	112	netherBrick	akc.netherrack	R1
+minecraft:nether_brick_fence	block	113			R0
+minecraft:nether_brick_slab	block	44			R0
+minecraft:nether_brick_stairs	block	114			R0
+minecraft:nether_bricks	block	112			R0
+minecraft:nether_fence	block	113	netherFence		R2
+minecraft:nether_portal	block	90			R0
+minecraft:nether_quartz	item	150			R0
+minecraft:nether_quartz_ore	block	153			R0
+minecraft:nether_stalk	block	115	netherStalk		R2
+minecraft:nether_stalk_seeds	item	116	netherStalkSeeds		R2
+minecraft:nether_star	item	143	netherStar		R2
+minecraft:nether_wart	item	116			R0
+minecraft:netherbrick	item	149	netherbrick	akc.stone	R2
+minecraft:netherquartz	item	150	netherquartz	akc.quartz	R2
+minecraft:netherrack	block	87	hellrock		R1
+minecraft:not_gate	block	75	notGate		R2
+minecraft:note_block	block	25			R0
+minecraft:noteblock	block	25	musicBlock		R1
+minecraft:oak_button	block	77			R0
+minecraft:oak_door	block	64			R0
+minecraft:oak_fence	block	85			R0
+minecraft:oak_fence_gate	block	107			R0
+minecraft:oak_leaves	block	18			R0
+minecraft:oak_log	block	17			R0
+minecraft:oak_planks	block	5			R0
+minecraft:oak_pressure_plate	block	72			R0
+minecraft:oak_sapling	block	6			R0
+minecraft:oak_sign	block	63			R0
+minecraft:oak_slab	block	126			R0
+minecraft:oak_stairs	block	53			R0
+minecraft:oak_trapdoor	block	96			R0
+minecraft:oak_wall_sign	block	68			R0
+minecraft:obsidian	block	49	obsidian		R1
+minecraft:obsidian_double_slab	block	226			R4
+minecraft:obsidian_single_slab	block	227		akc.obsidian	R4
+minecraft:obsidian_slab	block	227			R0
+minecraft:obsidian_stairs	block	228			R0
+minecraft:onion	item	931	onion		R2
+minecraft:onions	block	234	onions		R1
+minecraft:onions_dead	block	238	onions		R4
+minecraft:orange	item	962	orange	akc.fruit	R2
+minecraft:orange_carpet	block	171			R0
+minecraft:orange_dye	item	95			R0
+minecraft:orange_terracotta	block	159			R0
+minecraft:orange_wool	block	35			R0
+minecraft:ore_adamantium	block	203	oreAdamantium	akc.adamantium	R2
+minecraft:ore_coal	block	16	oreCoal	akc.coal	R2
+minecraft:ore_copper	block	200	oreCopper	akc.copper	R2
+minecraft:ore_diamond	block	56	oreDiamond	akc.diamond	R2
+minecraft:ore_emerald	block	129	oreEmerald	akc.emerald	R2
+minecraft:ore_gold	block	14	oreGold	akc.gold	R2
+minecraft:ore_iron	block	15	oreIron	akc.f	R2
+minecraft:ore_lapis	block	21	oreLapis	akc.lapis_lazuli	R2
+minecraft:ore_mithril	block	202	oreMithril	akc.mithril	R2
+minecraft:ore_redstone	block	73	oreRedstone		R2
+minecraft:ore_silver	block	201	oreSilver	akc.silver	R2
+minecraft:painting	item	65	painting		R2
+minecraft:paper	item	83	paper	akc.paper	R2
+minecraft:pickaxe_adamantium	item	714	pickaxeAdamantium	akc.adamantium	R2
+minecraft:pickaxe_ancient_metal	item	983	pickaxeAncientMetal	akc.ancient_metal	R2
+minecraft:pickaxe_copper	item	711	pickaxeCopper	akc.copper	R2
+minecraft:pickaxe_gold	item	29	pickaxeGold	akc.gold	R2
+minecraft:pickaxe_iron	item	1	pickaxeIron	akc.f	R2
+minecraft:pickaxe_mithril	item	713	pickaxeMithril	akc.mithril	R2
+minecraft:pickaxe_rusted_iron	item	715	pickaxeRustedIron	akc.rusted_iron	R2
+minecraft:pickaxe_silver	item	712	pickaxeSilver	akc.silver	R2
+minecraft:pink_carpet	block	171			R0
+minecraft:pink_dye	item	95			R0
+minecraft:pink_terracotta	block	159			R0
+minecraft:pink_wool	block	35			R0
+minecraft:piston	block	33			R0
+minecraft:piston_base	block	33	pistonBase		R2
+minecraft:piston_head	block	34			R0
+minecraft:piston_sticky_base	block	29	pistonStickyBase		R2
+minecraft:planks	block	5	wood		R1
+minecraft:plate_adamantium	item	825	chestplateAdamantium	akc.adamantium	R4
+minecraft:plate_ancient_metal	item	998	chestplateAncientMetal	akc.ancient_metal	R4
+minecraft:plate_chain_adamantium	item	830	chestplateChainAdamantium	akc.adamantium	R4
+minecraft:plate_chain_ancient_metal	item	999	chestplateChainAncientMetal	akc.ancient_metal	R4
+minecraft:plate_chain_copper	item	826	chestplateChainCopper	akc.copper	R4
+minecraft:plate_chain_gold	item	828	chestplateChainGold	akc.gold	R4
+minecraft:plate_chain_iron	item	47	chestplateChainIron	akc.f	R4
+minecraft:plate_chain_mithril	item	829	chestplateChainMithril	akc.mithril	R4
+minecraft:plate_chain_rusted_iron	item	832	chestplateChainRustedIron	akc.rusted_iron	R4
+minecraft:plate_chain_silver	item	827	chestplateChainSilver	akc.silver	R4
+minecraft:plate_copper	item	822	chestplateCopper	akc.copper	R4
+minecraft:plate_mithril	item	824	chestplateMithril	akc.mithril	R4
+minecraft:plate_rusted_iron	item	831	chestplateRustedIron	akc.rusted_iron	R4
+minecraft:plate_silver	item	823	chestplateSilver	akc.silver	R4
+minecraft:player_head	block	144			R0
+minecraft:poisonous_potato	item	138			R0
+minecraft:poppy	block	38			R0
+minecraft:porkchop	item	63			R0
+minecraft:porkchop_cooked	item	64	porkchopCooked		R2
+minecraft:porkchop_raw	item	63	porkchopRaw		R1
+minecraft:portal	block	90	portal		R1
+minecraft:potato	item	136	potato		R1
+minecraft:potato_dead	block	237	potatoes		R4
+minecraft:potatoes	block	142	potatoes		R1
+minecraft:potion	item	117	potion		R2
+minecraft:powered_rail	block	27			R0
+minecraft:pressure_plate	block	70	pressurePlate		R2
+minecraft:pumpkin	block	86	pumpkin		R1
+minecraft:pumpkin_pie	item	144			R0
+minecraft:pumpkin_seeds	item	105			R0
+minecraft:pumpkin_stem	block	104	pumpkinStem		R1
+minecraft:purple_carpet	block	171			R0
+minecraft:purple_dye	item	95			R0
+minecraft:purple_terracotta	block	159			R0
+minecraft:purple_wool	block	35			R0
+minecraft:quartz	item	150			R0
+minecraft:quartz_block	block	155	quartzBlock		R1
+minecraft:quartz_ore	block	153	netherquartz	akc.quartz	R1
+minecraft:quartz_pillar	block	155			R0
+minecraft:quartz_slab	block	44			R0
+minecraft:quartz_stairs	block	156			R0
+minecraft:rail	block	66	rail		R2
+minecraft:rail_activator	block	157	activatorRail		R1
+minecraft:rail_detector	block	28	detectorRail		R1
+minecraft:rail_golden	block	27	goldenRail		R1
+minecraft:rail_normal	block	66	rail		R1
+minecraft:record	item	2000	record		R2
+minecraft:record_descent	item	2021	record		R4
+minecraft:record_legends	item	2023	record		R4
+minecraft:record_underworld	item	2020	record		R4
+minecraft:record_wanderer	item	2022	record		R4
+minecraft:red_bed	block	26			R0
+minecraft:red_carpet	block	171			R0
+minecraft:red_dye	item	95			R0
+minecraft:red_mushroom	block	40			R0
+minecraft:red_mushroom_block	block	100			R0
+minecraft:red_terracotta	block	159			R0
+minecraft:red_wool	block	35			R0
+minecraft:redstone	item	75	redstone		R2
+minecraft:redstone_block	block	152	blockRedstone		R1
+minecraft:redstone_dust	block	55	redstoneDust		R1
+minecraft:redstone_lamp	block	123			R0
+minecraft:redstone_lamp_off	block	123	redstoneLight		R1
+minecraft:redstone_lamp_on	block	124	redstoneLight		R1
+minecraft:redstone_light	block	123	redstoneLight		R2
+minecraft:redstone_ore	block	73	oreRedstone		R1
+minecraft:redstone_torch	block	76			R0
+minecraft:redstone_torch_off	block	75	notGate		R1
+minecraft:redstone_torch_on	block	76	notGate		R1
+minecraft:redstone_wall_torch	block	76			R0
+minecraft:redstone_wire	block	55			R0
+minecraft:reeds	block	83	reeds		R1
+minecraft:referenced_book	item	972	referencedBook		R2
+minecraft:repeater	block	93			R0
+minecraft:repeater_off	block	93	diode		R1
+minecraft:repeater_on	block	94	diode		R1
+minecraft:rotten_flesh	item	111	rottenFlesh		R1
+minecraft:runestone_adamantium	block	198		akc.adamantium	R4
+minecraft:runestone_mithril	block	247		akc.mithril	R4
+minecraft:saddle	item	73	saddle		R2
+minecraft:salad	item	953	salad	akc.salad	R2
+minecraft:sand	block	12	sand		R1
+minecraft:sand_stone	block	24	sandStone		R2
+minecraft:sandstone	block	24	sandStone		R1
+minecraft:sandstone_slab	block	44			R0
+minecraft:sandstone_stairs	block	128			R0
+minecraft:sapling	block	6	sapling		R1
+minecraft:scythe_adamantium	item	760	scytheAdamantium	akc.adamantium	R2
+minecraft:scythe_ancient_metal	item	990	scytheAncientMetal	akc.ancient_metal	R2
+minecraft:scythe_copper	item	755	scytheCopper	akc.copper	R2
+minecraft:scythe_gold	item	757	scytheGold	akc.gold	R2
+minecraft:scythe_iron	item	758	scytheIron	akc.f	R2
+minecraft:scythe_mithril	item	759	scytheMithril	akc.mithril	R2
+minecraft:scythe_rusted_iron	item	761	scytheRustedIron	akc.rusted_iron	R2
+minecraft:scythe_silver	item	756	scytheSilver	akc.silver	R2
+minecraft:seeds	item	39	seeds		R2
+minecraft:seeds_melon	item	106	seeds_melon		R2
+minecraft:seeds_pumpkin	item	105	seeds_pumpkin		R1
+minecraft:seeds_wheat	item	39	seeds		R1
+minecraft:shard_diamond	item	862	shardDiamond	akc.diamond	R2
+minecraft:shard_emerald	item	861	shardEmerald	akc.emerald	R2
+minecraft:shard_glass	item	864	shardGlass	akc.s	R2
+minecraft:shard_nether_quartz	item	863	shardNetherQuartz	akc.quartz	R2
+minecraft:shard_obsidian	item	866	shardObsidian	akc.obsidian	R2
+minecraft:shears	item	103	shears	akc.f	R1
+minecraft:shears_adamantium	item	766	shearsAdamantium	akc.adamantium	R2
+minecraft:shears_ancient_metal	item	991	shearsAncientMetal	akc.ancient_metal	R2
+minecraft:shears_copper	item	762	shearsCopper	akc.copper	R2
+minecraft:shears_gold	item	764	shearsGold	akc.gold	R2
+minecraft:shears_mithril	item	765	shearsMithril	akc.mithril	R2
+minecraft:shears_rusted_iron	item	926	shearsRustedIron	akc.rusted_iron	R2
+minecraft:shears_silver	item	763	shearsSilver	akc.silver	R2
+minecraft:short_grass	block	31			R0
+minecraft:shovel_adamantium	item	720	shovelAdamantium	akc.adamantium	R2
+minecraft:shovel_ancient_metal	item	984	shovelAncientMetal	akc.ancient_metal	R2
+minecraft:shovel_copper	item	717	shovelCopper	akc.copper	R2
+minecraft:shovel_flint	item	716	shovelFlint	akc.flint	R2
+minecraft:shovel_gold	item	28	shovelGold	akc.gold	R2
+minecraft:shovel_iron	item	0	shovelIron	akc.f	R2
+minecraft:shovel_mithril	item	719	shovelMithril	akc.mithril	R2
+minecraft:shovel_obsidian	item	946	shovelObsidian	akc.obsidian	R2
+minecraft:shovel_rusted_iron	item	721	shovelRustedIron	akc.rusted_iron	R2
+minecraft:shovel_silver	item	718	shovelSilver	akc.silver	R2
+minecraft:shovel_wood	item	13	shovelWood	akc.d	R2
+minecraft:sign	block	63	sign		R2
+minecraft:silver_block	block	205	blockSilver	akc.silver	R1
+minecraft:silver_nugget	item	701	silverNugget	akc.silver	R2
+minecraft:silver_ore	block	201	oreSilver	akc.silver	R1
+minecraft:sinew	item	918	sinew	akc.leather	R2
+minecraft:skeleton_skull	item	141			R0
+minecraft:skull	block	144	skull		R1
+minecraft:cut_sandstone	block	24			R0
+minecraft:smooth_stone_slab	block	44			R0
+minecraft:snow	block	78	snow		R1
+minecraft:snow_block	block	80			R0
+minecraft:snowball	item	76	snowball		R2
+minecraft:soul_sand	block	88	hellsand		R1
+minecraft:spark	block	246	spark		R2
+minecraft:spawner	block	52			R0
+minecraft:speckled_melon	item	126	speckledMelon	akc.fruit	R2
+minecraft:spider_eye	item	119			R0
+minecraft:sponge	block	19	sponge		R1
+minecraft:spruce_leaves	block	18			R0
+minecraft:spruce_log	block	17			R0
+minecraft:spruce_planks	block	5			R0
+minecraft:spruce_sapling	block	6			R0
+minecraft:spruce_slab	block	126			R0
+minecraft:spruce_stairs	block	134			R0
+minecraft:stairs_brick	block	108	stairsBrick		R2
+minecraft:stairs_nether_brick	block	114	stairsNetherBrick		R2
+minecraft:stairs_obsidian	block	228	stairsObsidian		R2
+minecraft:stairs_quartz	block	156	stairsQuartz		R2
+minecraft:stairs_sand_stone	block	128	stairsSandStone		R2
+minecraft:stairs_stone	block	67	stairsStone		R2
+minecraft:stairs_stone_brick_smooth	block	109	stairsStoneBrickSmooth		R2
+minecraft:stairs_wood	block	53	stairsWood		R2
+minecraft:stairs_wood_birch	block	135	stairsWoodBirch		R2
+minecraft:stairs_wood_jungle	block	136	stairsWoodJungle		R2
+minecraft:stairs_wood_spruce	block	134	stairsWoodSpruce		R2
+minecraft:stick	item	24	stick	akc.d	R2
+minecraft:sticky_piston	block	29			R0
+minecraft:stone	block	1	stone		R1
+minecraft:stone_brick_slab	block	44			R0
+minecraft:stone_brick_stairs	block	109			R0
+minecraft:stone_bricks	block	98			R0
+minecraft:stone_button	block	77			R0
+minecraft:stone_moss	block	48	stoneMoss	akc.stone	R2
+minecraft:stone_pressure_plate	block	70			R0
+minecraft:stone_slab	block	44			R0
+minecraft:stonebrick	block	98	stonebricksmooth		R1
+minecraft:stonebricksmooth	block	98	stonebricksmooth		R2
+minecraft:string	item	31	string		R2
+minecraft:sugar	item	97	sugar	akc.sugar	R1
+minecraft:sugar_cane	block	83			R0
+minecraft:sulphur	item	33	sulphur	akc.gunpowder	R2
+minecraft:sword_adamantium	item	775	swordAdamantium	akc.adamantium	R2
+minecraft:sword_ancient_metal	item	992	swordAncientMetal	akc.ancient_metal	R2
+minecraft:sword_copper	item	772	swordCopper	akc.copper	R2
+minecraft:sword_gold	item	27	swordGold	akc.gold	R2
+minecraft:sword_iron	item	11	swordIron	akc.f	R2
+minecraft:sword_mithril	item	774	swordMithril	akc.mithril	R2
+minecraft:sword_rusted_iron	item	776	swordRustedIron	akc.rusted_iron	R2
+minecraft:sword_silver	item	773	swordSilver	akc.silver	R2
+minecraft:tallgrass	block	31	tallgrass		R2
+minecraft:terracotta	block	172			R0
+minecraft:thin_glass	block	102	thinGlass		R2
+minecraft:thrown_web	item	1026	web	akc.F	R4
+minecraft:tnt	block	46	tnt		R1
+minecraft:tnt_minecart	item	151			R0
+minecraft:torch	block	50	torch		R2
+minecraft:torch_on	block	50	torch		R1
+minecraft:trapdoor	block	96	trapdoor	akc.d	R1
+minecraft:trapped_chest	block	146			R0
+minecraft:trip_wire	block	132	tripWire		R1
+minecraft:trip_wire_source	block	131	tripWireSource		R1
+minecraft:tripwire	block	132			R0
+minecraft:tripwire_hook	block	131			R0
+minecraft:vine	block	106	vine		R1
+minecraft:wall_torch	block	50			R0
+minecraft:war_hammer_adamantium	item	739	warHammerAdamantium	akc.adamantium	R2
+minecraft:war_hammer_ancient_metal	item	987	warHammerAncientMetal	akc.ancient_metal	R2
+minecraft:war_hammer_copper	item	734	warHammerCopper	akc.copper	R2
+minecraft:war_hammer_gold	item	736	warHammerGold	akc.gold	R2
+minecraft:war_hammer_iron	item	737	warHammerIron	akc.f	R2
+minecraft:war_hammer_mithril	item	738	warHammerMithril	akc.mithril	R2
+minecraft:war_hammer_rusted_iron	item	740	warHammerRustedIron	akc.rusted_iron	R2
+minecraft:war_hammer_silver	item	735	warHammerSilver	akc.silver	R2
+minecraft:water	block	9	water	akc.h	R2
+minecraft:water_bucket	item	70			R0
+minecraft:water_flow	block	8	water	akc.h	R1
+minecraft:water_still	block	9	water	akc.h	R1
+minecraft:waterlily	block	111	waterlily		R1
+minecraft:web	block	30	web		R1
+minecraft:weighted_plate_heavy	block	148	weightedPlate_heavy		R2
+minecraft:weighted_plate_light	block	147	weightedPlate_light		R2
+minecraft:wheat	block	235	crops		R1
+minecraft:wheat_seeds	item	39			R0
+minecraft:white_carpet	block	171			R0
+minecraft:white_dye	item	95			R0
+minecraft:white_stone	block	121	whiteStone	akc.stone	R2
+minecraft:white_terracotta	block	159			R0
+minecraft:white_wool	block	35			R0
+minecraft:wither_skeleton_skull	item	141			R0
+minecraft:wood	block	5	wood		R2
+minecraft:wood_shovel	item	13	shovelWood	akc.d	R1
+minecraft:wooden_shovel	item	13			R0
+minecraft:wool_carpet	block	171	woolCarpet		R2
+minecraft:workbench	block	58	workbench		R2
+minecraft:worm_cooked	item	1025	wormCooked		R2
+minecraft:worm_raw	item	1024	wormRaw		R2
+minecraft:writable_book	item	130			R0
+minecraft:writing_book	item	130	writingBook		R2
+minecraft:written_book	item	131	writtenBook		R2
+minecraft:yellow_carpet	block	171			R0
+minecraft:yellow_dust	item	92	yellowDust	akc.glowstone	R2
+minecraft:yellow_dye	item	95			R0
+minecraft:yellow_terracotta	block	159			R0
+minecraft:yellow_wool	block	35			R0
+minecraft:zombie_head	block	144			R0
+mite:activator_rail	block	157	activatorRail		R2
+mite:adamantium_anvil	block	233	anvilAdamantium	akc.adamantium	R3
+mite:adamantium_arrow	item	790	arrowAdamantium	akc.adamantium	R3
+mite:adamantium_axe	item	727	axeAdamantium	akc.adamantium	R3
+mite:adamantium_battleaxe	item	753	battleAxeAdamantium	akc.adamantium	R3
+mite:adamantium_block	block	207	blockAdamantium	akc.adamantium	R1
+mite:adamantium_boots	item	847	bootsAdamantium	akc.adamantium	R3
+mite:adamantium_boots_chain	item	852	bootsChainAdamantium	akc.adamantium	R3
+mite:adamantium_carrot_on_astick	item	945	carrotOnAStick	akc.adamantium	R3
+mite:adamantium_chain	item	872	chainAdamantium	akc.adamantium	R3
+mite:adamantium_chest	block	244	chestAdamantium	akc.adamantium	R3
+mite:adamantium_coin	item	1023	coinAdamantium	akc.adamantium	R3
+mite:adamantium_dagger	item	782	daggerAdamantium	akc.adamantium	R3
+mite:adamantium_door	block	212	doorAdamantium	akc.adamantium	R3
+mite:adamantium_fence	block	217			R3
+mite:adamantium_fishing_rod	item	940	fishingRod	akc.adamantium	R3
+mite:adamantium_hatchet	item	924	hatchetAdamantium	akc.adamantium	R3
+mite:adamantium_helmet	item	814	helmetAdamantium	akc.adamantium	R3
+mite:adamantium_helmet_chain	item	819	helmetChainAdamantium	akc.adamantium	R3
+mite:adamantium_hoe	item	732	hoeAdamantium	akc.adamantium	R3
+mite:adamantium_horse_armor	item	877	horsearmoradamantium	akc.adamantium	R3
+mite:adamantium_ingot	item	709	ingotAdamantium	akc.adamantium	R3
+mite:adamantium_knife	item	799	knifeAdamantium	akc.adamantium	R3
+mite:adamantium_mattock	item	746	mattockAdamantium	akc.adamantium	R3
+mite:adamantium_nugget	item	704	adamantiumNugget	akc.adamantium	R2
+mite:adamantium_ore	block	203	oreAdamantium	akc.adamantium	R1
+mite:adamantium_pickaxe	item	714	pickaxeAdamantium	akc.adamantium	R3
+mite:adamantium_scythe	item	760	scytheAdamantium	akc.adamantium	R3
+mite:adamantium_shears	item	766	shearsAdamantium	akc.adamantium	R3
+mite:adamantium_shovel	item	720	shovelAdamantium	akc.adamantium	R3
+mite:adamantium_sword	item	775	swordAdamantium	akc.adamantium	R3
+mite:adamantium_warhammer	item	739	warHammerAdamantium	akc.adamantium	R3
+mite:ancient_metal_anvil	block	254	anvilAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_arrow	item	994	arrowAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_axe	item	985	axeAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_battleaxe	item	989	battleAxeAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_block	block	252	blockAncientMetal	akc.ancient_metal	R1
+mite:ancient_metal_boots	item	1002	bootsAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_boots_chain	item	1003	bootsChainAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_bow	item	995	bowAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_carrot_on_astick	item	1008	carrotOnAStick	akc.ancient_metal	R3
+mite:ancient_metal_chain	item	1005	chainAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_chest	block	255	chestAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_coin	item	1021	coinAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_dagger	item	993	daggerAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_door	block	253			R0
+mite:ancient_metal_fence	block	199			R3
+mite:ancient_metal_fishing_rod	item	1007	fishingRod	akc.ancient_metal	R3
+mite:ancient_metal_hatchet	item	1006	hatchetAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_helmet	item	996	helmetAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_helmet_chain	item	997	helmetChainAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_hoe	item	986	hoeAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_horse_armor	item	878	horsearmorancientmetal	akc.ancient_metal	R3
+mite:ancient_metal_ingot	item	710	ingotAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_knife	item	801	knifeAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_mattock	item	988	mattockAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_nugget	item	705	ancientMetalNugget	akc.ancient_metal	R2
+mite:ancient_metal_pickaxe	item	983	pickaxeAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_scythe	item	990	scytheAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_shears	item	991	shearsAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_shovel	item	984	shovelAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_sword	item	992	swordAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_warhammer	item	987	warHammerAncientMetal	akc.ancient_metal	R3
+mite:anvil	block	145			R0
+mite:anvil_adamantium	block	233	anvilAdamantium	akc.adamantium	R2
+mite:anvil_ancient_metal	block	254	anvilAncientMetal	akc.ancient_metal	R2
+mite:anvil_copper	block	229	anvilCopper	akc.copper	R2
+mite:anvil_gold	block	231	anvilGold	akc.gold	R2
+mite:anvil_iron	block	145	anvilIron	akc.f	R2
+mite:anvil_mithril	block	232	anvilMithril	akc.mithril	R2
+mite:anvil_silver	block	230	anvilSilver	akc.silver	R2
+mite:apple	item	4	apple	akc.fruit	R1
+mite:apple_gold	item	66	appleGold		R2
+mite:apple_golden	item	66	appleGold		R1
+mite:arrow_adamantium	item	790	arrowAdamantium	akc.adamantium	R2
+mite:arrow_ancient_metal	item	994	arrowAncientMetal	akc.ancient_metal	R2
+mite:arrow_copper	item	785	arrowCopper	akc.copper	R2
+mite:arrow_flint	item	784	arrowFlint	akc.flint	R2
+mite:arrow_gold	item	787	arrowGold	akc.gold	R2
+mite:arrow_iron	item	788	arrowIron	akc.f	R2
+mite:arrow_mithril	item	789	arrowMithril	akc.mithril	R2
+mite:arrow_obsidian	item	793	arrowObsidian	akc.obsidian	R2
+mite:arrow_rusted_iron	item	791	arrowRustedIron	akc.rusted_iron	R2
+mite:arrow_silver	item	786	arrowSilver	akc.silver	R2
+mite:axe_adamantium	item	727	axeAdamantium	akc.adamantium	R2
+mite:axe_ancient_metal	item	985	axeAncientMetal	akc.ancient_metal	R2
+mite:axe_copper	item	724	axeCopper	akc.copper	R2
+mite:axe_flint	item	723	axeFlint	akc.flint	R2
+mite:axe_gold	item	30	axeGold	akc.gold	R2
+mite:axe_iron	item	2	axeIron	akc.f	R2
+mite:axe_mithril	item	726	axeMithril	akc.mithril	R2
+mite:axe_obsidian	item	949	axeObsidian	akc.obsidian	R2
+mite:axe_rusted_iron	item	728	axeRustedIron	akc.rusted_iron	R2
+mite:axe_silver	item	725	axeSilver	akc.silver	R2
+mite:banana	item	963	banana	akc.fruit	R2
+mite:battle_axe_adamantium	item	753	battleAxeAdamantium	akc.adamantium	R2
+mite:battle_axe_ancient_metal	item	989	battleAxeAncientMetal	akc.ancient_metal	R2
+mite:battle_axe_copper	item	748	battleAxeCopper	akc.copper	R2
+mite:battle_axe_gold	item	750	battleAxeGold	akc.gold	R2
+mite:battle_axe_iron	item	751	battleAxeIron	akc.f	R2
+mite:battle_axe_mithril	item	752	battleAxeMithril	akc.mithril	R2
+mite:battle_axe_rusted_iron	item	754	battleAxeRustedIron	akc.rusted_iron	R2
+mite:battle_axe_silver	item	749	battleAxeSilver	akc.silver	R2
+mite:beacon	block	138	beacon		R1
+mite:bed	block	26	bed		R1
+mite:bedrock	block	7			R0
+mite:beef_cooked	item	108	beefCooked		R2
+mite:beef_raw	item	107	beefRaw		R2
+mite:blaze_powder	item	121	blazePowder	akc.blaze	R2
+mite:blaze_rod	item	113	blazeRod	akc.blaze	R2
+mite:block_adamantium	block	207	blockAdamantium	akc.adamantium	R2
+mite:block_ancient_metal	block	252	blockAncientMetal	akc.ancient_metal	R2
+mite:block_coal	block	173	blockCoal	akc.coal	R2
+mite:block_copper	block	204	blockCopper	akc.copper	R2
+mite:block_diamond	block	57	blockDiamond	akc.diamond	R2
+mite:block_emerald	block	133	blockEmerald	akc.emerald	R2
+mite:block_gold	block	41	blockGold	akc.gold	R2
+mite:block_iron	block	42	blockIron	akc.f	R2
+mite:block_lapis	block	22	blockLapis	akc.stone	R2
+mite:block_mithril	block	206	blockMithril	akc.mithril	R2
+mite:block_redstone	block	152	blockRedstone		R2
+mite:block_silver	block	205	blockSilver	akc.silver	R2
+mite:blueberries	item	969	blueberries	akc.fruit	R2
+mite:blueberry_bush	block	249			R0
+mite:boat	item	77	boat		R2
+mite:bone	item	96	bone	akc.bone	R2
+mite:book	item	84	book		R2
+mite:bookshelf	block	47	bookshelf		R1
+mite:boots_adamantium	item	847	bootsAdamantium	akc.adamantium	R2
+mite:boots_ancient_metal	item	1002	bootsAncientMetal	akc.ancient_metal	R2
+mite:boots_chain_adamantium	item	852	bootsChainAdamantium	akc.adamantium	R2
+mite:boots_chain_ancient_metal	item	1003	bootsChainAncientMetal	akc.ancient_metal	R2
+mite:boots_chain_copper	item	848	bootsChainCopper	akc.copper	R2
+mite:boots_chain_gold	item	850	bootsChainGold	akc.gold	R2
+mite:boots_chain_iron	item	49	bootsChainIron	akc.f	R2
+mite:boots_chain_mithril	item	851	bootsChainMithril	akc.mithril	R2
+mite:boots_chain_rusted_iron	item	854	bootsChainRustedIron	akc.rusted_iron	R2
+mite:boots_chain_silver	item	849	bootsChainSilver	akc.silver	R2
+mite:boots_cloth	item	45	bootsCloth	akc.leather	R2
+mite:boots_copper	item	844	bootsCopper	akc.copper	R2
+mite:boots_gold	item	61	bootsGold	akc.gold	R2
+mite:boots_iron	item	53	bootsIron	akc.f	R2
+mite:boots_mithril	item	846	bootsMithril	akc.mithril	R2
+mite:boots_rusted_iron	item	853	bootsRustedIron	akc.rusted_iron	R2
+mite:boots_silver	item	845	bootsSilver	akc.silver	R2
+mite:bottle_of_disenchanting	item	958	bottleOfDisenchanting		R2
+mite:bow	item	5	bow	akc.d	R2
+mite:bow_ancient_metal	item	995	bowAncientMetal	akc.ancient_metal	R2
+mite:bow_mithril	item	792	bowMithril	akc.mithril	R2
+mite:bowl	item	25	bowl		R1
+mite:bowl_beef_stew	item	932		akc.beef_stew	R4
+mite:bowl_cereal	item	971		akc.cereal	R4
+mite:bowl_chicken_soup	item	933		akc.chicken_soup	R4
+mite:bowl_cream_of_mushroom_soup	item	959		akc.cream_of_mushroom_soup	R4
+mite:bowl_cream_of_vegetable_soup	item	960		akc.cream_of_vegetable_soup	R4
+mite:bowl_ice_cream	item	950		akc.ice_cream	R4
+mite:bowl_mashed_potato	item	967		akc.mashed_potato	R4
+mite:bowl_milk	item	910		akc.milk	R4
+mite:bowl_mushroom_stew	item	26		akc.mushroom_stew	R4
+mite:bowl_porridge	item	970		akc.porridge	R4
+mite:bowl_pumpkin_soup	item	961		akc.pumpkin_soup	R4
+mite:bowl_salad	item	953	salad	akc.salad	R4
+mite:bowl_sorbet	item	968		akc.sorbet	R4
+mite:bowl_vegetable_soup	item	934		akc.vegetable_soup	R4
+mite:bowl_water	item	911	bowlWater	akc.h	R2
+mite:bread	item	41	bread	akc.bread	R1
+mite:brewing_stand	block	117	brewingStand		R1
+mite:brick	block	45	brick	akc.stone	R1
+mite:bucket	item	69	bucket	akc.f	R2
+mite:bucket_adamantium	item	890	bucketAdamantium	akc.adamantium	R2
+mite:bucket_adamantium_empty	item	890	bucketAdamantium	akc.adamantium	R4
+mite:bucket_adamantium_lava	item	902	bucketAdamantiumLava	akc.adamantium	R2
+mite:bucket_adamantium_milk	item	908	bucketAdamantiumMilk	akc.adamantium	R2
+mite:bucket_adamantium_stone	item	980	bucketAdamantiumStone	akc.adamantium	R2
+mite:bucket_adamantium_water	item	896	bucketAdamantiumWater	akc.adamantium	R2
+mite:bucket_ancient_metal	item	891	bucketAncientMetal	akc.ancient_metal	R2
+mite:bucket_ancient_metal_empty	item	891	bucketAncientMetal	akc.ancient_metal	R4
+mite:bucket_ancient_metal_lava	item	903	bucketAncientMetalLava	akc.ancient_metal	R2
+mite:bucket_ancient_metal_milk	item	909	bucketAncientMetalMilk	akc.ancient_metal	R2
+mite:bucket_ancient_metal_stone	item	981	bucketAncientMetalStone	akc.ancient_metal	R2
+mite:bucket_ancient_metal_water	item	897	bucketAncientMetalWater	akc.ancient_metal	R2
+mite:bucket_copper	item	886	bucketCopper	akc.copper	R2
+mite:bucket_copper_empty	item	886	bucketCopper	akc.copper	R4
+mite:bucket_copper_lava	item	898	bucketCopperLava	akc.copper	R2
+mite:bucket_copper_milk	item	904	bucketCopperMilk	akc.copper	R2
+mite:bucket_copper_stone	item	975	bucketCopperStone	akc.copper	R2
+mite:bucket_copper_water	item	892	bucketCopperWater	akc.copper	R2
+mite:bucket_gold	item	888	bucketGold	akc.gold	R2
+mite:bucket_gold_empty	item	888	bucketGold	akc.gold	R4
+mite:bucket_gold_lava	item	900	bucketGoldLava	akc.gold	R2
+mite:bucket_gold_milk	item	906	bucketGoldMilk	akc.gold	R2
+mite:bucket_gold_stone	item	977	bucketGoldStone	akc.gold	R2
+mite:bucket_gold_water	item	894	bucketGoldWater	akc.gold	R2
+mite:bucket_iron_empty	item	69	bucket	akc.f	R4
+mite:bucket_iron_lava	item	71	bucketLava	akc.f	R4
+mite:bucket_iron_milk	item	79	milk	akc.f	R4
+mite:bucket_iron_stone	item	978	bucketIronStone	akc.f	R2
+mite:bucket_iron_water	item	70	bucketWater	akc.f	R4
+mite:bucket_lava	item	71	bucketLava	akc.f	R2
+mite:bucket_mithril	item	889	bucketMithril	akc.mithril	R2
+mite:bucket_mithril_empty	item	889	bucketMithril	akc.mithril	R4
+mite:bucket_mithril_lava	item	901	bucketMithrilLava	akc.mithril	R2
+mite:bucket_mithril_milk	item	907	bucketMithrilMilk	akc.mithril	R2
+mite:bucket_mithril_stone	item	979	bucketMithrilStone	akc.mithril	R2
+mite:bucket_mithril_water	item	895	bucketMithrilWater	akc.mithril	R2
+mite:bucket_silver	item	887	bucketSilver	akc.silver	R2
+mite:bucket_silver_empty	item	887	bucketSilver	akc.silver	R4
+mite:bucket_silver_lava	item	899	bucketSilverLava	akc.silver	R2
+mite:bucket_silver_milk	item	905	bucketSilverMilk	akc.silver	R2
+mite:bucket_silver_stone	item	976	bucketSilverStone	akc.silver	R2
+mite:bucket_silver_water	item	893	bucketSilverWater	akc.silver	R2
+mite:bucket_water	item	70	bucketWater	akc.f	R2
+mite:bush	block	249	bush		R2
+mite:bushes	block	249	bush		R1
+mite:button	block	143	button		R2
+mite:cactus	block	81	cactus		R1
+mite:cake	block	92	cake		R1
+mite:carrot	item	135	carrots		R1
+mite:carrot_dead	block	236	carrots		R4
+mite:carrot_on_astick	item	1008	carrotOnAStick	akc.ancient_metal	R2
+mite:carrot_on_astick_adamantium	item	945	carrotOnAStick	akc.adamantium	R4
+mite:carrot_on_astick_ancient_metal	item	1008	carrotOnAStick	akc.ancient_metal	R4
+mite:carrot_on_astick_copper	item	941	carrotOnAStick	akc.copper	R4
+mite:carrot_on_astick_flint	item	952	carrotOnAStick	akc.flint	R4
+mite:carrot_on_astick_gold	item	943	carrotOnAStick	akc.gold	R4
+mite:carrot_on_astick_iron	item	142	carrotOnAStick	akc.f	R4
+mite:carrot_on_astick_mithril	item	944	carrotOnAStick	akc.mithril	R4
+mite:carrot_on_astick_obsidian	item	957	carrotOnAStick	akc.obsidian	R4
+mite:carrot_on_astick_silver	item	942	carrotOnAStick	akc.silver	R4
+mite:carrots	block	141	carrots		R1
+mite:cauldron	block	118	cauldron		R1
+mite:chain_adamantium	item	872	chainAdamantium	akc.adamantium	R2
+mite:chain_adamantium_boots	item	852	bootsChainAdamantium	akc.adamantium	R3
+mite:chain_adamantium_helmet	item	819	helmetChainAdamantium	akc.adamantium	R3
+mite:chain_ancient_metal	item	1005	chainAncientMetal	akc.ancient_metal	R2
+mite:chain_ancient_metal_boots	item	1003	bootsChainAncientMetal	akc.ancient_metal	R3
+mite:chain_ancient_metal_helmet	item	997	helmetChainAncientMetal	akc.ancient_metal	R3
+mite:chain_copper	item	867	chainCopper	akc.copper	R2
+mite:chain_copper_boots	item	848	bootsChainCopper	akc.copper	R3
+mite:chain_copper_helmet	item	815	helmetChainCopper	akc.copper	R3
+mite:chain_gold	item	869	chainGold	akc.gold	R2
+mite:chain_gold_boots	item	850	bootsChainGold	akc.gold	R3
+mite:chain_gold_helmet	item	817	helmetChainGold	akc.gold	R3
+mite:chain_iron	item	870	chainIron	akc.f	R2
+mite:chain_iron_boots	item	49	bootsChainIron	akc.f	R3
+mite:chain_iron_helmet	item	46	helmetChainIron	akc.f	R3
+mite:chain_mithril	item	871	chainMithril	akc.mithril	R2
+mite:chain_mithril_boots	item	851	bootsChainMithril	akc.mithril	R3
+mite:chain_mithril_helmet	item	818	helmetChainMithril	akc.mithril	R3
+mite:chain_rusted_iron	item	873	chainRustedIron	akc.rusted_iron	R2
+mite:chain_rusted_iron_boots	item	854	bootsChainRustedIron	akc.rusted_iron	R3
+mite:chain_rusted_iron_helmet	item	821	helmetChainRustedIron	akc.rusted_iron	R3
+mite:chain_silver	item	868	chainSilver	akc.silver	R2
+mite:chain_silver_boots	item	849	bootsChainSilver	akc.silver	R3
+mite:chain_silver_helmet	item	816	helmetChainSilver	akc.silver	R3
+mite:chainmail_boots	item	49	bootsChainIron	akc.f	R1
+mite:chainmail_chestplate	item	47	chestplateChainIron	akc.f	R1
+mite:chainmail_helmet	item	46	helmetChainIron	akc.f	R1
+mite:chainmail_leggings	item	48	leggingsChainIron	akc.f	R1
+mite:cheese	item	927	cheese	akc.cheese	R2
+mite:chest	block	54	chest		R2
+mite:chest_adamantium	block	244	chestAdamantium	akc.adamantium	R2
+mite:chest_ancient_metal	block	255	chestAncientMetal	akc.ancient_metal	R2
+mite:chest_copper	block	239	chestCopper	akc.copper	R2
+mite:chest_gold	block	241	chestGold	akc.gold	R2
+mite:chest_iron	block	242	chestIron	akc.f	R2
+mite:chest_mithril	block	243	chestMithril	akc.mithril	R2
+mite:chest_silver	block	240	chestSilver	akc.silver	R2
+mite:chest_trap	block	146	chestTrap		R2
+mite:chestplate_adamantium	item	825	chestplateAdamantium	akc.adamantium	R2
+mite:chestplate_ancient_metal	item	998	chestplateAncientMetal	akc.ancient_metal	R2
+mite:chestplate_chain_adamantium	item	830	chestplateChainAdamantium	akc.adamantium	R2
+mite:chestplate_chain_ancient_metal	item	999	chestplateChainAncientMetal	akc.ancient_metal	R2
+mite:chestplate_chain_copper	item	826	chestplateChainCopper	akc.copper	R2
+mite:chestplate_chain_gold	item	828	chestplateChainGold	akc.gold	R2
+mite:chestplate_chain_iron	item	47	chestplateChainIron	akc.f	R2
+mite:chestplate_chain_mithril	item	829	chestplateChainMithril	akc.mithril	R2
+mite:chestplate_chain_rusted_iron	item	832	chestplateChainRustedIron	akc.rusted_iron	R2
+mite:chestplate_chain_silver	item	827	chestplateChainSilver	akc.silver	R2
+mite:chestplate_cloth	item	43	chestplateCloth	akc.leather	R2
+mite:chestplate_copper	item	822	chestplateCopper	akc.copper	R2
+mite:chestplate_gold	item	59	chestplateGold	akc.gold	R2
+mite:chestplate_iron	item	51	chestplateIron	akc.f	R2
+mite:chestplate_mithril	item	824	chestplateMithril	akc.mithril	R2
+mite:chestplate_rusted_iron	item	831	chestplateRustedIron	akc.rusted_iron	R2
+mite:chestplate_silver	item	823	chestplateSilver	akc.silver	R2
+mite:chicken_cooked	item	110	chickenCooked		R1
+mite:chip_flint	item	865	chipFlint	akc.flint	R2
+mite:chipped_anvil	block	145			R0
+mite:chocolate	item	930	chocolate	akc.desert	R2
+mite:clay	block	82	clay		R1
+mite:clock	item	91	clock	akc.gold	R2
+mite:club_wood	item	769	clubWood	akc.d	R2
+mite:coal	item	7	coal		R2
+mite:coal_block	block	173	blockCoal	akc.coal	R1
+mite:coal_ore	block	16	oreCoal	akc.coal	R1
+mite:cobble_wall	block	139	cobbleWall		R2
+mite:cobblestone	block	4	stonebrick	akc.stone	R1
+mite:cobblestone_mossy	block	48	stoneMoss	akc.stone	R1
+mite:cocoa	block	127	cocoa		R1
+mite:coin_adamantium	item	1023	coinAdamantium	akc.adamantium	R2
+mite:coin_ancient_metal	item	1021	coinAncientMetal	akc.ancient_metal	R2
+mite:coin_copper	item	964	coinCopper	akc.copper	R2
+mite:coin_gold	item	966	coinGold	akc.gold	R2
+mite:coin_mithril	item	1022	coinMithril	akc.mithril	R2
+mite:coin_silver	item	965	coinSilver	akc.silver	R2
+mite:command_block	block	137	commandBlock		R1
+mite:comparator	item	148	comparator		R2
+mite:comparator_off	block	149	comparator		R1
+mite:comparator_on	block	150	comparator		R1
+mite:compass	item	89	compass	akc.f	R2
+mite:cookie	item	101	cookie	akc.desert	R1
+mite:copper_anvil	block	229	anvilCopper	akc.copper	R3
+mite:copper_arrow	item	785	arrowCopper	akc.copper	R3
+mite:copper_axe	item	724	axeCopper	akc.copper	R3
+mite:copper_battleaxe	item	748	battleAxeCopper	akc.copper	R3
+mite:copper_block	block	204	blockCopper	akc.copper	R1
+mite:copper_boots	item	844	bootsCopper	akc.copper	R3
+mite:copper_boots_chain	item	848	bootsChainCopper	akc.copper	R3
+mite:copper_carrot_on_astick	item	941	carrotOnAStick	akc.copper	R3
+mite:copper_chain	item	867	chainCopper	akc.copper	R3
+mite:copper_chest	block	239	chestCopper	akc.copper	R3
+mite:copper_chestplate	item	822	chestplateCopper	akc.copper	R3
+mite:copper_chestplate_chain	item	826	chestplateChainCopper	akc.copper	R3
+mite:copper_coin	item	964	coinCopper	akc.copper	R3
+mite:copper_dagger	item	777	daggerCopper	akc.copper	R3
+mite:copper_door	block	208	doorCopper	akc.copper	R3
+mite:copper_fence	block	213	fenceCopper		R3
+mite:copper_fishing_rod	item	936	fishingRod	akc.copper	R3
+mite:copper_hatchet	item	919	hatchetCopper	akc.copper	R3
+mite:copper_helmet	item	811	helmetCopper	akc.copper	R3
+mite:copper_helmet_chain	item	815	helmetChainCopper	akc.copper	R3
+mite:copper_hoe	item	729	hoeCopper	akc.copper	R3
+mite:copper_horse_armor	item	874	horsearmorcopper	akc.copper	R3
+mite:copper_ingot	item	706	ingotCopper	akc.copper	R3
+mite:copper_knife	item	794	knifeCopper	akc.copper	R3
+mite:copper_leggings	item	833	leggingsCopper	akc.copper	R3
+mite:copper_leggings_chain	item	837	leggingsChainCopper	akc.copper	R3
+mite:copper_mattock	item	741	mattockCopper	akc.copper	R3
+mite:copper_nugget	item	700	copperNugget	akc.copper	R2
+mite:copper_ore	block	200	oreCopper	akc.copper	R1
+mite:copper_pickaxe	item	711	pickaxeCopper	akc.copper	R3
+mite:copper_scythe	item	755	scytheCopper	akc.copper	R3
+mite:copper_shears	item	762	shearsCopper	akc.copper	R3
+mite:copper_shovel	item	717	shovelCopper	akc.copper	R3
+mite:copper_sword	item	772	swordCopper	akc.copper	R3
+mite:copper_warhammer	item	734	warHammerCopper	akc.copper	R3
+mite:core	block	95			R0
+mite:creeper_frags	item	954	frags_creeper	akc.frags	R3
+mite:crops	block	235	crops		R2
+mite:crops_dead	block	235	crops		R4
+mite:cudgel_wood	item	768	cudgelWood	akc.d	R2
+mite:dagger_adamantium	item	782	daggerAdamantium	akc.adamantium	R2
+mite:dagger_ancient_metal	item	993	daggerAncientMetal	akc.ancient_metal	R2
+mite:dagger_copper	item	777	daggerCopper	akc.copper	R2
+mite:dagger_gold	item	779	daggerGold	akc.gold	R2
+mite:dagger_iron	item	780	daggerIron	akc.f	R2
+mite:dagger_mithril	item	781	daggerMithril	akc.mithril	R2
+mite:dagger_rusted_iron	item	783	daggerRustedIron	akc.rusted_iron	R2
+mite:dagger_silver	item	778	daggerSilver	akc.silver	R2
+mite:damaged_anvil	block	145			R0
+mite:dandelion	block	37	dandelion		R2
+mite:daylight_detector	block	151	daylightDetector		R1
+mite:deadbush	block	32	deadbush		R1
+mite:detector_rail	block	28	detectorRail		R2
+mite:diamond	item	8	diamond	akc.diamond	R2
+mite:diamond_block	block	57	blockDiamond	akc.diamond	R1
+mite:diamond_ore	block	56	oreDiamond	akc.diamond	R1
+mite:diamond_shard	item	862	shardDiamond	akc.diamond	R3
+mite:diode	item	100	diode		R2
+mite:dirt	block	3	dirt		R1
+mite:dispenser	block	23	dispenser		R1
+mite:door_adamantium	block	212	doorAdamantium	akc.adamantium	R1
+mite:door_ancient_metal	block	253	doorAncientMetal	akc.ancient_metal	R1
+mite:door_copper	block	208	doorCopper	akc.copper	R1
+mite:door_gold	block	210	doorGold	akc.gold	R1
+mite:door_iron	block	71	doorIron	akc.f	R1
+mite:door_mithril	block	211	doorMithril	akc.mithril	R1
+mite:door_silver	block	209	doorSilver	akc.silver	R1
+mite:door_wood	block	64	doorWood	akc.d	R1
+mite:dough	item	929	dough	akc.dough	R2
+mite:dragon_egg	block	122	dragonEgg		R1
+mite:dropper	block	158	dropper		R1
+mite:dye_powder	item	95	dyePowder		R2
+mite:egg	item	88	egg		R1
+mite:emerald	item	132	emerald	akc.emerald	R2
+mite:emerald_block	block	133	blockEmerald	akc.emerald	R1
+mite:emerald_enchanting_table	block	245	enchantmentTable	akc.emerald	R1
+mite:emerald_ore	block	129	oreEmerald	akc.emerald	R1
+mite:emerald_shard	item	861	shardEmerald	akc.emerald	R3
+mite:empty_map	item	139	emptyMap		R2
+mite:enchanted_book	item	147	enchantedBook		R2
+mite:enchanting_table	block	116	enchantmentTable	akc.diamond	R1
+mite:enchantment_table	block	116	enchantmentTable	akc.diamond	R2
+mite:enchantment_table_emerald	block	245	enchantmentTable	akc.emerald	R4
+mite:end_portal_frame	block	120	endPortalFrame		R2
+mite:end_stone	block	121	whiteStone	akc.stone	R1
+mite:ender_chest	block	130	enderChest		R2
+mite:ender_pearl	item	112	enderPearl		R2
+mite:endframe	block	120	endPortalFrame		R1
+mite:exp_bottle	item	128	expBottle		R2
+mite:eye_of_ender	item	125	eyeOfEnder		R2
+mite:farmland	block	60	farmland		R1
+mite:feather	item	32	feather	akc.feather	R2
+mite:fence	block	85	fence		R2
+mite:fence_adamantium	block	217			R4
+mite:fence_ancient_metal	block	199			R4
+mite:fence_copper	block	213	fenceCopper		R2
+mite:fence_gate	block	107	fenceGate		R2
+mite:fence_gold	block	215	fenceGold		R2
+mite:fence_iron	block	101	fenceIron		R2
+mite:fence_mithril	block	216			R4
+mite:fence_silver	block	214	fenceSilver		R2
+mite:fermented_spider_eye	item	120	fermentedSpiderEye	akc.meat	R2
+mite:fire	block	51	fire		R1
+mite:fireball	item	129	fireball		R2
+mite:fireworks	item	145	fireworks		R2
+mite:fireworks_charge	item	146	fireworksCharge		R2
+mite:fish_cooked	item	94	fishCooked		R1
+mite:fish_large_cooked	item	974	fishCooked		R4
+mite:fish_large_raw	item	973	fishRaw		R4
+mite:fish_raw	item	93	fishRaw		R1
+mite:fishing_rod	item	1007	fishingRod	akc.ancient_metal	R2
+mite:fishing_rod_adamantium	item	940	fishingRod	akc.adamantium	R4
+mite:fishing_rod_ancient_metal	item	1007	fishingRod	akc.ancient_metal	R4
+mite:fishing_rod_copper	item	936	fishingRod	akc.copper	R4
+mite:fishing_rod_flint	item	951	fishingRod	akc.flint	R4
+mite:fishing_rod_gold	item	938	fishingRod	akc.gold	R4
+mite:fishing_rod_iron	item	90	fishingRod	akc.f	R4
+mite:fishing_rod_mithril	item	939	fishingRod	akc.mithril	R4
+mite:fishing_rod_obsidian	item	956	fishingRod	akc.obsidian	R4
+mite:fishing_rod_silver	item	937	fishingRod	akc.silver	R4
+mite:flint	item	62	flint	akc.flint	R2
+mite:flint_and_steel	item	3	flintAndSteel		R2
+mite:flint_arrow	item	784	arrowFlint	akc.flint	R3
+mite:flint_axe	item	723	axeFlint	akc.flint	R3
+mite:flint_carrot_on_astick	item	952	carrotOnAStick	akc.flint	R3
+mite:flint_fishing_rod	item	951	fishingRod	akc.flint	R3
+mite:flint_hatchet	item	722	hatchetFlint	akc.flint	R3
+mite:flint_knife	item	767	knifeFlint	akc.flint	R3
+mite:flint_shovel	item	716	shovelFlint	akc.flint	R3
+mite:flour	item	928	flour	akc.flour	R2
+mite:flower	block	38	flower		R2
+mite:flower_allium	block	38			R0
+mite:flower_dahlia	block	38			R0
+mite:flower_daisy	block	38			R0
+mite:flower_dandelion	block	37			R0
+mite:flower_orchid	block	38			R0
+mite:flower_pot	block	140	flowerPot		R1
+mite:flower_pot_multi	block	248	flowerPot		R4
+mite:flower_rose	block	38			R0
+mite:flower_tulip	block	38			R0
+mite:flowers/	block	38	flower		R1
+mite:flowers/dandelion	block	37	dandelion		R1
+mite:frags_creeper	item	954	frags_creeper	akc.frags	R2
+mite:frags_infernal_creeper	item	955	frags_infernal_creeper	akc.frags	R2
+mite:frags_netherspawn	item	1020	frags_netherspawn	akc.frags	R2
+mite:frame	item	133	frame		R2
+mite:furnace	block	61	furnace		R2
+mite:furnace_clay	block	218	furnaceClay		R2
+mite:furnace_clay_burning	block	219	furnaceClay		R4
+mite:furnace_clay_idle	block	218	furnaceClay		R4
+mite:furnace_hardened_clay	block	250	furnaceHardenedClay		R2
+mite:furnace_hardened_clay_burning	block	251	furnaceHardenedClay		R4
+mite:furnace_hardened_clay_idle	block	250	furnaceHardenedClay		R4
+mite:furnace_netherrack	block	224	furnaceNetherrack		R2
+mite:furnace_netherrack_burning	block	225	furnaceNetherrack		R4
+mite:furnace_netherrack_idle	block	224	furnaceNetherrack		R4
+mite:furnace_obsidian	block	222	furnaceObsidian		R2
+mite:furnace_obsidian_burning	block	223	furnaceObsidian		R4
+mite:furnace_obsidian_idle	block	222	furnaceObsidian		R4
+mite:furnace_sandstone	block	220	furnaceSandstone		R2
+mite:furnace_sandstone_burning	block	221	furnaceSandstone		R4
+mite:furnace_sandstone_idle	block	220	furnaceSandstone		R4
+mite:gelatinous_sphere_black	item	341			R0
+mite:gelatinous_sphere_crimson	item	341			R0
+mite:gelatinous_sphere_gray	item	341			R0
+mite:gelatinous_sphere_green	item	85			R0
+mite:gelatinous_sphere_ochre	item	341			R0
+mite:ghast_tear	item	114	ghastTear	akc.h	R2
+mite:glass	block	20	glass	akc.s	R1
+mite:glass_bottle	item	118	glassBottle		R2
+mite:glass_shard	item	864	shardGlass	akc.s	R3
+mite:glowstone	block	89	lightgem	akc.s	R1
+mite:gold_anvil	block	231	anvilGold	akc.gold	R3
+mite:gold_arrow	item	787	arrowGold	akc.gold	R3
+mite:gold_battleaxe	item	750	battleAxeGold	akc.gold	R3
+mite:gold_block	block	41	blockGold	akc.gold	R1
+mite:gold_boots_chain	item	850	bootsChainGold	akc.gold	R3
+mite:gold_carrot_on_astick	item	943	carrotOnAStick	akc.gold	R3
+mite:gold_chain	item	869	chainGold	akc.gold	R3
+mite:gold_chest	block	241	chestGold	akc.gold	R3
+mite:gold_coin	item	966	coinGold	akc.gold	R3
+mite:gold_dagger	item	779	daggerGold	akc.gold	R3
+mite:gold_door	block	210	doorGold	akc.gold	R3
+mite:gold_fence	block	215	fenceGold		R3
+mite:gold_fishing_rod	item	938	fishingRod	akc.gold	R3
+mite:gold_hatchet	item	921	hatchetGold	akc.gold	R3
+mite:gold_helmet_chain	item	817	helmetChainGold	akc.gold	R3
+mite:gold_horse_armor	item	162	horsearmorgold	akc.gold	R1
+mite:gold_knife	item	796	knifeGold	akc.gold	R3
+mite:gold_mattock	item	743	mattockGold	akc.gold	R3
+mite:gold_nugget	item	115	goldNugget	akc.gold	R2
+mite:gold_ore	block	14	oreGold	akc.gold	R1
+mite:gold_scythe	item	757	scytheGold	akc.gold	R3
+mite:gold_shears	item	764	shearsGold	akc.gold	R3
+mite:gold_warhammer	item	736	warHammerGold	akc.gold	R3
+mite:golden_rail	block	27	goldenRail		R2
+mite:grass	block	2	grass		R1
+mite:gravel	block	13	gravel		R1
+mite:hatchet_adamantium	item	924	hatchetAdamantium	akc.adamantium	R2
+mite:hatchet_ancient_metal	item	1006	hatchetAncientMetal	akc.ancient_metal	R2
+mite:hatchet_copper	item	919	hatchetCopper	akc.copper	R2
+mite:hatchet_flint	item	722	hatchetFlint	akc.flint	R2
+mite:hatchet_gold	item	921	hatchetGold	akc.gold	R2
+mite:hatchet_iron	item	922	hatchetIron	akc.f	R2
+mite:hatchet_mithril	item	923	hatchetMithril	akc.mithril	R2
+mite:hatchet_obsidian	item	948	hatchetObsidian	akc.obsidian	R2
+mite:hatchet_rusted_iron	item	925	hatchetRustedIron	akc.rusted_iron	R2
+mite:hatchet_silver	item	920	hatchetSilver	akc.silver	R2
+mite:hay_block	block	170	hayBlock		R1
+mite:hellrock	block	87	hellrock		R2
+mite:hellsand	block	88	hellsand		R2
+mite:helmet_adamantium	item	814	helmetAdamantium	akc.adamantium	R2
+mite:helmet_ancient_metal	item	996	helmetAncientMetal	akc.ancient_metal	R2
+mite:helmet_chain_adamantium	item	819	helmetChainAdamantium	akc.adamantium	R2
+mite:helmet_chain_ancient_metal	item	997	helmetChainAncientMetal	akc.ancient_metal	R2
+mite:helmet_chain_copper	item	815	helmetChainCopper	akc.copper	R2
+mite:helmet_chain_gold	item	817	helmetChainGold	akc.gold	R2
+mite:helmet_chain_iron	item	46	helmetChainIron	akc.f	R2
+mite:helmet_chain_mithril	item	818	helmetChainMithril	akc.mithril	R2
+mite:helmet_chain_rusted_iron	item	821	helmetChainRustedIron	akc.rusted_iron	R2
+mite:helmet_chain_silver	item	816	helmetChainSilver	akc.silver	R2
+mite:helmet_cloth	item	42	helmetCloth	akc.leather	R2
+mite:helmet_copper	item	811	helmetCopper	akc.copper	R2
+mite:helmet_gold	item	58	helmetGold	akc.gold	R2
+mite:helmet_iron	item	50	helmetIron	akc.f	R2
+mite:helmet_mithril	item	813	helmetMithril	akc.mithril	R2
+mite:helmet_rusted_iron	item	820	helmetRustedIron	akc.rusted_iron	R2
+mite:helmet_silver	item	812	helmetSilver	akc.silver	R2
+mite:hoe_adamantium	item	732	hoeAdamantium	akc.adamantium	R2
+mite:hoe_ancient_metal	item	986	hoeAncientMetal	akc.ancient_metal	R2
+mite:hoe_copper	item	729	hoeCopper	akc.copper	R2
+mite:hoe_gold	item	38	hoeGold	akc.gold	R2
+mite:hoe_iron	item	36	hoeIron	akc.f	R2
+mite:hoe_mithril	item	731	hoeMithril	akc.mithril	R2
+mite:hoe_rusted_iron	item	733	hoeRustedIron	akc.rusted_iron	R2
+mite:hoe_silver	item	730	hoeSilver	akc.silver	R2
+mite:hopper	block	154	hopper		R1
+mite:horse_armor_adamantium	item	877	horsearmoradamantium	akc.adamantium	R4
+mite:horse_armor_ancient_metal	item	878	horsearmorancientmetal	akc.ancient_metal	R4
+mite:horse_armor_copper	item	874	horsearmorcopper	akc.copper	R4
+mite:horse_armor_mithril	item	876	horsearmormithril	akc.mithril	R4
+mite:horse_armor_silver	item	875	horsearmorsilver	akc.silver	R4
+mite:horsearmoradamantium	item	877	horsearmoradamantium	akc.adamantium	R2
+mite:horsearmorancientmetal	item	878	horsearmorancientmetal	akc.ancient_metal	R2
+mite:horsearmorcopper	item	874	horsearmorcopper	akc.copper	R2
+mite:horsearmorgold	item	162	horsearmorgold	akc.gold	R2
+mite:horsearmormetal	item	161	horsearmormetal	akc.f	R2
+mite:horsearmormithril	item	876	horsearmormithril	akc.mithril	R2
+mite:horsearmorsilver	item	875	horsearmorsilver	akc.silver	R2
+mite:ice	block	79	ice		R1
+mite:infernal_creeper_frags	item	955	frags_infernal_creeper	akc.frags	R3
+mite:ingot_adamantium	item	709	ingotAdamantium	akc.adamantium	R2
+mite:ingot_ancient_metal	item	710	ingotAncientMetal	akc.ancient_metal	R2
+mite:ingot_copper	item	706	ingotCopper	akc.copper	R2
+mite:ingot_gold	item	10	ingotGold	akc.gold	R2
+mite:ingot_iron	item	9	ingotIron	akc.f	R2
+mite:ingot_mithril	item	708	ingotMithril	akc.mithril	R2
+mite:ingot_silver	item	707	ingotSilver	akc.silver	R2
+mite:invisible	block	246	spark		R1
+mite:iron_anvil	block	145			R0
+mite:iron_arrow	item	788	arrowIron	akc.f	R3
+mite:iron_axe	item	2	axeIron	akc.f	R1
+mite:iron_battleaxe	item	751	battleAxeIron	akc.f	R3
+mite:iron_block	block	42	blockIron	akc.f	R1
+mite:iron_boots	item	53	bootsIron	akc.f	R1
+mite:iron_boots_chain	item	49	bootsChainIron	akc.f	R3
+mite:iron_carrot_on_astick	item	142	carrotOnAStick	akc.f	R3
+mite:iron_chain	item	870	chainIron	akc.f	R3
+mite:iron_chest	block	242	chestIron	akc.f	R3
+mite:iron_chestplate	item	51	chestplateIron	akc.f	R1
+mite:iron_dagger	item	780	daggerIron	akc.f	R3
+mite:iron_fishing_rod	item	90	fishingRod	akc.f	R3
+mite:iron_hatchet	item	922	hatchetIron	akc.f	R3
+mite:iron_helmet	item	50	helmetIron	akc.f	R1
+mite:iron_helmet_chain	item	46	helmetChainIron	akc.f	R3
+mite:iron_hoe	item	36	hoeIron	akc.f	R1
+mite:iron_horse_armor	item	161	horsearmormetal	akc.f	R1
+mite:iron_ingot	item	9	ingotIron	akc.f	R1
+mite:iron_knife	item	797	knifeIron	akc.f	R3
+mite:iron_leggings	item	52	leggingsIron	akc.f	R1
+mite:iron_mattock	item	744	mattockIron	akc.f	R3
+mite:iron_nugget	item	702	ironNugget	akc.f	R2
+mite:iron_ore	block	15	oreIron	akc.f	R1
+mite:iron_pickaxe	item	1	pickaxeIron	akc.f	R1
+mite:iron_scythe	item	758	scytheIron	akc.f	R3
+mite:iron_shovel	item	0	shovelIron	akc.f	R1
+mite:iron_sword	item	11	swordIron	akc.f	R1
+mite:iron_warhammer	item	737	warHammerIron	akc.f	R3
+mite:jukebox	block	84	jukebox		R1
+mite:knife_adamantium	item	799	knifeAdamantium	akc.adamantium	R2
+mite:knife_ancient_metal	item	801	knifeAncientMetal	akc.ancient_metal	R2
+mite:knife_copper	item	794	knifeCopper	akc.copper	R2
+mite:knife_flint	item	767	knifeFlint	akc.flint	R2
+mite:knife_gold	item	796	knifeGold	akc.gold	R2
+mite:knife_iron	item	797	knifeIron	akc.f	R2
+mite:knife_mithril	item	798	knifeMithril	akc.mithril	R2
+mite:knife_obsidian	item	947	knifeObsidian	akc.obsidian	R2
+mite:knife_rusted_iron	item	800	knifeRustedIron	akc.rusted_iron	R2
+mite:knife_silver	item	795	knifeSilver	akc.silver	R2
+mite:l_beef_stew_bow	item	932		akc.beef_stew	R3
+mite:l_cereal_bow	item	971		akc.cereal	R3
+mite:l_chicken_soup_bow	item	933		akc.chicken_soup	R3
+mite:l_cream_of_mushroom_soup_bow	item	959		akc.cream_of_mushroom_soup	R3
+mite:l_cream_of_vegetable_soup_bow	item	960		akc.cream_of_vegetable_soup	R3
+mite:l_ice_cream_bow	item	950		akc.ice_cream	R3
+mite:l_mashed_potato_bow	item	967		akc.mashed_potato	R3
+mite:l_milk_bow	item	910		akc.milk	R3
+mite:l_mushroom_stew_bow	item	26		akc.mushroom_stew	R3
+mite:l_porridge_bow	item	970		akc.porridge	R3
+mite:l_pumpkin_soup_bow	item	961		akc.pumpkin_soup	R3
+mite:l_salad_bow	item	953	salad	akc.salad	R3
+mite:l_sorbet_bow	item	968		akc.sorbet	R3
+mite:l_vegetable_soup_bow	item	934		akc.vegetable_soup	R3
+mite:l_water_bow	item	911	bowlWater	akc.h	R3
+mite:ladder	block	65	ladder		R1
+mite:lambchop_cooked	item	917	lambchopCooked		R2
+mite:lambchop_raw	item	916	lambchopRaw		R2
+mite:lapis_block	block	22	blockLapis	akc.stone	R1
+mite:lapis_ore	block	21	oreLapis	akc.lapis_lazuli	R1
+mite:lava	block	11	lava	akc.i	R2
+mite:lava_flow	block	10	lava	akc.i	R1
+mite:lava_still	block	11	lava	akc.i	R1
+mite:leash	item	164	leash		R2
+mite:leather	item	78	leather	akc.leather	R2
+mite:leather_boots	item	45	bootsCloth	akc.leather	R1
+mite:leather_chestplate	item	43	chestplateCloth	akc.leather	R1
+mite:leather_helmet	item	42	helmetCloth	akc.leather	R1
+mite:leather_leggings	item	44	leggingsCloth	akc.leather	R1
+mite:leaves	block	18	leaves		R1
+mite:leggings_adamantium	item	836	leggingsAdamantium	akc.adamantium	R2
+mite:leggings_ancient_metal	item	1000	leggingsAncientMetal	akc.ancient_metal	R2
+mite:leggings_chain_adamantium	item	841	leggingsChainAdamantium	akc.adamantium	R2
+mite:leggings_chain_ancient_metal	item	1001	leggingsChainAncientMetal	akc.ancient_metal	R2
+mite:leggings_chain_copper	item	837	leggingsChainCopper	akc.copper	R2
+mite:leggings_chain_gold	item	839	leggingsChainGold	akc.gold	R2
+mite:leggings_chain_iron	item	48	leggingsChainIron	akc.f	R2
+mite:leggings_chain_mithril	item	840	leggingsChainMithril	akc.mithril	R2
+mite:leggings_chain_rusted_iron	item	843	leggingsChainRustedIron	akc.rusted_iron	R2
+mite:leggings_chain_silver	item	838	leggingsChainSilver	akc.silver	R2
+mite:leggings_cloth	item	44	leggingsCloth	akc.leather	R2
+mite:leggings_copper	item	833	leggingsCopper	akc.copper	R2
+mite:leggings_gold	item	60	leggingsGold	akc.gold	R2
+mite:leggings_iron	item	52	leggingsIron	akc.f	R2
+mite:leggings_mithril	item	835	leggingsMithril	akc.mithril	R2
+mite:leggings_rusted_iron	item	842	leggingsRustedIron	akc.rusted_iron	R2
+mite:leggings_silver	item	834	leggingsSilver	akc.silver	R2
+mite:legs_adamantium	item	836	leggingsAdamantium	akc.adamantium	R4
+mite:legs_ancient_metal	item	1000	leggingsAncientMetal	akc.ancient_metal	R4
+mite:legs_chain_adamantium	item	841	leggingsChainAdamantium	akc.adamantium	R4
+mite:legs_chain_ancient_metal	item	1001	leggingsChainAncientMetal	akc.ancient_metal	R4
+mite:legs_chain_copper	item	837	leggingsChainCopper	akc.copper	R4
+mite:legs_chain_gold	item	839	leggingsChainGold	akc.gold	R4
+mite:legs_chain_iron	item	48	leggingsChainIron	akc.f	R4
+mite:legs_chain_mithril	item	840	leggingsChainMithril	akc.mithril	R4
+mite:legs_chain_rusted_iron	item	843	leggingsChainRustedIron	akc.rusted_iron	R4
+mite:legs_chain_silver	item	838	leggingsChainSilver	akc.silver	R4
+mite:legs_copper	item	833	leggingsCopper	akc.copper	R4
+mite:legs_mithril	item	835	leggingsMithril	akc.mithril	R4
+mite:legs_rusted_iron	item	842	leggingsRustedIron	akc.rusted_iron	R4
+mite:legs_silver	item	834	leggingsSilver	akc.silver	R4
+mite:lever	block	69	lever		R1
+mite:lightgem	block	89	lightgem	akc.s	R2
+mite:litpumpkin	block	91	litpumpkin		R2
+mite:log	block	17	log		R1
+mite:magma_cream	item	122	magmaCream	akc.stone	R2
+mite:mantle	block	95			R0
+mite:mantle_or_core	block	95		akc.stone	R4
+mite:manure	item	935	manure		R2
+mite:map	item	102	map		R2
+mite:mattock_adamantium	item	746	mattockAdamantium	akc.adamantium	R2
+mite:mattock_ancient_metal	item	988	mattockAncientMetal	akc.ancient_metal	R2
+mite:mattock_copper	item	741	mattockCopper	akc.copper	R2
+mite:mattock_gold	item	743	mattockGold	akc.gold	R2
+mite:mattock_iron	item	744	mattockIron	akc.f	R2
+mite:mattock_mithril	item	745	mattockMithril	akc.mithril	R2
+mite:mattock_rusted_iron	item	747	mattockRustedIron	akc.rusted_iron	R2
+mite:mattock_silver	item	742	mattockSilver	akc.silver	R2
+mite:melon	block	103	melon		R1
+mite:melon_stem	block	105	pumpkinStem		R1
+mite:milk	item	79	milk	akc.f	R2
+mite:minecart	item	72	minecart		R2
+mite:minecart_chest	item	86	minecartChest		R2
+mite:minecart_furnace	item	87	minecartFurnace		R2
+mite:minecart_hopper	item	152	minecartHopper		R2
+mite:minecart_tnt	item	151	minecartTnt		R2
+mite:mite_portal	block	90			R0
+mite:mithril_anvil	block	232	anvilMithril	akc.mithril	R3
+mite:mithril_arrow	item	789	arrowMithril	akc.mithril	R3
+mite:mithril_axe	item	726	axeMithril	akc.mithril	R3
+mite:mithril_battleaxe	item	752	battleAxeMithril	akc.mithril	R3
+mite:mithril_block	block	206	blockMithril	akc.mithril	R1
+mite:mithril_boots	item	846	bootsMithril	akc.mithril	R3
+mite:mithril_boots_chain	item	851	bootsChainMithril	akc.mithril	R3
+mite:mithril_bow	item	792	bowMithril	akc.mithril	R3
+mite:mithril_carrot_on_astick	item	944	carrotOnAStick	akc.mithril	R3
+mite:mithril_chain	item	871	chainMithril	akc.mithril	R3
+mite:mithril_chest	block	243	chestMithril	akc.mithril	R3
+mite:mithril_coin	item	1022	coinMithril	akc.mithril	R3
+mite:mithril_dagger	item	781	daggerMithril	akc.mithril	R3
+mite:mithril_door	block	211	doorMithril	akc.mithril	R3
+mite:mithril_fence	block	216			R3
+mite:mithril_fishing_rod	item	939	fishingRod	akc.mithril	R3
+mite:mithril_hatchet	item	923	hatchetMithril	akc.mithril	R3
+mite:mithril_helmet	item	813	helmetMithril	akc.mithril	R3
+mite:mithril_helmet_chain	item	818	helmetChainMithril	akc.mithril	R3
+mite:mithril_hoe	item	731	hoeMithril	akc.mithril	R3
+mite:mithril_horse_armor	item	876	horsearmormithril	akc.mithril	R3
+mite:mithril_ingot	item	708	ingotMithril	akc.mithril	R3
+mite:mithril_knife	item	798	knifeMithril	akc.mithril	R3
+mite:mithril_mattock	item	745	mattockMithril	akc.mithril	R3
+mite:mithril_nugget	item	703	mithrilNugget	akc.mithril	R2
+mite:mithril_ore	block	202	oreMithril	akc.mithril	R1
+mite:mithril_pickaxe	item	713	pickaxeMithril	akc.mithril	R3
+mite:mithril_scythe	item	759	scytheMithril	akc.mithril	R3
+mite:mithril_shears	item	765	shearsMithril	akc.mithril	R3
+mite:mithril_shovel	item	719	shovelMithril	akc.mithril	R3
+mite:mithril_sword	item	774	swordMithril	akc.mithril	R3
+mite:mithril_warhammer	item	738	warHammerMithril	akc.mithril	R3
+mite:mob_spawner	block	52	mobSpawner		R1
+mite:monster_placer	item	127	monsterPlacer		R2
+mite:monster_stone_egg	block	97	monsterStoneEgg		R2
+mite:mushroom	block	100	mushroom	akc.d	R2
+mite:mushroom_block	block	100	mushroom	akc.d	R1
+mite:mushroom_brown	block	39	mushroom		R1
+mite:mushroom_red	block	40	mushroom		R1
+mite:music_block	block	25	musicBlock		R2
+mite:mycel	block	110	mycel		R2
+mite:mycelium	block	110	mycel		R1
+mite:name_tag	item	165	nameTag		R2
+mite:nether_brick	block	112	netherBrick	akc.netherrack	R1
+mite:nether_fence	block	113	netherFence		R2
+mite:nether_gravel	block	13			R0
+mite:nether_quartz_shard	item	863	shardNetherQuartz	akc.quartz	R3
+mite:nether_stalk	block	115	netherStalk		R2
+mite:nether_stalk_seeds	item	116	netherStalkSeeds		R2
+mite:nether_star	item	143	netherStar		R2
+mite:nether_wart	block	115	netherStalk		R1
+mite:netherbrick	item	149	netherbrick	akc.stone	R2
+mite:netherquartz	item	150	netherquartz	akc.quartz	R2
+mite:netherrack	block	87	hellrock		R1
+mite:netherspawn_frags	item	1020	frags_netherspawn	akc.frags	R3
+mite:not_gate	block	75	notGate		R2
+mite:noteblock	block	25	musicBlock		R1
+mite:obsidian	block	49	obsidian		R1
+mite:obsidian_arrow	item	793	arrowObsidian	akc.obsidian	R3
+mite:obsidian_axe	item	949	axeObsidian	akc.obsidian	R3
+mite:obsidian_carrot_on_astick	item	957	carrotOnAStick	akc.obsidian	R3
+mite:obsidian_double_slab	block	226			R4
+mite:obsidian_fishing_rod	item	956	fishingRod	akc.obsidian	R3
+mite:obsidian_hatchet	item	948	hatchetObsidian	akc.obsidian	R3
+mite:obsidian_knife	item	947	knifeObsidian	akc.obsidian	R3
+mite:obsidian_shard	item	866	shardObsidian	akc.obsidian	R3
+mite:obsidian_shovel	item	946	shovelObsidian	akc.obsidian	R3
+mite:obsidian_single_slab	block	227		akc.obsidian	R4
+mite:obsidian_slab	block	227			R0
+mite:obsidian_stairs	block	228			R0
+mite:onion	item	931	onion		R2
+mite:onions	block	234	onions		R1
+mite:onions_dead	block	238	onions		R4
+mite:orange	item	962	orange	akc.fruit	R2
+mite:ore_adamantium	block	203	oreAdamantium	akc.adamantium	R2
+mite:ore_coal	block	16	oreCoal	akc.coal	R2
+mite:ore_copper	block	200	oreCopper	akc.copper	R2
+mite:ore_diamond	block	56	oreDiamond	akc.diamond	R2
+mite:ore_emerald	block	129	oreEmerald	akc.emerald	R2
+mite:ore_gold	block	14	oreGold	akc.gold	R2
+mite:ore_iron	block	15	oreIron	akc.f	R2
+mite:ore_lapis	block	21	oreLapis	akc.lapis_lazuli	R2
+mite:ore_mithril	block	202	oreMithril	akc.mithril	R2
+mite:ore_redstone	block	73	oreRedstone		R2
+mite:ore_silver	block	201	oreSilver	akc.silver	R2
+mite:painting	item	65	painting		R2
+mite:paper	item	83	paper	akc.paper	R2
+mite:pickaxe_adamantium	item	714	pickaxeAdamantium	akc.adamantium	R2
+mite:pickaxe_ancient_metal	item	983	pickaxeAncientMetal	akc.ancient_metal	R2
+mite:pickaxe_copper	item	711	pickaxeCopper	akc.copper	R2
+mite:pickaxe_gold	item	29	pickaxeGold	akc.gold	R2
+mite:pickaxe_iron	item	1	pickaxeIron	akc.f	R2
+mite:pickaxe_mithril	item	713	pickaxeMithril	akc.mithril	R2
+mite:pickaxe_rusted_iron	item	715	pickaxeRustedIron	akc.rusted_iron	R2
+mite:pickaxe_silver	item	712	pickaxeSilver	akc.silver	R2
+mite:piston_base	block	33	pistonBase		R2
+mite:piston_sticky_base	block	29	pistonStickyBase		R2
+mite:planks	block	5	wood		R1
+mite:plate_adamantium	item	825	chestplateAdamantium	akc.adamantium	R4
+mite:plate_ancient_metal	item	998	chestplateAncientMetal	akc.ancient_metal	R4
+mite:plate_chain_adamantium	item	830	chestplateChainAdamantium	akc.adamantium	R4
+mite:plate_chain_ancient_metal	item	999	chestplateChainAncientMetal	akc.ancient_metal	R4
+mite:plate_chain_copper	item	826	chestplateChainCopper	akc.copper	R4
+mite:plate_chain_gold	item	828	chestplateChainGold	akc.gold	R4
+mite:plate_chain_iron	item	47	chestplateChainIron	akc.f	R4
+mite:plate_chain_mithril	item	829	chestplateChainMithril	akc.mithril	R4
+mite:plate_chain_rusted_iron	item	832	chestplateChainRustedIron	akc.rusted_iron	R4
+mite:plate_chain_silver	item	827	chestplateChainSilver	akc.silver	R4
+mite:plate_copper	item	822	chestplateCopper	akc.copper	R4
+mite:plate_mithril	item	824	chestplateMithril	akc.mithril	R4
+mite:plate_rusted_iron	item	831	chestplateRustedIron	akc.rusted_iron	R4
+mite:plate_silver	item	823	chestplateSilver	akc.silver	R4
+mite:porkchop_cooked	item	64	porkchopCooked		R2
+mite:porkchop_raw	item	63	porkchopRaw		R1
+mite:portal	block	90	portal		R1
+mite:potato	item	136	potato		R1
+mite:potato_dead	block	237	potatoes		R4
+mite:potatoes	block	142	potatoes		R1
+mite:potion	item	117	potion		R2
+mite:potted_daisy	block	248			R0
+mite:pressure_plate	block	70	pressurePlate		R2
+mite:pumpkin	block	86	pumpkin		R1
+mite:pumpkin_stem	block	104	pumpkinStem		R1
+mite:quartz_block	block	155	quartzBlock		R1
+mite:quartz_ore	block	153	netherquartz	akc.quartz	R1
+mite:rail	block	66	rail		R2
+mite:rail_activator	block	157	activatorRail		R1
+mite:rail_detector	block	28	detectorRail		R1
+mite:rail_golden	block	27	goldenRail		R1
+mite:rail_normal	block	66	rail		R1
+mite:record	item	2000	record		R2
+mite:record_descent	item	2021	record		R4
+mite:record_legends	item	2023	record		R4
+mite:record_underworld	item	2020	record		R4
+mite:record_wanderer	item	2022	record		R4
+mite:r196_directional_pumpkin	block	86	pumpkin	akc.B	R2
+mite:r196_lit_directional_pumpkin	block	91	litpumpkin	akc.B	R2
+mite:redstone	item	75	redstone		R2
+mite:redstone_block	block	152	blockRedstone		R1
+mite:redstone_dust	block	55	redstoneDust		R1
+mite:redstone_lamp_off	block	123	redstoneLight		R1
+mite:redstone_lamp_on	block	124	redstoneLight		R1
+mite:redstone_light	block	123	redstoneLight		R2
+mite:redstone_ore	block	73	oreRedstone		R1
+mite:redstone_torch_off	block	75	notGate		R1
+mite:redstone_torch_on	block	76	notGate		R1
+mite:reeds	block	83	reeds		R1
+mite:referenced_book	item	972	referencedBook		R2
+mite:repeater_off	block	93	diode		R1
+mite:repeater_on	block	94	diode		R1
+mite:rotten_flesh	item	111	rottenFlesh		R1
+mite:runestone_adamantium	block	198		akc.adamantium	R4
+mite:runestone_mithril	block	247		akc.mithril	R4
+mite:rusted_iron_arrow	item	791	arrowRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_axe	item	728	axeRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_battleaxe	item	754	battleAxeRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_boots	item	853	bootsRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_boots_chain	item	854	bootsChainRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_chain	item	873	chainRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_dagger	item	783	daggerRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_hatchet	item	925	hatchetRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_helmet	item	820	helmetRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_helmet_chain	item	821	helmetChainRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_hoe	item	733	hoeRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_knife	item	800	knifeRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_mattock	item	747	mattockRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_pickaxe	item	715	pickaxeRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_scythe	item	761	scytheRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_shears	item	926	shearsRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_shovel	item	721	shovelRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_sword	item	776	swordRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_warhammer	item	740	warHammerRustedIron	akc.rusted_iron	R3
+mite:sacred_sandstone	block	24			R0
+mite:saddle	item	73	saddle		R2
+mite:salad	item	953	salad	akc.salad	R2
+mite:sand	block	12	sand		R1
+mite:sand_stone	block	24	sandStone		R2
+mite:sandstone	block	24	sandStone		R1
+mite:sapling	block	6	sapling		R1
+mite:scythe_adamantium	item	760	scytheAdamantium	akc.adamantium	R2
+mite:scythe_ancient_metal	item	990	scytheAncientMetal	akc.ancient_metal	R2
+mite:scythe_copper	item	755	scytheCopper	akc.copper	R2
+mite:scythe_gold	item	757	scytheGold	akc.gold	R2
+mite:scythe_iron	item	758	scytheIron	akc.f	R2
+mite:scythe_mithril	item	759	scytheMithril	akc.mithril	R2
+mite:scythe_rusted_iron	item	761	scytheRustedIron	akc.rusted_iron	R2
+mite:scythe_silver	item	756	scytheSilver	akc.silver	R2
+mite:seeds	item	39	seeds		R2
+mite:seeds_melon	item	106	seeds_melon		R2
+mite:seeds_pumpkin	item	105	seeds_pumpkin		R1
+mite:seeds_wheat	item	39	seeds		R1
+mite:shard_diamond	item	862	shardDiamond	akc.diamond	R2
+mite:shard_emerald	item	861	shardEmerald	akc.emerald	R2
+mite:shard_glass	item	864	shardGlass	akc.s	R2
+mite:shard_nether_quartz	item	863	shardNetherQuartz	akc.quartz	R2
+mite:shard_obsidian	item	866	shardObsidian	akc.obsidian	R2
+mite:shears	item	103	shears	akc.f	R1
+mite:shears_adamantium	item	766	shearsAdamantium	akc.adamantium	R2
+mite:shears_ancient_metal	item	991	shearsAncientMetal	akc.ancient_metal	R2
+mite:shears_copper	item	762	shearsCopper	akc.copper	R2
+mite:shears_gold	item	764	shearsGold	akc.gold	R2
+mite:shears_mithril	item	765	shearsMithril	akc.mithril	R2
+mite:shears_rusted_iron	item	926	shearsRustedIron	akc.rusted_iron	R2
+mite:shears_silver	item	763	shearsSilver	akc.silver	R2
+mite:shovel_adamantium	item	720	shovelAdamantium	akc.adamantium	R2
+mite:shovel_ancient_metal	item	984	shovelAncientMetal	akc.ancient_metal	R2
+mite:shovel_copper	item	717	shovelCopper	akc.copper	R2
+mite:shovel_flint	item	716	shovelFlint	akc.flint	R2
+mite:shovel_gold	item	28	shovelGold	akc.gold	R2
+mite:shovel_iron	item	0	shovelIron	akc.f	R2
+mite:shovel_mithril	item	719	shovelMithril	akc.mithril	R2
+mite:shovel_obsidian	item	946	shovelObsidian	akc.obsidian	R2
+mite:shovel_rusted_iron	item	721	shovelRustedIron	akc.rusted_iron	R2
+mite:shovel_silver	item	718	shovelSilver	akc.silver	R2
+mite:shovel_wood	item	13	shovelWood	akc.d	R2
+mite:sign	block	63	sign		R2
+mite:silver_anvil	block	230	anvilSilver	akc.silver	R3
+mite:silver_arrow	item	786	arrowSilver	akc.silver	R3
+mite:silver_axe	item	725	axeSilver	akc.silver	R3
+mite:silver_battleaxe	item	749	battleAxeSilver	akc.silver	R3
+mite:silver_block	block	205	blockSilver	akc.silver	R1
+mite:silver_boots	item	845	bootsSilver	akc.silver	R3
+mite:silver_boots_chain	item	849	bootsChainSilver	akc.silver	R3
+mite:silver_carrot_on_astick	item	942	carrotOnAStick	akc.silver	R3
+mite:silver_chain	item	868	chainSilver	akc.silver	R3
+mite:silver_chest	block	240	chestSilver	akc.silver	R3
+mite:silver_coin	item	965	coinSilver	akc.silver	R3
+mite:silver_dagger	item	778	daggerSilver	akc.silver	R3
+mite:silver_door	block	209	doorSilver	akc.silver	R3
+mite:silver_fence	block	214	fenceSilver		R3
+mite:silver_fishing_rod	item	937	fishingRod	akc.silver	R3
+mite:silver_hatchet	item	920	hatchetSilver	akc.silver	R3
+mite:silver_helmet	item	812	helmetSilver	akc.silver	R3
+mite:silver_helmet_chain	item	816	helmetChainSilver	akc.silver	R3
+mite:silver_hoe	item	730	hoeSilver	akc.silver	R3
+mite:silver_horse_armor	item	875	horsearmorsilver	akc.silver	R3
+mite:silver_ingot	item	707	ingotSilver	akc.silver	R3
+mite:silver_knife	item	795	knifeSilver	akc.silver	R3
+mite:silver_mattock	item	742	mattockSilver	akc.silver	R3
+mite:silver_nugget	item	701	silverNugget	akc.silver	R2
+mite:silver_ore	block	201	oreSilver	akc.silver	R1
+mite:silver_pickaxe	item	712	pickaxeSilver	akc.silver	R3
+mite:silver_scythe	item	756	scytheSilver	akc.silver	R3
+mite:silver_shears	item	763	shearsSilver	akc.silver	R3
+mite:silver_shovel	item	718	shovelSilver	akc.silver	R3
+mite:silver_sword	item	773	swordSilver	akc.silver	R3
+mite:silver_warhammer	item	735	warHammerSilver	akc.silver	R3
+mite:sinew	item	918	sinew	akc.leather	R2
+mite:skull	block	144	skull		R1
+mite:snow	block	78	snow		R1
+mite:snowball	item	76	snowball		R2
+mite:soul_sand	block	88	hellsand		R1
+mite:spark	block	246	spark		R2
+mite:speckled_melon	item	126	speckledMelon	akc.fruit	R2
+mite:sponge	block	19	sponge		R1
+mite:stairs_brick	block	108	stairsBrick		R2
+mite:stairs_nether_brick	block	114	stairsNetherBrick		R2
+mite:stairs_obsidian	block	228	stairsObsidian		R2
+mite:stairs_quartz	block	156	stairsQuartz		R2
+mite:stairs_sand_stone	block	128	stairsSandStone		R2
+mite:stairs_stone	block	67	stairsStone		R2
+mite:stairs_stone_brick_smooth	block	109	stairsStoneBrickSmooth		R2
+mite:stairs_wood	block	53	stairsWood		R2
+mite:stairs_wood_birch	block	135	stairsWoodBirch		R2
+mite:stairs_wood_jungle	block	136	stairsWoodJungle		R2
+mite:stairs_wood_spruce	block	134	stairsWoodSpruce		R2
+mite:stick	item	24	stick	akc.d	R2
+mite:stone	block	1	stone		R1
+mite:stone_moss	block	48	stoneMoss	akc.stone	R2
+mite:stonebrick	block	98	stonebricksmooth		R1
+mite:stonebricksmooth	block	98	stonebricksmooth		R2
+mite:string	item	31	string		R2
+mite:sugar	item	97	sugar	akc.sugar	R1
+mite:sulphur	item	33	sulphur	akc.gunpowder	R2
+mite:sword_adamantium	item	775	swordAdamantium	akc.adamantium	R2
+mite:sword_ancient_metal	item	992	swordAncientMetal	akc.ancient_metal	R2
+mite:sword_copper	item	772	swordCopper	akc.copper	R2
+mite:sword_gold	item	27	swordGold	akc.gold	R2
+mite:sword_iron	item	11	swordIron	akc.f	R2
+mite:sword_mithril	item	774	swordMithril	akc.mithril	R2
+mite:sword_rusted_iron	item	776	swordRustedIron	akc.rusted_iron	R2
+mite:sword_silver	item	773	swordSilver	akc.silver	R2
+mite:tallgrass	block	31	tallgrass		R2
+mite:thin_glass	block	102	thinGlass		R2
+mite:thrown_web	item	1026	web	akc.F	R4
+mite:tnt	block	46	tnt		R1
+mite:tool_table_adamantium	block	58			R0
+mite:tool_table_ancient_metal	block	58			R0
+mite:tool_table_copper	block	58			R0
+mite:tool_table_flint	block	58			R0
+mite:tool_table_flint_birch	block	58			R0
+mite:tool_table_flint_jungle	block	58			R0
+mite:tool_table_flint_spruce	block	58			R0
+mite:tool_table_gold	block	58			R0
+mite:tool_table_iron	block	58			R0
+mite:tool_table_mithril	block	58			R0
+mite:tool_table_obsidian	block	58			R0
+mite:tool_table_obsidian_birch	block	58			R0
+mite:tool_table_obsidian_jungle	block	58			R0
+mite:tool_table_obsidian_spruce	block	58			R0
+mite:tool_table_silver	block	58			R0
+mite:torch	block	50	torch		R2
+mite:torch_on	block	50	torch		R1
+mite:trapdoor	block	96	trapdoor	akc.d	R1
+mite:trip_wire	block	132	tripWire		R1
+mite:trip_wire_source	block	131	tripWireSource		R1
+mite:vine	block	106	vine		R1
+mite:war_hammer_adamantium	item	739	warHammerAdamantium	akc.adamantium	R2
+mite:war_hammer_ancient_metal	item	987	warHammerAncientMetal	akc.ancient_metal	R2
+mite:war_hammer_copper	item	734	warHammerCopper	akc.copper	R2
+mite:war_hammer_gold	item	736	warHammerGold	akc.gold	R2
+mite:war_hammer_iron	item	737	warHammerIron	akc.f	R2
+mite:war_hammer_mithril	item	738	warHammerMithril	akc.mithril	R2
+mite:war_hammer_rusted_iron	item	740	warHammerRustedIron	akc.rusted_iron	R2
+mite:war_hammer_silver	item	735	warHammerSilver	akc.silver	R2
+mite:water	block	9	water	akc.h	R2
+mite:water_flow	block	8	water	akc.h	R1
+mite:water_still	block	9	water	akc.h	R1
+mite:waterlily	block	111	waterlily		R1
+mite:web	block	30	web		R1
+mite:weighted_plate_heavy	block	148	weightedPlate_heavy		R2
+mite:weighted_plate_light	block	147	weightedPlate_light		R2
+mite:wheat	block	235	crops		R1
+mite:white_stone	block	121	whiteStone	akc.stone	R2
+mite:witherwood	block	32			R0
+mite:wood	block	5	wood		R2
+mite:wood_club	item	769	clubWood	akc.d	R3
+mite:wood_cudgel	item	768	cudgelWood	akc.d	R3
+mite:wood_shovel	item	13	shovelWood	akc.d	R1
+mite:wool_carpet	block	171	woolCarpet		R2
+mite:workbench	block	58	workbench		R2
+mite:worm_cooked	item	1025	wormCooked		R2
+mite:worm_raw	item	1024	wormRaw		R2
+mite:writing_book	item	130	writingBook		R2
+mite:written_book	item	131	writtenBook		R2
+mite:yellow_dust	item	92	yellowDust	akc.glowstone	R2
+minecraft:brick	item	80	brick	clay	R1
+mite:copper_carrot_on_a_stick	item	941	carrotOnAStick	akc.copper	R3
+mite:silver_chestplate	item	823	chestplateSilver	akc.silver	R3
+mite:silver_chestplate_chain	item	827	chestplateChainSilver	akc.silver	R3
+mite:silver_leggings	item	834	leggingsSilver	akc.silver	R3
+mite:silver_leggings_chain	item	838	leggingsChainSilver	akc.silver	R3
+mite:silver_carrot_on_a_stick	item	942	carrotOnAStick	akc.silver	R3
+mite:gold_chestplate_chain	item	828	chestplateChainGold	akc.gold	R3
+mite:gold_leggings_chain	item	839	leggingsChainGold	akc.gold	R3
+mite:gold_carrot_on_a_stick	item	943	carrotOnAStick	akc.gold	R3
+mite:rusted_iron_chestplate	item	831	chestplateRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_chestplate_chain	item	832	chestplateChainRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_leggings	item	842	leggingsRustedIron	akc.rusted_iron	R3
+mite:rusted_iron_leggings_chain	item	843	leggingsChainRustedIron	akc.rusted_iron	R3
+mite:iron_carrot_on_a_stick	item	142	carrotOnAStick	akc.f	R3
+mite:ancient_metal_chestplate	item	998	chestplateAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_chestplate_chain	item	999	chestplateChainAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_leggings	item	1000	leggingsAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_leggings_chain	item	1001	leggingsChainAncientMetal	akc.ancient_metal	R3
+mite:ancient_metal_carrot_on_a_stick	item	1008	carrotOnAStick	akc.ancient_metal	R3
+mite:mithril_chestplate	item	824	chestplateMithril	akc.mithril	R3
+mite:mithril_chestplate_chain	item	829	chestplateChainMithril	akc.mithril	R3
+mite:mithril_leggings	item	835	leggingsMithril	akc.mithril	R3
+mite:mithril_leggings_chain	item	840	leggingsChainMithril	akc.mithril	R3
+mite:mithril_carrot_on_a_stick	item	944	carrotOnAStick	akc.mithril	R3
+mite:adamantium_chestplate	item	825	chestplateAdamantium	akc.adamantium	R3
+mite:adamantium_chestplate_chain	item	830	chestplateChainAdamantium	akc.adamantium	R3
+mite:adamantium_leggings	item	836	leggingsAdamantium	akc.adamantium	R3
+mite:adamantium_leggings_chain	item	841	leggingsChainAdamantium	akc.adamantium	R3
+mite:adamantium_carrot_on_a_stick	item	945	carrotOnAStick	akc.adamantium	R3
+mite:flint_carrot_on_a_stick	item	952	carrotOnAStick	akc.flint	R3
+mite:obsidian_carrot_on_a_stick	item	957	carrotOnAStick	akc.obsidian	R3

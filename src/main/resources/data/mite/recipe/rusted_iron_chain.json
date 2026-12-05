@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    "# #",
+                    " # "
+                ],
+    "key":  {
+                "#":  "minecraft:iron_nugget"
+            },
+    "result":  {
+                   "id":  "mite:rusted_iron_chain",
+                   "count":  1
+               }
+}

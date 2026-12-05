@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "bonemeal",
+  "ingredients": ["minecraft:bone"],
+  "result": {"count": 1, "id": "minecraft:bone_meal"}
+}

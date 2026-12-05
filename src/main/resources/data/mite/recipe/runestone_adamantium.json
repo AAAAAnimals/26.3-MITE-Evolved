@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ " n ", "n#n", " n " ],
+  "key": { "#": "minecraft:obsidian", "n": "mite:adamantium_nugget" },
+  "result": { "id": "mite:runestone_adamantium" }
+}

@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mite:onion",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "mite:onions",
+            "state": {
+              "age": "7",
+              "mite_blighted": "false"
+            }
+          },
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 2
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mite:onion",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "mite:onions",
+            "state": {
+              "age": "0",
+              "mite_blighted": "false"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mite:onion"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:match_block",
+            "blocks": "mite:onions",
+            "state": {
+              "age": "7",
+              "mite_blighted": "false"
+            }
+          },
+          {
+            "type": "minecraft:random_chance",
+            "chance": 0.25
+          }
+        ]
+      }
+    }
+  ]
+}

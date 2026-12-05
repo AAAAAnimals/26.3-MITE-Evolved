@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "###", "#%#", "###" ],
+  "key": { "#": "minecraft:iron_nugget", "%": "minecraft:redstone" },
+  "result": { "id": "minecraft:compass" }
+}

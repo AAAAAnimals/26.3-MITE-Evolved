@@ -1,0 +1,12 @@
+{
+    "replace":  true,
+    "values":  [
+                   "#mite:solid_metal_armor",
+                   "#mite:digging_tools",
+                   "#mite:enchantable/warhammer",
+                   "#minecraft:enchantable/bow",
+                   "#minecraft:enchantable/fishing",
+                   "mite:wood_cudgel",
+                   "mite:wood_club"
+               ]
+}

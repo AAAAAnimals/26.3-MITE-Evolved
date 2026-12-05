@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["mite:bucket_mithril_stone"],
+  "result": { "id": "mite:bucket_mithril" }
+}

@@ -1,0 +1,191 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "0"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_1",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "1"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_2",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "2"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_3",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "3"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_4",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "4"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_5",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "5"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_6",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "6"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_7",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "7"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_8",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "8"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_9",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "9"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_10",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "10"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_11",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "11"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_12",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "12"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_13",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "13"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_14",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "14"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mite:runestone_adamantium_15",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "mite:runestone_adamantium",
+                "state": {
+                  "rune": "15"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

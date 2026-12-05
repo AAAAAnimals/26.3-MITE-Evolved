@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:flower_dahlia" ],
+  "result": { "id": "minecraft:pink_dye" }
+}

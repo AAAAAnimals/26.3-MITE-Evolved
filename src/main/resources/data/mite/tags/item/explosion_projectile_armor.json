@@ -1,0 +1,20 @@
+{
+  "values": [
+    "mite:copper_chestplate",
+    "mite:copper_leggings",
+    "mite:silver_chestplate",
+    "mite:silver_leggings",
+    "mite:mithril_chestplate",
+    "mite:mithril_leggings",
+    "mite:adamantium_chestplate",
+    "mite:adamantium_leggings",
+    "mite:ancient_metal_chestplate",
+    "mite:ancient_metal_leggings",
+    "mite:rusted_iron_chestplate",
+    "mite:rusted_iron_leggings",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_leggings",
+    "minecraft:golden_chestplate",
+    "minecraft:golden_leggings"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+    "sources":  [
+                    {
+                        "regions":  [
+                                        {
+                                            "y":  0,
+                                            "width":  16,
+                                            "sprite":  "minecraft:kebab",
+                                            "height":  16,
+                                            "x":  0
+                                        },
+                                        {
+                                            "y":  0,
+                                            "width":  16,
+                                            "sprite":  "minecraft:aztec",
+                                            "height":  16,
+                                            "x":  16
+                                        },
+                                        {
+                                            "y":  0,
+                                            "width":  16,
+                                            "sprite":  "minecraft:alban",
+                                            "height":  16,
+                                            "x":  32
+                                        },
+                                        {
+                                            "y":  0,
+                                            "width":  16,
+                                            "sprite":  "minecraft:aztec2",
+                                            "height":  16,
+                                            "x":  48
+                                        },
+                                        {
+                                            "y":  0,
+                                            "width":  16,
+                                            "sprite":  "minecraft:bomb",
+                                            "height":  16,
+                                            "x":  64
+                                        },
+                                        {
+                                            "y":  0,
+                                            "width":  16,
+                                            "sprite":  "minecraft:plant",
+                                            "height":  16,
+                                            "x":  80
+                                        },
+                                        {
+                                            "y":  0,
+                                            "width":  16,
+                                            "sprite":  "minecraft:wasteland",
+                                            "height":  16,
+                                            "x":  96
+                                        },
+                                        {
+                                            "y":  32,
+                                            "width":  32,
+                                            "sprite":  "minecraft:pool",
+                                            "height":  16,
+                                            "x":  0
+                                        },
+                                        {
+                                            "y":  32,
+                                            "width":  32,
+                                            "sprite":  "minecraft:courbet",
+                                            "height":  16,
+                                            "x":  32
+                                        },
+                                        {
+                                            "y":  32,
+                                            "width":  32,
+                                            "sprite":  "minecraft:sea",
+                                            "height":  16,
+                                            "x":  64
+                                        },
+                                        {
+                                            "y":  32,
+                                            "width":  32,
+                                            "sprite":  "minecraft:sunset",
+                                            "height":  16,
+                                            "x":  96
+                                        },
+                                        {
+                                            "y":  32,
+                                            "width":  32,
+                                            "sprite":  "minecraft:creebet",
+                                            "height":  16,
+                                            "x":  128
+                                        },
+                                        {
+                                            "y":  64,
+                                            "width":  16,
+                                            "sprite":  "minecraft:wanderer",
+                                            "height":  32,
+                                            "x":  0
+                                        },
+                                        {
+                                            "y":  64,
+                                            "width":  16,
+                                            "sprite":  "minecraft:graham",
+                                            "height":  32,
+                                            "x":  16
+                                        },
+                                        {
+                                            "y":  128,
+                                            "width":  32,
+                                            "sprite":  "minecraft:match",
+                                            "height":  32,
+                                            "x":  0
+                                        },
+                                        {
+                                            "y":  128,
+                                            "width":  32,
+                                            "sprite":  "minecraft:bust",
+                                            "height":  32,
+                                            "x":  32
+                                        },
+                                        {
+                                            "y":  128,
+                                            "width":  32,
+                                            "sprite":  "minecraft:stage",
+                                            "height":  32,
+                                            "x":  64
+                                        },
+                                        {
+                                            "y":  128,
+                                            "width":  32,
+                                            "sprite":  "minecraft:void",
+                                            "height":  32,
+                                            "x":  96
+                                        },
+                                        {
+                                            "y":  128,
+                                            "width":  32,
+                                            "sprite":  "minecraft:skull_and_roses",
+                                            "height":  32,
+                                            "x":  128
+                                        },
+                                        {
+                                            "y":  128,
+                                            "width":  32,
+                                            "sprite":  "minecraft:wither",
+                                            "height":  32,
+                                            "x":  160
+                                        },
+                                        {
+                                            "y":  96,
+                                            "width":  64,
+                                            "sprite":  "minecraft:fighters",
+                                            "height":  32,
+                                            "x":  0
+                                        },
+                                        {
+                                            "y":  192,
+                                            "width":  64,
+                                            "sprite":  "minecraft:pointer",
+                                            "height":  64,
+                                            "x":  0
+                                        },
+                                        {
+                                            "y":  192,
+                                            "width":  64,
+                                            "sprite":  "minecraft:pigscene",
+                                            "height":  64,
+                                            "x":  64
+                                        },
+                                        {
+                                            "y":  192,
+                                            "width":  64,
+                                            "sprite":  "minecraft:burning_skull",
+                                            "height":  64,
+                                            "x":  128
+                                        },
+                                        {
+                                            "y":  64,
+                                            "width":  64,
+                                            "sprite":  "minecraft:skeleton",
+                                            "height":  48,
+                                            "x":  192
+                                        },
+                                        {
+                                            "y":  112,
+                                            "width":  64,
+                                            "sprite":  "minecraft:donkey_kong",
+                                            "height":  48,
+                                            "x":  192
+                                        },
+                                        {
+                                            "y":  0,
+                                            "width":  16,
+                                            "sprite":  "minecraft:back",
+                                            "height":  16,
+                                            "x":  192
+                                        }
+                                    ],
+                        "resource":  "mite:painting/paintings_kristoffer_zetterstrand",
+                        "divisor_x":  256,
+                        "type":  "minecraft:unstitch",
+                        "divisor_y":  256
+                    }
+                ]
+}

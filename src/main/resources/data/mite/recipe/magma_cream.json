@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "minecraft:blaze_powder", "mite:gelatinous_sphere_green" ],
+  "result": { "id": "minecraft:magma_cream", "count": 1 }
+}

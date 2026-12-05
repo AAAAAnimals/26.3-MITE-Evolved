@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "mite:silver_chain"
+  },
+  "pattern": [
+    "#"
+  ],
+  "result": {
+    "id": "mite:silver_nugget",
+    "count": 4
+  }
+}

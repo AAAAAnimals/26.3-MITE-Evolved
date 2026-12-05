@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["#"],
+  "key": {"#": "minecraft:flint"},
+  "result": {"id": "mite:flint_shard", "count": 4}
+}

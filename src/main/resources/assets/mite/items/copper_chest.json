@@ -1,0 +1,10 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:special",
+                  "base":  "mite:item/copper_chest",
+                  "model":  {
+                                "type":  "minecraft:chest",
+                                "texture":  "mite:copper_single"
+                            }
+              }
+}

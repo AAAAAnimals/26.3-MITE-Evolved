@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "plant":  "mite:block/flower_tulip"
+                 },
+    "parent":  "minecraft:block/flower_pot_cross"
+}

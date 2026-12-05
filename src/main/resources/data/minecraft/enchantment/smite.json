@@ -1,0 +1,37 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.minecraft.smite"
+  },
+  "effects": {
+    "minecraft:damage": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 2.0,
+            "per_level_above_first": 2.0
+          }
+        },
+        "requirements": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "#mite:r196_undead"
+          }
+        }
+      }
+    ]
+  },
+  "exclusive_set": "#minecraft:exclusive_set/damage",
+  "max_cost": { "base": 10, "per_level_above_first": 10 },
+  "max_level": 5,
+  "min_cost": { "base": 1, "per_level_above_first": 10 },
+  "primary_items": "#mite:enchantable/warhammer",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#mite:enchantable/warhammer",
+  "weight": 25
+}

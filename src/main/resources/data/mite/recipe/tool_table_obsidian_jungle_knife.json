@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "K",
+                    "#"
+                ],
+    "key":  {
+                "K":  "mite:obsidian_knife",
+                "#":  "minecraft:jungle_log"
+            },
+    "result":  {
+                   "id":  "mite:tool_table_obsidian_jungle",
+                   "count":  1
+               }
+}

@@ -1,0 +1,12 @@
+{
+  "anvil_cost": 4,
+  "description": { "translate": "enchantment.mite.fertility" },
+  "effects": {},
+  "max_cost": { "base": 10, "per_level_above_first": 10 },
+  "max_level": 5,
+  "min_cost": { "base": 1, "per_level_above_first": 10 },
+  "primary_items": "#mite:harvesting_tools",
+  "slots": [ "mainhand" ],
+  "supported_items": "#mite:harvesting_tools",
+  "weight": 25
+}

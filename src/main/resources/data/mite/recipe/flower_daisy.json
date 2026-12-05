@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "mite:flower_daisy" ],
+  "result": { "id": "minecraft:light_gray_dye" }
+}

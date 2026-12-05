@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "minecraft:wheat", "minecraft:sugar", "mite:bowl_milk" ],
+  "result": { "id": "mite:bowl_cereal" }
+}

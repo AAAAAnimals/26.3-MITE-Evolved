@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mite:item/potion_overlay",
+    "layer1": "mite:item/potion_bottle_splash"
+  }
+}

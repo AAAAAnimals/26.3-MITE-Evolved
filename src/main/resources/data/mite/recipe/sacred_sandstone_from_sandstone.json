@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:sandstone", "minecraft:gold_nugget"],
+  "result": { "id": "mite:sacred_sandstone" }
+}

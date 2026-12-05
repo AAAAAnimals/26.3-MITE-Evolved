@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.mite.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "R196SignInteractionMixin",
+    "R196ItemFrameVerticalPlacementMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

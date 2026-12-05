@@ -1,0 +1,6 @@
+{
+  "parent": "mite:item/ancient_metal_bow",
+  "textures": {
+    "layer0": "mite:item/bows/ancient_metal/mithril_arrow_2"
+  }
+}

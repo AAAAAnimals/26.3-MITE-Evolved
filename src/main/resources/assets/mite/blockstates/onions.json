@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "age=0,mite_blighted=false": {"model": "mite:block/onions_0"},
+    "age=1,mite_blighted=false": {"model": "mite:block/onions_1"},
+    "age=2,mite_blighted=false": {"model": "mite:block/onions_1"},
+    "age=3,mite_blighted=false": {"model": "mite:block/onions_2"},
+    "age=4,mite_blighted=false": {"model": "mite:block/onions_2"},
+    "age=5,mite_blighted=false": {"model": "mite:block/onions_3"},
+    "age=6,mite_blighted=false": {"model": "mite:block/onions_3"},
+    "age=7,mite_blighted=false": {"model": "mite:block/onions_4"},
+    "age=0,mite_blighted=true": {"model": "mite:block/onions_blighted_0"},
+    "age=1,mite_blighted=true": {"model": "mite:block/onions_blighted_1"},
+    "age=2,mite_blighted=true": {"model": "mite:block/onions_blighted_1"},
+    "age=3,mite_blighted=true": {"model": "mite:block/onions_blighted_2"},
+    "age=4,mite_blighted=true": {"model": "mite:block/onions_blighted_2"},
+    "age=5,mite_blighted=true": {"model": "mite:block/onions_blighted_3"},
+    "age=6,mite_blighted=true": {"model": "mite:block/onions_blighted_3"},
+    "age=7,mite_blighted=true": {"model": "mite:block/onions_blighted_4"}
+  }
+}

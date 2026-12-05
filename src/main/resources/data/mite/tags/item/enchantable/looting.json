@@ -1,0 +1,8 @@
+{
+    "replace":  true,
+    "values":  [
+                   "#mite:enchantable/sword_family",
+                   "mite:wood_cudgel",
+                   "mite:wood_club"
+               ]
+}

@@ -1,0 +1,17 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "FS",
+                    "s#"
+                ],
+    "key":  {
+                "F":  "minecraft:flint",
+                "S":  "mite:sinew",
+                "s":  "minecraft:stick",
+                "#":  "minecraft:jungle_log"
+            },
+    "result":  {
+                   "id":  "mite:tool_table_flint",
+                   "count":  1
+               }
+}

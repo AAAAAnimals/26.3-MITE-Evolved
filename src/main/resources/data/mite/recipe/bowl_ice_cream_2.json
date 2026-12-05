@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [ "minecraft:cocoa_beans", "minecraft:sugar", "mite:bowl_milk", "minecraft:snowball" ],
+  "result": { "id": "mite:bowl_ice_cream" }
+}

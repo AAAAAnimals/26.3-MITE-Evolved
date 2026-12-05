@@ -1,0 +1,14 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "###",
+                    "# #"
+                ],
+    "key":  {
+                "#":  "mite:silver_chain"
+            },
+    "result":  {
+                   "id":  "mite:silver_helmet_chain",
+                   "count":  1
+               }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "# #", " # " ],
+  "key": { "#": "#minecraft:planks" },
+  "result": { "id": "mite:bowl", "count": 4 }
+}

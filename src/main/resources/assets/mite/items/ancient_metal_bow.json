@@ -1,0 +1,154 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_false": { "type": "minecraft:model", "model": "mite:item/ancient_metal_bow" },
+    "on_true": {
+      "type": "minecraft:select",
+      "property": "minecraft:custom_model_data",
+      "index": 0,
+      "cases": [
+        {
+          "when": "flint",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/flint_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/flint_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/flint_arrow_0" }
+          }
+        },
+        {
+          "when": "obsidian",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/obsidian_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/obsidian_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/obsidian_arrow_0" }
+          }
+        },
+        {
+          "when": "copper",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/copper_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/copper_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/copper_arrow_0" }
+          }
+        },
+        {
+          "when": "silver",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/silver_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/silver_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/silver_arrow_0" }
+          }
+        },
+        {
+          "when": "rusted_iron",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/rusted_iron_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/rusted_iron_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/rusted_iron_arrow_0" }
+          }
+        },
+        {
+          "when": "gold",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/gold_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/gold_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/gold_arrow_0" }
+          }
+        },
+        {
+          "when": "iron",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/iron_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/iron_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/iron_arrow_0" }
+          }
+        },
+        {
+          "when": "mithril",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/mithril_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/mithril_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/mithril_arrow_0" }
+          }
+        },
+        {
+          "when": "adamantium",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/adamantium_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/adamantium_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/adamantium_arrow_0" }
+          }
+        },
+        {
+          "when": "ancient_metal",
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/ancient_metal_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/ancient_metal_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/ancient_metal_arrow_0" }
+          }
+        }
+      ],
+      "fallback": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              { "threshold": 0.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/flint_arrow_1" } },
+              { "threshold": 1.5, "model": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/flint_arrow_2" } }
+            ],
+            "fallback": { "type": "minecraft:model", "model": "mite:item/bows/ancient_metal/flint_arrow_0" }
+          }
+    }
+  }
+}

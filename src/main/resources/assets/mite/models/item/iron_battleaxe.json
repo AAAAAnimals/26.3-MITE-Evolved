@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "mite:item/iron_battleaxe"
+                 },
+    "parent":  "minecraft:item/handheld"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "mite:block/sandstone_top",
+    "bottom": "mite:block/sandstone_top",
+    "side": "mite:block/sacred_sandstone"
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "front":  "mite:block/furnace_cobblestone_front_on",
+                     "side":  "mite:block/furnace_cobblestone_side",
+                     "top":  "mite:block/furnace_cobblestone_top"
+                 },
+    "parent":  "minecraft:block/orientable"
+}

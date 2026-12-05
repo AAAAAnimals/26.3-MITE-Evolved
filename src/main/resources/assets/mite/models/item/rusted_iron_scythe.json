@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "mite:item/rusted_iron_scythe"
+                 },
+    "parent":  "minecraft:item/handheld"
+}

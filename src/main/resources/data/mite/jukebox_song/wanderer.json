@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.mite.wanderer" },
+  "length_in_seconds": 123.77,
+  "sound_event": "mite:music_disc.wanderer"
+}

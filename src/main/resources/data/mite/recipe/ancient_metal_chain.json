@@ -1,0 +1,15 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    " # ",
+                    "# #",
+                    " # "
+                ],
+    "key":  {
+                "#":  "mite:ancient_metal_nugget"
+            },
+    "result":  {
+                   "id":  "mite:ancient_metal_chain",
+                   "count":  1
+               }
+}

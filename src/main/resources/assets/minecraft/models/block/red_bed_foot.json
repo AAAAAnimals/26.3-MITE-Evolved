@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:block/template_bed",
+  "textures": {
+    "particle": "mite:block/bed/bed_feet_top",
+    "south": "mite:block/bed/bed_feet_end",
+    "east": "mite:block/bed/bed_feet_side",
+    "west": "mite:block/bed/bed_feet_side",
+    "up": "mite:block/bed/bed_feet_top",
+    "down": "minecraft:block/oak_planks"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 9, 16],
+      "faces": {
+        "up": {"uv": [16, 0, 0, 16], "rotation": 90, "texture": "#up"},
+        "south": {"uv": [0, 7, 16, 16], "texture": "#south", "cullface": "south"},
+        "west": {"uv": [16, 7, 0, 16], "texture": "#west", "cullface": "west"},
+        "east": {"uv": [0, 7, 16, 16], "texture": "#east", "cullface": "east"}
+      }
+    },
+    {
+      "from": [0, 3, 0],
+      "to": [16, 9, 16],
+      "faces": {
+        "down": {"uv": [0, 16, 16, 0], "texture": "#down"}
+      }
+    }
+  ]
+}

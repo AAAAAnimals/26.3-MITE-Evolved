@@ -1,0 +1,263 @@
+{
+    "r196.boat.splash": { "sounds": ["mite:r196/boat/splash"] },
+    "r196.boat.bump": { "sounds": ["mite:r196/boat/wood1", "mite:r196/boat/wood2", "mite:r196/boat/wood3", "mite:r196/boat/wood4"] },
+    "r196.boat.break": { "sounds": ["mite:r196/boat/break"] },
+    "mining.step.wood": {"sounds":["mite:imported/mining/wood1","mite:imported/mining/wood2","mite:imported/mining/wood3","mite:imported/mining/wood4","mite:imported/mining/wood5","mite:imported/mining/wood6","mite:imported/mining/wood7","mite:imported/mining/wood8"]},
+    "mining.step.stone": {"sounds":["mite:imported/mining/stone1","mite:imported/mining/stone2","mite:imported/mining/stone3","mite:imported/mining/stone4","mite:imported/mining/stone5","mite:imported/mining/stone6"]},
+    "mining.step.gravel": {"sounds":["mite:imported/mining/gravel1","mite:imported/mining/gravel2","mite:imported/mining/gravel3","mite:imported/mining/gravel4"]},
+    "mining.step.grass": {"sounds":["mite:imported/mining/grass1","mite:imported/mining/grass2","mite:imported/mining/grass3","mite:imported/mining/grass4","mite:imported/mining/grass5","mite:imported/mining/grass6"]},
+    "mining.step.cloth": {"sounds":["mite:imported/mining/cloth1","mite:imported/mining/cloth2","mite:imported/mining/cloth3","mite:imported/mining/cloth4"]},
+    "mining.step.sand": {"sounds":["mite:imported/mining/sand1","mite:imported/mining/sand2","mite:imported/mining/sand3","mite:imported/mining/sand4","mite:imported/mining/sand5","mite:imported/mining/sand6","mite:imported/mining/sand7","mite:imported/mining/sand8"]},
+    "mining.step.snow": {"sounds":["mite:imported/mining/snow1","mite:imported/mining/snow2","mite:imported/mining/snow3","mite:imported/mining/snow4"]},
+    "mining.step.ladder": {"sounds":["mite:imported/mining/ladder1","mite:imported/mining/ladder2","mite:imported/mining/ladder3","mite:imported/mining/ladder4","mite:imported/mining/ladder5","mite:imported/mining/ladder6","mite:imported/mining/ladder7","mite:imported/mining/ladder8"]},
+    "music_disc.underworld": {
+        "sounds": [
+            { "name": "mite:records/imported/underworld", "stream": true }
+        ]
+    },
+    "music_disc.descent": {
+        "sounds": [
+            { "name": "mite:records/imported/descent", "stream": true }
+        ]
+    },
+    "music_disc.wanderer": {
+        "sounds": [
+            { "name": "mite:records/imported/wanderer", "stream": true }
+        ]
+    },
+    "music_disc.legends": {
+        "sounds": [
+            { "name": "mite:records/imported/legends", "stream": true }
+        ]
+    },
+    "random.level_drain": {
+        "sounds": [
+            { "name": "mite:imported/random/level_drain" }
+        ]
+    },
+    "random.sizzle": {
+        "sounds": [
+            { "name": "mite:imported/random/sizzle" }
+        ]
+    },
+    "mob.hellhound.say": {
+        "sounds": [
+            { "name": "mite:imported/mob/hellhound/say1" },
+            { "name": "mite:imported/mob/hellhound/say2" },
+            { "name": "mite:imported/mob/hellhound/say3" }
+        ]
+    },
+    "mob.hellhound.hurt": {
+        "sounds": [
+            { "name": "mite:imported/mob/hellhound/hurt1" },
+            { "name": "mite:imported/mob/hellhound/hurt2" }
+        ]
+    },
+    "mob.hellhound.death": {
+        "sounds": [
+            { "name": "mite:imported/mob/hellhound/death" }
+        ]
+    },
+    "mob.hellhound.breath": {
+        "sounds": [
+            { "name": "mite:imported/mob/hellhound/breath" }
+        ]
+    },
+    "mob.chicken.say": {"sounds": ["mite:imported/mob/chicken/say1", "mite:imported/mob/chicken/say2", "mite:imported/mob/chicken/say3"]},
+    "mob.chicken.hurt": {"sounds": ["mite:imported/mob/chicken/hurt1", "mite:imported/mob/chicken/hurt2"]},
+    "mob.chicken.step": {"sounds": ["mite:imported/mob/chicken/step1", "mite:imported/mob/chicken/step2"]},
+    "mob.chicken.plop": {"sounds": ["mite:imported/mob/chicken/plop"]},
+    "mob.cow.say": {"sounds": ["mite:imported/mob/cow/say1", "mite:imported/mob/cow/say2", "mite:imported/mob/cow/say3", "mite:imported/mob/cow/say4"]},
+    "mob.cow.hurt": {"sounds": ["mite:imported/mob/cow/hurt1", "mite:imported/mob/cow/hurt2", "mite:imported/mob/cow/hurt3"]},
+    "mob.cow.step": {"sounds": ["mite:imported/mob/cow/step1", "mite:imported/mob/cow/step2", "mite:imported/mob/cow/step3", "mite:imported/mob/cow/step4"]},
+    "mob.pig.say": {"sounds": ["mite:imported/mob/pig/say1", "mite:imported/mob/pig/say2", "mite:imported/mob/pig/say3"]},
+    "mob.pig.death": {"sounds": ["mite:imported/mob/pig/death"]},
+    "mob.pig.step": {"sounds": ["mite:imported/mob/pig/step1", "mite:imported/mob/pig/step2", "mite:imported/mob/pig/step3", "mite:imported/mob/pig/step4", "mite:imported/mob/pig/step5"]},
+    "mob.sheep.say": {"sounds": ["mite:imported/mob/sheep/say1", "mite:imported/mob/sheep/say2", "mite:imported/mob/sheep/say3"]},
+    "mob.sheep.step": {"sounds": ["mite:imported/mob/sheep/step1", "mite:imported/mob/sheep/step2", "mite:imported/mob/sheep/step3", "mite:imported/mob/sheep/step4", "mite:imported/mob/sheep/step5"]},
+    "random.chest_locked": {
+        "sounds": [
+            { "name": "mite:imported/random/chest_locked" }
+        ]
+    },
+    "random.chest_closed": {
+        "sounds": [
+            { "name": "mite:imported/random/chest_closed" }
+        ]
+    },
+    "mob.slime.small": {
+        "sounds": [
+            { "name": "mite:imported/mob/slime/small1" },
+            { "name": "mite:imported/mob/slime/small2" },
+            { "name": "mite:imported/mob/slime/small3" },
+            { "name": "mite:imported/mob/slime/small4" },
+            { "name": "mite:imported/mob/slime/small5" }
+        ]
+    },
+    "random.gunshot": {
+        "sounds": [
+            { "name": "mite:imported/random/gunshot" }
+        ]
+    },
+    "portal.runegate": {
+        "sounds": [
+            { "name": "mite:imported/portal/runegate" }
+        ]
+    },
+    "random.book_open": {
+        "sounds": [
+            { "name": "mite:imported/random/book_open" }
+        ]
+    },
+    "random.book_page": {
+        "sounds": [
+            { "name": "mite:imported/random/book_page" }
+        ]
+    },
+    "random.book_close": {
+        "sounds": [
+            { "name": "mite:imported/random/book_close" }
+        ]
+    },
+    "mob.demonspider.say": {
+        "sounds": [
+            { "name": "mite:imported/mob/demonspider/say1" },
+            { "name": "mite:imported/mob/demonspider/say2" },
+            { "name": "mite:imported/mob/demonspider/say3" }
+        ]
+    },
+    "mob.demonspider.hurt": {
+        "sounds": [
+            { "name": "mite:imported/mob/demonspider/hurt1" },
+            { "name": "mite:imported/mob/demonspider/hurt2" }
+        ]
+    },
+    "mob.demonspider.death": {
+        "sounds": [
+            { "name": "mite:imported/mob/demonspider/death" }
+        ]
+    },
+    "mob.ghoul.say": {
+        "sounds": [
+            { "name": "mite:imported/mob/ghoul/say1" },
+            { "name": "mite:imported/mob/ghoul/say2" }
+        ]
+    },
+    "mob.ghoul.hurt": {
+        "sounds": [
+            { "name": "mite:imported/mob/ghoul/hurt1" },
+            { "name": "mite:imported/mob/ghoul/hurt2" }
+        ]
+    },
+    "mob.ghoul.death": {
+        "sounds": [
+            { "name": "mite:imported/mob/ghoul/death" }
+        ]
+    },
+    "mob.invisiblestalker.say": {
+        "sounds": [
+            { "name": "mite:imported/mob/invisiblestalker/say1" },
+            { "name": "mite:imported/mob/invisiblestalker/say2" },
+            { "name": "mite:imported/mob/invisiblestalker/say3" }
+        ]
+    },
+    "mob.invisiblestalker.hurt": {
+        "sounds": [
+            { "name": "mite:imported/mob/invisiblestalker/hurt1" },
+            { "name": "mite:imported/mob/invisiblestalker/hurt2" }
+        ]
+    },
+    "mob.invisiblestalker.death": {
+        "sounds": [
+            { "name": "mite:imported/mob/invisiblestalker/death" }
+        ]
+    },
+    "mob.shadow.say": {
+        "sounds": [
+            { "name": "mite:imported/mob/shadow/say1" },
+            { "name": "mite:imported/mob/shadow/say2" },
+            { "name": "mite:imported/mob/shadow/say3" }
+        ]
+    },
+    "mob.shadow.hurt": {
+        "sounds": [
+            { "name": "mite:imported/mob/shadow/hurt1" },
+            { "name": "mite:imported/mob/shadow/hurt2" }
+        ]
+    },
+    "mob.shadow.death": {
+        "sounds": [
+            { "name": "mite:imported/mob/shadow/death1" },
+            { "name": "mite:imported/mob/shadow/death2" }
+        ]
+    },
+    "mob.wight.say": {
+        "sounds": [
+            { "name": "mite:imported/mob/wight/say1" },
+            { "name": "mite:imported/mob/wight/say2" }
+        ]
+    },
+    "mob.wight.hurt": {
+        "sounds": [
+            { "name": "mite:imported/mob/wight/hurt1" },
+            { "name": "mite:imported/mob/wight/hurt2" }
+        ]
+    },
+    "mob.wight.death": {
+        "sounds": [
+            { "name": "mite:imported/mob/wight/death" }
+        ]
+    },
+    "mob.witch.hurt": {
+        "sounds": [
+            { "name": "mite:imported/mob/witch/hurt" }
+        ]
+    },
+    "mob.witch.death": {
+        "sounds": [
+            { "name": "mite:imported/mob/witch/death" }
+        ]
+    },
+    "mob.wolf.howl": {
+        "sounds": [
+            { "name": "mite:imported/mob/wolf/howl1" },
+            { "name": "mite:imported/mob/wolf/howl2" },
+            { "name": "mite:imported/mob/wolf/howl3" }
+        ]
+    },
+    "mob.witch.cackle": {
+        "sounds": [
+            { "name": "mite:imported/mob/witch/cackle1" },
+            { "name": "mite:imported/mob/witch/cackle2" },
+            { "name": "mite:imported/mob/witch/cackle3" }
+        ]
+    },
+    "liquid.block_splash": {
+        "sounds": [
+            { "name": "mite:imported/liquid/block_splash" }
+        ]
+    },
+    "random.boil": {
+        "sounds": [
+            { "name": "mite:imported/random/boil" }
+        ]
+    },
+    "r196.fishing_splash": {
+        "sounds": ["mite:r196/fishing_splash"]
+    },
+    "random.camera": {
+        "sounds": [
+            { "name": "mite:imported/random/camera" }
+        ]
+    },
+    "random.fuse": {
+        "sounds": [
+            { "name": "mite:imported/random/fuse" }
+        ]
+    },
+    "random.fizz": {
+        "sounds": [
+            { "name": "mite:imported/random/fizz" }
+        ]
+    }
+}

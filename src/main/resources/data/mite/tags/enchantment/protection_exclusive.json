@@ -1,0 +1,8 @@
+{
+  "values": [
+    "mite:protection",
+    "mite:fire_protection",
+    "mite:explosion_protection",
+    "mite:projectile_protection"
+  ]
+}

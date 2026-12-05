@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "mite:tool_table_flint",
+    "mite:tool_table_obsidian",
+    "mite:tool_table_obsidian_spruce",
+    "mite:tool_table_obsidian_birch",
+    "mite:tool_table_obsidian_jungle",
+    "mite:tool_table_copper",
+    "mite:tool_table_silver",
+    "mite:tool_table_gold",
+    "mite:tool_table_iron",
+    "mite:tool_table_mithril",
+    "mite:tool_table_adamantium",
+    "mite:tool_table_ancient_metal"
+  ]
+}

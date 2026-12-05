@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:potion", "minecraft:nether_wart", "minecraft:coal"],
+  "result": {"id": "mite:bottle_of_disenchanting", "count": 1}
+}

@@ -1,0 +1,33 @@
+# O-350（2026-10-22 上机缺陷 #1）枚举期剔除表
+#
+# 行格式：<registryDir>:<namespace:path>
+#   registryDir = FileToIdConverter 的前缀（注册表资源目录），如 advancement / recipe / enchantment
+#   支持 "<namespace>:*" 通配整个命名空间
+#
+# 语义：命中的条目在资源枚举阶段就被排除，**从不进入解析器** ⇒ 不产生 element load error、
+#       也不会注册。等同「R196 本来就没有这条内容」（忠实优先于保留现代内容）。
+
+# ── 1. 原版 advancement 体系：R196（1.6.4）**完全没有** advancement，成就走 MITE 自有 kp 表 ──
+# canonical：reference/MITE-R196-verified-src/kp.java（成就常量）；1.6.4 无 data-driven advancement。
+# 端口既有裁决：R196DisableAdvancementsMixin（PlayerAdvancements.award 恒 false）已使原版进度不可获得，
+# 这里把「不可获得」落实为「不加载」，同时消掉 1107 条逐元素丢弃。
+advancement:minecraft:*
+
+# ── 2. 堆肥 context_int_provider：composter 是 1.14 内容，R196 无堆肥桶 ──
+# 依据：remove_blocks.txt 含 minecraft:composter（R196 无）；这些 provider 唯一用途是堆肥桶。
+context_int_provider:minecraft:compostable/low
+context_int_provider:minecraft:compostable/low_medium
+context_int_provider:minecraft:compostable/medium
+context_int_provider:minecraft:compostable/medium_high
+
+# ── 3. 非 R196 附魔（已在 remove_enchantments.txt 判死，此处改为枚举期剔除以免解析报错）──
+# channeling/riptide/loyalty/impaling/trident 系 = 1.13+；frost_walker = 1.9+；infinity = R196 用
+# EnchantmentArrowRecovery（portal 端口载体 mite:arrow_recovery，见 remove_enchantments.txt:13）
+enchantment:minecraft:channeling
+enchantment:minecraft:frost_walker
+enchantment:minecraft:infinity
+
+# ── 4. 金合欢（acacia）配方：acacia 是 1.7.2 内容，R196（1.6.4）只有橡木/云杉/白桦/丛林 ──
+recipe:minecraft:acacia_boat
+recipe:minecraft:acacia_button
+recipe:minecraft:acacia_chest_boat

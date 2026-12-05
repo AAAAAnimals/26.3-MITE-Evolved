@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "brown_terracotta",
+  "pattern": [ "###", "#X#", "###" ],
+  "key": {
+    "#": "minecraft:terracotta",
+    "X": "minecraft:cocoa_beans"
+  },
+  "result": {"id": "minecraft:brown_terracotta", "count": 8}
+}

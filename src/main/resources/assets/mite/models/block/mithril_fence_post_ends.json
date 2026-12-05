@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_bars_post_ends",
+  "textures": {
+    "bars": "mite:block/mithril_fence",
+    "edge": "mite:block/mithril_fence"
+  }
+}

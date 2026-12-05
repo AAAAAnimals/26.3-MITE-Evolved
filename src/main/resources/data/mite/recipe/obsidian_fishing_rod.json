@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "  #", " #s", "#ms" ],
+  "key": { "#": "minecraft:stick", "s": "minecraft:string", "m": "mite:obsidian_shard" },
+  "result": { "id": "mite:obsidian_fishing_rod" }
+}

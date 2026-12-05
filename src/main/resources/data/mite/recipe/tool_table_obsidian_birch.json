@@ -1,0 +1,17 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "pattern":  [
+                    "OS",
+                    "s#"
+                ],
+    "key":  {
+                "O":  "minecraft:obsidian",
+                "S":  "minecraft:string",
+                "s":  "minecraft:stick",
+                "#":  "minecraft:birch_log"
+            },
+    "result":  {
+                   "id":  "mite:tool_table_obsidian_birch",
+                   "count":  1
+               }
+}

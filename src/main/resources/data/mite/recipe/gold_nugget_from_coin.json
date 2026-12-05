@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["mite:gold_coin"],
+  "result": {"id": "minecraft:gold_nugget"}
+}

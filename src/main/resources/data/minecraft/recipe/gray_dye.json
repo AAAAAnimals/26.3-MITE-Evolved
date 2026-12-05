@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "gray_dye",
+  "ingredients": ["minecraft:ink_sac", "minecraft:bone_meal"],
+  "result": {"count": 2, "id": "minecraft:gray_dye"}
+}

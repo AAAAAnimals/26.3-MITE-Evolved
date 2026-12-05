@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:birch_door"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:match_block",
+            "blocks": "minecraft:birch_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          {
+            "type": "minecraft:inverted",
+            "term": {
+              "type": "mite:was_exploded"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stick"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:match_block",
+            "blocks": "minecraft:birch_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          {
+            "type": "mite:was_exploded"
+          }
+        ]
+      }
+    }
+  ]
+}
