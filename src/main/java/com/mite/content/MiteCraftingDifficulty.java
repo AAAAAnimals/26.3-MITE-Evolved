@@ -632,16 +632,17 @@ public final class MiteCraftingDifficulty {
 		return recipeId == null ? null : RECIPE_EXPLICIT.get(recipeId);
 	}
 
+	private static final java.util.regex.Pattern COIN_DISMANTLING = java.util.regex.Pattern.compile(
+			"mite:(copper|silver|gold|ancient_metal|mithril|adamantium)_nugget_from_coin(?:_[2-9])?");
+
 	/**
 	 * 有 canonical 显式覆盖/乘算时按**配方 id**取值，否则回退 Σ 组分（{@link #recipeDifficulty(Iterable)}）。
 	 * {@code recipeId} 为 {@code null}（未解析到配方）时等价于纯 Σ。
 	 */
 	public static float recipeDifficulty(String recipeId, Iterable<ItemStack> components) {
-		float sum = recipeDifficulty(components);
-
 		if (recipeId != null) {
 			// RecipesMITE:283–287: every 1..9 coin dismantling recipe has fixed difficulty 25.
-			if (recipeId.matches("mite:(copper|silver|gold|ancient_metal|mithril|adamantium)_nugget_from_coin(?:_[2-9])?")) {
+			if (recipeId.contains("_nugget_from_coin") && COIN_DISMANTLING.matcher(recipeId).matches()) {
 				return 25.0F;
 			}
 
@@ -661,11 +662,11 @@ public final class MiteCraftingDifficulty {
 			Float scale = RECIPE_SCALED.get(recipeId);
 
 			if (scale != null) {
-				return sum * scale;
+				return recipeDifficulty(components) * scale;
 			}
 		}
 
-		return sum;
+		return recipeDifficulty(components);
 	}
 
 	private static String materialOf(String path) {

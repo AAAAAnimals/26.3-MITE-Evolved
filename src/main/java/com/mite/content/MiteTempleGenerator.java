@@ -7,6 +7,8 @@ package com.mite.content;
  * {@link #createStart} = canonical {@code ahh.b(int,int)} → {@code new ahi(this.c, this.b, cx, cz)}。
  */
 public final class MiteTempleGenerator extends MiteStructureGenerator {
+	private final MiteStructureCandidateRules.RegionOffsets offsets = new MiteStructureCandidateRules.RegionOffsets();
+
 	@Override
 	public String name() {
 		return "Temple";
@@ -14,7 +16,7 @@ public final class MiteTempleGenerator extends MiteStructureGenerator {
 
 	@Override
 	protected boolean canSpawn(MiteStructureWorld world, int cx, int cz) {
-		return MiteStructureCandidateRules.temple(world, cx, cz);
+		return MiteStructureCandidateRules.temple(world, cx, cz, offsets);
 	}
 
 	@Override

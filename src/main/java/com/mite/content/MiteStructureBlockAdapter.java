@@ -102,7 +102,21 @@ public final class MiteStructureBlockAdapter implements MiteStructurePlacementWo
 					.setValue(net.minecraft.world.level.block.ButtonBlock.POWERED, (metadata & 8) != 0);
 			case 72 -> Blocks.OAK_PRESSURE_PLATE.defaultBlockState();
 			case 47 -> Blocks.BOOKSHELF.defaultBlockState();
-			case 58 -> Blocks.CRAFTING_TABLE.defaultBlockState();
+			case 58 -> BuiltInRegistries.BLOCK.getValueOrThrow(net.minecraft.resources.ResourceKey.create(Registries.BLOCK,
+                    Identifier.fromNamespaceAndPath("mite", "tool_table_" + switch (metadata) {
+                        case 4 -> "copper";
+                        case 5 -> "silver";
+                        case 6 -> "gold";
+                        case 7 -> "iron";
+                        case 8 -> "ancient_metal";
+                        case 9 -> "mithril";
+                        case 10 -> "adamantium";
+                        case 11 -> "obsidian";
+                        case 12 -> "obsidian_spruce";
+                        case 13 -> "obsidian_birch";
+                        case 14 -> "obsidian_jungle";
+                        default -> "flint";
+                    }))).defaultBlockState();
 			case 17 -> Blocks.OAK_LOG.defaultBlockState();
 			case 102 -> Blocks.GLASS_PANE.defaultBlockState();
 			case 64 -> {

@@ -29,7 +29,6 @@ public class R196SpawnBucketInitMixin {
 		}
 
 		buckets.mite$setEligibleChunkCount(com.mite.content.MiteSpawnCap.eligibleChunkCount(level));
-		buckets.mite$setMonsterBuckets(com.mite.content.MiteSpawnCap.countHostiles(level, true, false),
-				com.mite.content.MiteSpawnCap.countHostiles(level, false, true));
+		com.mite.content.MiteSpawnCap.initializeHostileBuckets(level, buckets);
 	}
 }

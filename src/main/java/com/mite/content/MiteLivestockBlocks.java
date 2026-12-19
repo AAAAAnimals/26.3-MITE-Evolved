@@ -164,6 +164,7 @@ public final class MiteLivestockBlocks {
 		originX -= 0.5F;
 		originY -= 0.5F;
 		originZ -= 0.5F;
+		BlockPos.MutableBlockPos cursor = new BlockPos.MutableBlockPos();
 		int width = horizontalRadius * 2 + 1;
 		int run = 1;
 		int minY = y - verticalRadius;
@@ -171,7 +172,7 @@ public final class MiteLivestockBlocks {
 		int next = 0;
 
 		for (int colY = minY; colY <= maxY; colY++) {
-			if (matches(level, x, colY, z, blockIds)) {
+			if (matches(level, cursor, x, colY, z, blockIds)) {
 				candidateX[next] = x;
 				candidateY[next] = colY;
 				candidateZ[next] = z;
@@ -185,13 +186,13 @@ public final class MiteLivestockBlocks {
 		while (run < width) {
 			for (int i = 1; i <= run; i++) {
 				x++;
-				next = scanColumn(level, x, z, minY, maxY, blockIds, originX, originY, originZ,
+				next = scanColumn(level, cursor, x, z, minY, maxY, blockIds, originX, originY, originZ,
 						candidateX, candidateY, candidateZ, candidateDistanceSq, next, maxCandidates);
 				if (next == maxCandidates) return maxCandidates;
 			}
 			for (int i = 1; i <= run; i++) {
 				z++;
-				next = scanColumn(level, x, z, minY, maxY, blockIds, originX, originY, originZ,
+				next = scanColumn(level, cursor, x, z, minY, maxY, blockIds, originX, originY, originZ,
 						candidateX, candidateY, candidateZ, candidateDistanceSq, next, maxCandidates);
 				if (next == maxCandidates) return maxCandidates;
 			}
@@ -200,13 +201,13 @@ public final class MiteLivestockBlocks {
 
 			for (int i = 1; i <= run; i++) {
 				x--;
-				next = scanColumn(level, x, z, minY, maxY, blockIds, originX, originY, originZ,
+				next = scanColumn(level, cursor, x, z, minY, maxY, blockIds, originX, originY, originZ,
 						candidateX, candidateY, candidateZ, candidateDistanceSq, next, maxCandidates);
 				if (next == maxCandidates) return maxCandidates;
 			}
 			for (int i = 1; i <= run; i++) {
 				z--;
-				next = scanColumn(level, x, z, minY, maxY, blockIds, originX, originY, originZ,
+				next = scanColumn(level, cursor, x, z, minY, maxY, blockIds, originX, originY, originZ,
 						candidateX, candidateY, candidateZ, candidateDistanceSq, next, maxCandidates);
 				if (next == maxCandidates) return maxCandidates;
 			}
@@ -216,7 +217,7 @@ public final class MiteLivestockBlocks {
 
 		for (int i = 1; i < run; i++) {
 			x++;
-			next = scanColumn(level, x, z, minY, maxY, blockIds, originX, originY, originZ,
+			next = scanColumn(level, cursor, x, z, minY, maxY, blockIds, originX, originY, originZ,
 					candidateX, candidateY, candidateZ, candidateDistanceSq, next, maxCandidates);
 			if (next == maxCandidates) return maxCandidates;
 		}
@@ -224,11 +225,11 @@ public final class MiteLivestockBlocks {
 		return next;
 	}
 
-	private static int scanColumn(Level level, int x, int z, int minY, int maxY, Block[] blockIds,
+	private static int scanColumn(Level level, BlockPos.MutableBlockPos cursor, int x, int z, int minY, int maxY, Block[] blockIds,
 			float originX, float originY, float originZ, int[] candidateX, int[] candidateY, int[] candidateZ,
 			double[] candidateDistanceSq, int next, int maxCandidates) {
 		for (int colY = minY; colY <= maxY; colY++) {
-			if (matches(level, x, colY, z, blockIds)) {
+			if (matches(level, cursor, x, colY, z, blockIds)) {
 				candidateX[next] = x;
 				candidateY[next] = colY;
 				candidateZ[next] = z;
@@ -241,12 +242,12 @@ public final class MiteLivestockBlocks {
 		return next;
 	}
 
-	private static boolean matches(Level level, int x, int y, int z, Block[] blockIds) {
+	private static boolean matches(Level level, BlockPos.MutableBlockPos cursor, int x, int y, int z, Block[] blockIds) {
 		if (y < level.getMinY() || y >= level.getMaxY()) {
 			return false;
 		}
 
-		BlockState state = level.getBlockState(new BlockPos(x, y, z));
+		BlockState state = level.getBlockState(cursor.set(x, y, z));
 		for (Block block : blockIds) {
 			if (state.is(block)) {
 				return true;

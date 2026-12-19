@@ -135,38 +135,7 @@ public final class MiteW10SnowballParticle extends SingleQuadParticle {
     /** asx.calculate[XYZ]Offset + nn.applyLimitsFor[XYZ], with no modern VoxelShape epsilon. */
     private static AxisMove clip(net.minecraft.world.phys.AABB moving,
             java.util.List<net.minecraft.world.phys.AABB> collisions, int axis, double delta) {
-        double[] min = {moving.minX, moving.minY, moving.minZ};
-        double[] max = {moving.maxX, moving.maxY, moving.maxZ};
-        double positiveLimit = Double.NaN, negativeLimit = Double.NaN;
-        int first = axis == 0 ? 1 : 0;
-        int second = axis == 2 ? 1 : 2;
-        for (var obstacle : collisions) {
-            double[] otherMin = {obstacle.minX, obstacle.minY, obstacle.minZ};
-            double[] otherMax = {obstacle.maxX, obstacle.maxY, obstacle.maxZ};
-            if (!(max[first] > otherMin[first]) || !(min[first] < otherMax[first])
-                    || !(max[second] > otherMin[second]) || !(min[second] < otherMax[second])) continue;
-            if (delta > 0.0 && max[axis] <= otherMin[axis]) {
-                if (Double.isNaN(positiveLimit) || positiveLimit > otherMin[axis]) positiveLimit = otherMin[axis];
-                double gap = otherMin[axis] - max[axis];
-                if (gap < delta) delta = gap;
-            }
-            if (delta < 0.0 && min[axis] >= otherMax[axis]) {
-                if (Double.isNaN(negativeLimit) || negativeLimit < otherMax[axis]) negativeLimit = otherMax[axis];
-                double gap = otherMax[axis] - min[axis];
-                if (gap > delta) delta = gap;
-            }
-        }
-        if (!Double.isNaN(positiveLimit)) {
-            max[axis] = positiveLimit;
-            min[axis] = positiveLimit - (double) 0.2F;
-        } else if (!Double.isNaN(negativeLimit)) {
-            min[axis] = negativeLimit;
-            max[axis] = negativeLimit + (double) 0.2F;
-        } else {
-            min[axis] += delta;
-            max[axis] += delta;
-        }
-        return new AxisMove(new net.minecraft.world.phys.AABB(min[0], min[1], min[2], max[0], max[1], max[2]), delta);
+        return MiteParticleCollision.clip(moving, collisions, axis, delta, 0.2F, AxisMove::new);
     }
 
     private boolean previousPositionInitialized;

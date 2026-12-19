@@ -343,15 +343,18 @@ public final class W07R196GoalSupport {
 			double range = range();
 			java.util.List<Player> candidates = mob.level().getEntitiesOfClass(Player.class,
 					mob.getBoundingBox().inflate(range, 6.0F, range), this::valid);
-			// ra:10-16 deliberately has no ID tie breaker; List.sort is stable.
-			candidates.sort((a, b) -> {
-				double first = mob.distanceToSqr(a), second = mob.distanceToSqr(b);
-				return first < second ? -1 : first > second ? 1 : 0;
-			});
+			// ra:10-16: keep the first equal-distance player from the original valid list.
+			Player nearest = null;
+			double best = 0.0;
 			for (Player candidate : candidates) {
-				if (!candidate.isSpectator()) return attackableMount(candidate);
+				if (candidate.isSpectator()) continue;
+				double distance = mob.distanceToSqr(candidate);
+				if (nearest == null || distance < best) {
+					nearest = candidate;
+					best = distance;
+				}
 			}
-			return null;
+			return nearest == null ? null : attackableMount(nearest);
 		}
 
 		@Override public boolean canUse() {

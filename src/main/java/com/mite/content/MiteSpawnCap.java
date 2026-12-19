@@ -82,25 +82,30 @@ public final class MiteSpawnCap {
 
 	/**
 	 * canonical {@code abw:4592-4609}：统计世界内敌对实体（{@code th} 由 {@link MiteWolfThreat#isMiteNative} 显式映射）按高度分桶。
-	 * 单桶调用时另一维传 {@code false}。
+	 * 初始化双桶时仅遍历一次，逐区块上限检查仍按当前实体实时计数。
 	 */
-	public static int countHostiles(ServerLevel level, boolean below60, boolean at60OrHigher) {
-		int count = 0;
-
-		for (net.minecraft.world.entity.Entity entity : level.getAllEntities()) {
-			if (!(entity instanceof net.minecraft.world.entity.LivingEntity living && MiteWolfThreat.isMiteNative(living))) {
-				continue;
-			}
-
-			if (entity.getBlockY() < 60) {
-				if (below60) {
-					count++;
-				}
-			} else if (at60OrHigher) {
-				count++;
+	public static void initializeHostileBuckets(ServerLevel level, MiteSpawnBuckets buckets) {
+		int low = 0, high = 0;
+		for (var entity : level.getAllEntities()) {
+			if (entity instanceof net.minecraft.world.entity.LivingEntity living && MiteWolfThreat.isMiteNative(living)) {
+				if (entity.getBlockY() < 60) low++;
+				else high++;
 			}
 		}
+		buckets.mite$setMonsterBuckets(low, high);
+	}
 
+	public static int countHostiles(ServerLevel level, boolean below60, boolean at60OrHigher) {
+		return countHostiles(level, below60, at60OrHigher, Integer.MAX_VALUE);
+	}
+
+	// A limit is valid for the Boolean gate only. Never reuse counts across spawn attempts.
+	private static int countHostiles(ServerLevel level, boolean below60, boolean at60OrHigher, int limit) {
+		int count = 0;
+		for (var entity : level.getAllEntities()) {
+			if (!(entity instanceof net.minecraft.world.entity.LivingEntity living && MiteWolfThreat.isMiteNative(living))) continue;
+			if ((entity.getBlockY() < 60 ? below60 : at60OrHigher) && ++count >= limit) break;
+		}
 		return count;
 	}
 
@@ -176,8 +181,6 @@ public final class MiteSpawnCap {
 	public static boolean allowsBucketAt(ServerLevel level, int y) {
 		boolean deep = y < 60;
 		int limit = creatureLimit(HOSTILE_CHUNK_CAP, eligibleChunkCount(level), deep);
-		int count = deep ? countHostiles(level, true, false) : countHostiles(level, false, true);
-
-		return count < limit;
+		return limit > 0 && countHostiles(level, deep, !deep, limit) < limit;
 	}
 }

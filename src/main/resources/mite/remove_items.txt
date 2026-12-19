@@ -1244,3 +1244,5 @@ minecraft:zoglin_spawn_egg
 minecraft:zombie_horse_spawn_egg
 minecraft:zombie_nautilus_spawn_egg
 minecraft:zombie_villager_spawn_egg
+
+minecraft:crafting_table

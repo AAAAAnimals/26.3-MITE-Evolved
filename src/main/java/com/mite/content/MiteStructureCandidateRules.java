@@ -45,66 +45,60 @@ public final class MiteStructureCandidateRules {
 		return canHaveMineshafts(biomeId);
 	}
 
-	/** canonical {@code aiw.a(par1,par2):33-73}（g=40, h=20；不消耗生成器 rand，用局部 Random）。 */
-	public static boolean village(MiteStructureWorld world, int cx, int cz) {
-		int g = 40;
-		int h = 20;
-		if (world.isInTournamentMode()) {
-			return false;
+	// Only the two local Random draws depend exclusively on the mixed seed. A 17x17
+	// source window touches at most two adjacent regions per axis, hence four slots.
+	// Owned by one serialized generator. Never cache a world, biome or eligibility result.
+	static final class RegionOffsets {
+		private final long[] seeds = new long[4];
+		private final int[] offsets = new int[4];
+		private int valid;
+
+		private int get(int slot, long seed) {
+			int bit = 1 << slot;
+			if ((valid & bit) == 0 || seeds[slot] != seed) {
+				offsets[slot] = drawOffset(seed);
+				seeds[slot] = seed;
+				valid |= bit;
+			}
+			return offsets[slot];
 		}
-		if (world.dayOfWorld() < 60) {
-			return false;
-		}
-		if (world.villageConditions() < 16) { // als.getVillagePrerequisites()
-			return false;
-		}
-		int var3 = cx;
-		int var4 = cz;
-		if (cx < 0) {
-			cx -= g - 1;
-		}
-		if (cz < 0) {
-			cz -= g - 1;
-		}
-		int var5 = cx / g;
-		int var6 = cz / g;
-		Random var7 = new Random(var5 * 341873128712L + var6 * 132897987541L + world.worldSeed() + 10387312L);
-		var5 *= g;
-		var6 *= g;
-		var5 += var7.nextInt(g - h);
-		var6 += var7.nextInt(g - h);
-		if (var3 == var5 && var4 == var6) {
-			return world.areBiomesViable(var3 * 16 + 8, var4 * 16 + 8, 0, VILLAGE_BIOMES);
-		}
-		return false;
 	}
 
-	/** canonical {@code ahh.a(par1,par2):33-62}（g=40, h=20；不消耗生成器 rand）。 */
+	private static int drawOffset(long seed) {
+		Random random = new Random(seed);
+		return (random.nextInt(20) << 8) | random.nextInt(20);
+	}
+
+	private static boolean matchesRegion(long seed, int cx, int cz, long salt, RegionOffsets cache) {
+		int rx = (cx < 0 ? cx - 39 : cx) / 40;
+		int rz = (cz < 0 ? cz - 39 : cz) / 40;
+		long mixed = rx * 341873128712L + rz * 132897987541L + seed + salt;
+		int slot = ((rx & 1) << 1) | (rz & 1);
+		int offset = cache == null ? drawOffset(mixed) : cache.get(slot, mixed);
+		return cx == rx * 40 + (offset >>> 8) && cz == rz * 40 + (offset & 255);
+	}
+
+	/** aiw:33-73. Evaluate all live prerequisites before consulting the local offsets. */
+	public static boolean village(MiteStructureWorld world, int cx, int cz) {
+		return village(world, cx, cz, null);
+	}
+
+	static boolean village(MiteStructureWorld world, int cx, int cz, RegionOffsets cache) {
+		if (world.isInTournamentMode() || world.dayOfWorld() < 60 || world.villageConditions() < 16) return false;
+		return matchesRegion(world.worldSeed(), cx, cz, 10387312L, cache)
+				&& world.areBiomesViable(cx * 16 + 8, cz * 16 + 8, 0, VILLAGE_BIOMES);
+	}
+
+	/** ahh:33-62. The temple salt is independent of the shared generation RNG. */
 	public static boolean temple(MiteStructureWorld world, int cx, int cz) {
-		int g = 40;
-		int h = 20;
-		int var3 = cx;
-		int var4 = cz;
-		if (cx < 0) {
-			cx -= g - 1;
-		}
-		if (cz < 0) {
-			cz -= g - 1;
-		}
-		int var5 = cx / g;
-		int var6 = cz / g;
-		Random var7 = new Random(var5 * 341873128712L + var6 * 132897987541L + world.worldSeed() + 14357617L);
-		var5 *= g;
-		var6 *= g;
-		var5 += var7.nextInt(g - h);
-		var6 += var7.nextInt(g - h);
-		if (var3 == var5 && var4 == var6) {
-			int biome = world.biomeIdAt(var3 * 16 + 8, var4 * 16 + 8);
-			for (int b : TEMPLE_BIOMES) {
-				if (b == biome) {
-					return true;
-				}
-			}
+		return temple(world, cx, cz, null);
+	}
+
+	static boolean temple(MiteStructureWorld world, int cx, int cz, RegionOffsets cache) {
+		if (!matchesRegion(world.worldSeed(), cx, cz, 14357617L, cache)) return false;
+		int biome = world.biomeIdAt(cx * 16 + 8, cz * 16 + 8);
+		for (int b : TEMPLE_BIOMES) {
+			if (b == biome) return true;
 		}
 		return false;
 	}

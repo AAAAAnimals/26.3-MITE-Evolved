@@ -213,6 +213,10 @@ public final class MiteCreativeTabStacks {
 	/** Append the canonical R196 potion variants to the modern tab that owns each item kind. */
 	public static void appendPotions(ResourceKey<CreativeModeTab> target, Item expectedItem) {
 		net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents.modifyOutputEvent(target).register(output -> {
+			// Keep the three brewing bases usable by getSubtype, unlike modern preset bottles.
+			if (expectedItem == Items.POTION) {
+				for (int base : new int[] {16, 32, 64}) output.accept(MitePotions.createStack(base));
+			}
 			for (int damage : POTION_DAMAGES) {
 				ItemStack stack = MitePotions.createStack(damage);
 				if (stack.getItem() == expectedItem) output.accept(stack);

@@ -147,26 +147,7 @@ public final class MiteFishingParticle extends SingleQuadParticle {
     }
     private record AxisMove(AABB box, double delta) { }
     private static AxisMove clip(AABB moving, List<AABB> obstacles, int axis, double delta, float extent) {
-        double[] min = {moving.minX, moving.minY, moving.minZ}, max = {moving.maxX, moving.maxY, moving.maxZ};
-        double positive = Double.NaN, negative = Double.NaN;
-        int first = axis == 0 ? 1 : 0, second = axis == 2 ? 1 : 2;
-        for (AABB box : obstacles) {
-            double[] otherMin = {box.minX, box.minY, box.minZ}, otherMax = {box.maxX, box.maxY, box.maxZ};
-            if (!(max[first] > otherMin[first]) || !(min[first] < otherMax[first])
-                    || !(max[second] > otherMin[second]) || !(min[second] < otherMax[second])) continue;
-            if (delta > 0.0 && max[axis] <= otherMin[axis]) {
-                if (Double.isNaN(positive) || positive > otherMin[axis]) positive = otherMin[axis];
-                double gap = otherMin[axis] - max[axis]; if (gap < delta) delta = gap;
-            }
-            if (delta < 0.0 && min[axis] >= otherMax[axis]) {
-                if (Double.isNaN(negative) || negative < otherMax[axis]) negative = otherMax[axis];
-                double gap = otherMax[axis] - min[axis]; if (gap > delta) delta = gap;
-            }
-        }
-        if (!Double.isNaN(positive)) { max[axis] = positive; min[axis] = positive - extent; }
-        else if (!Double.isNaN(negative)) { min[axis] = negative; max[axis] = negative + extent; }
-        else { min[axis] += delta; max[axis] += delta; }
-        return new AxisMove(new AABB(min[0], min[1], min[2], max[0], max[1], max[2]), delta);
+        return MiteParticleCollision.clip(moving, obstacles, axis, delta, extent, AxisMove::new);
     }
 
     @Override protected void extractRotatedQuad(net.minecraft.client.renderer.state.level.QuadParticleRenderState state,

@@ -334,7 +334,10 @@ public final class MiteRaycast {
 				Math.max(origin.x, limit.x), Math.max(origin.y, limit.y), Math.max(origin.z, limit.z));
 		java.util.List<net.minecraft.world.entity.Entity> entities = level.getEntities(originator,
 				box.inflate(1.0, 1.0, 1.0));
-		java.util.List<MiteRaycastCollision> collisions = new java.util.ArrayList<>();
+		boolean multiple = policies.getMultipleEntities();
+		java.util.List<MiteRaycastCollision> collisions = multiple ? new java.util.ArrayList<>() : null;
+		MiteRaycastCollision nearest = null;
+		double nearestDistance = 0.0;
 
 		for (net.minecraft.world.entity.Entity entity : entities) {
 			if (!canCollideWith.test(entity)) {
@@ -355,7 +358,7 @@ public final class MiteRaycast {
 					&& origin.y > effective.minY && origin.y < effective.maxY
 					&& origin.z > effective.minZ && origin.z < effective.maxZ) {
 				MiteRaycastCollision inside = MiteRaycastCollision.forEntity(entity, null, origin);
-				if (!policies.getMultipleEntities()) {
+				if (!multiple) {
 					return java.util.List.of(inside);
 				}
 				collisions.add(inside);
@@ -366,21 +369,27 @@ public final class MiteRaycast {
 				R196BoxFaceHit hit = r196FaceHitForBoxInternal(effective, origin, limit);
 
 				if (hit != null) {
-					collisions.add(MiteRaycastCollision.forEntity(entity, null, hit.point()));
+					MiteRaycastCollision collision = MiteRaycastCollision.forEntity(entity, null, hit.point());
+					if (multiple) {
+						collisions.add(collision);
+					} else {
+						// Raycast:347-352 keeps the first equal-distance hit, including float rounding.
+						double distance = collision.distanceFromOriginToCollisionPoint(origin);
+						if (nearest == null || distance < nearestDistance) {
+							nearest = collision;
+							nearestDistance = distance;
+						}
+					}
 				}
 			}
 		}
 
-		if (policies.getMultipleEntities()) {
+		if (multiple) {
 			collisions.sort(MiteRaycastSorting.comparator(origin));
 			return collisions;
 		}
 
-		if (collisions.isEmpty()) {
-			return java.util.List.of();
-		}
-
-		return java.util.List.of(MiteRaycastSorting.shortest(origin, collisions));
+		return nearest == null ? java.util.List.of() : java.util.List.of(nearest);
 	}
 
 	/**

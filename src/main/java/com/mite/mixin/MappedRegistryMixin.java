@@ -67,7 +67,11 @@ public abstract class MappedRegistryMixin implements MiteRegistryRemover<Object>
 	@ModifyVariable(method = "get(Lnet/minecraft/resources/Identifier;)Ljava/util/Optional;",
 			at = @At("HEAD"), argsOnly = true)
 	private Identifier mite$mergeLegacyFlintTables(Identifier id) {
-		if (id == null || !"mite".equals(id.getNamespace())) return id;
+		// Resolve old workbench stacks only after the old item was removed and the replacement registered.
+        if (id != null && Registries.ITEM.equals(this.key()) && "minecraft".equals(id.getNamespace())
+                && "crafting_table".equals(id.getPath()) && !this.byLocation.containsKey(id)
+                && this.byLocation.containsKey(MITE_FLINT_TABLE)) return MITE_FLINT_TABLE;
+        if (id == null || !"mite".equals(id.getNamespace())) return id;
 		if (!Registries.BLOCK.equals(this.key()) && !Registries.ITEM.equals(this.key())) return id;
 		return switch (id.getPath()) {
 			case "tool_table_flint_spruce", "tool_table_flint_birch", "tool_table_flint_jungle" -> MITE_FLINT_TABLE;

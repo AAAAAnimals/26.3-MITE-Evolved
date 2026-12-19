@@ -6,6 +6,8 @@ package com.mite.content;
  * <p>{@link #createStart} → {@code new aix(this.c, this.b, cx, cz, this.f)}（在此为 {@link MiteVillageStart}）。
  */
 public final class MiteVillageGenerator extends MiteStructureGenerator {
+	private final MiteStructureCandidateRules.RegionOffsets offsets = new MiteStructureCandidateRules.RegionOffsets();
+
 	private final int size;
 
 	public MiteVillageGenerator() {
@@ -23,7 +25,7 @@ public final class MiteVillageGenerator extends MiteStructureGenerator {
 
 	@Override
 	protected boolean canSpawn(MiteStructureWorld world, int cx, int cz) {
-		return MiteStructureCandidateRules.village(world, cx, cz);
+		return MiteStructureCandidateRules.village(world, cx, cz, offsets);
 	}
 
 	@Override

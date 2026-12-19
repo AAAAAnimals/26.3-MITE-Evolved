@@ -1,5 +1,7 @@
 # 26.3-MITE-Evolved 0.1.0 — 链接元数据修订
 
+> 本文件记录 `v0.1.0-links.1` 的发布内容。`main` 后续的公开源码更新见 [SOURCE_UPDATES.md](SOURCE_UPDATES.md)，不属于该 Release 的附件变更。
+
 作者：**Animal**。修订标签：`v0.1.0-links.1`。模组内部版本仍为 `0.1.0`。
 
 - 为 GitHub 发布副本补齐 `contact.sources`、`contact.homepage`、`contact.issues`，分别指向本仓库及 Issues。

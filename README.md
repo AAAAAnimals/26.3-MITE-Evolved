@@ -2,6 +2,8 @@
 
 **移植与维护：Animal** · Minecraft Java 26.3 · Fabric · 模组版本 0.1.0
 
+> 源码状态：`main` 已包含截至 2026-12-14 的公开源码更新（性能优化与本体修复）。Releases 中现有的最新附件仍是此前的 `v0.1.0-links.1` 成品；源码更新明细见 [SOURCE_UPDATES.md](SOURCE_UPDATES.md)。
+
 ## 非官方移植声明
 
 本项目由 Animal 基于个人兴趣制作，旨在将 Minecraft 1.6.4 时期 MITE 的玩法移植至 Minecraft 26.3。
@@ -39,11 +41,11 @@ Animal 的贡献包括现代版本适配、新增实现、兼容修复及维护�
 
 ## 源码与验证范围
 
-本仓库提供本次玩家净包对应的移植源码快照；开发调试探针、测试入口及工作区运行资料不包含在公开材料中。构建说明见 [BUILDING.md](BUILDING.md)。
+本仓库的 `main` 提供截至 2026-12-14 的公开移植源码快照：在 `v0.1.0-links.1` 对应公开源码的基础上，同步了 12 月 13 日的性能优化、12 月 14 日的本体修复与药水残留修复。开发调试探针、测试入口及工作区运行资料不包含在公开材料中。更新明细见 [SOURCE_UPDATES.md](SOURCE_UPDATES.md)，构建说明见 [BUILDING.md](BUILDING.md)。
 
-发布成品的玩法类、游戏资源和 Mixin 注册沿用已经校验的 E 盘玩家净包；本次发布准备更新 Animal 署名、许可标识、项目描述和随包权利说明。检查记录见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
+现有 `v0.1.0-links.1` Release 的成品仍是 12 月 5 日发布副本；本次只更新 `main` 源码，没有创建新标签或替换 Release 附件。既有成品的作者、许可和验证边界见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
 
-离线检查不等同于实机玩法验证。本次发布准备未启动游戏。
+离线检查不等同于实机玩法验证。本次 GitHub 源码更新未在公开源码目录重新构建，也未启动游戏；原维护流程的验证记录见 [SOURCE_UPDATES.md](SOURCE_UPDATES.md)。
 
 ## 模组菜单链接
 
